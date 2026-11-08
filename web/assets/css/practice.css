@@ -4,3 +4,5 @@
 @media(prefers-reduced-motion:reduce){.practice-page *{transition:none!important}}
 
 .language-python{background:#fff4d5;color:#3973a2}.language-javascript{background:#fff6c9;color:#7c6714}.language-typescript{background:#e7f0ff;color:#2670b7}.language-php{background:#efedff;color:#6d65a8}.language-java{background:#fff0e4;color:#b8662c}.language-csharp{background:#f3eaff;color:#7c42aa}.language-go{background:#e2f7fc;color:#2587a6}.language-rust{background:#f4eae4;color:#966648}.language-cpp{background:#e7effa;color:#416eab}.language-sql{background:#e5f4ee;color:#317b65}.language-html{background:#ffede3;color:#c7693d}.language-css{background:#e7f2ff;color:#347cbc}
+
+.practice-save-note[data-state="unavailable"]{color:#815719}.practice-storage-warning{margin:20px 0 0;padding:14px 16px;border:1px solid #ead2a8;border-left:4px solid #bd842b;border-radius:10px;background:#fff8e9;color:#684815;font-size:14px;line-height:1.6}.practice-storage-warning[hidden]{display:none}

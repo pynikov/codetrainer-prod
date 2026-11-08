@@ -8,6 +8,7 @@ $homeCounts=getDbConnection()->query('SELECT (SELECT COUNT(*) FROM questions) qu
 // Базовые настройки
 $siteName = "CodeTrainer";
 $pageTitle = "Интерактивная платформа для обучения программированию";
+$pageDescription = 'CodeTrainer: 300 заданий по 12 направлениям, учебные материалы и понятные разборы. Изучайте программирование и сохраняйте личный прогресс в браузере.';
 
 // Используем общий хедер
 include __DIR__.'/includes/original_header.php';

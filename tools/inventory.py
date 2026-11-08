@@ -14,6 +14,7 @@ def purpose(p):
       'README.md':'Обзор приложения, меню разделов и основные экраны', 'LICENSE':'Условия использования и обязательная атрибуция WDSR.RU',
       'NOTICE':'Сведения правообладателя', 'VERSION':'Номер исходной поставки', 'CHANGELOG.md':'Подтверждённая история версий',
       'SECURITY.md':'Настройки доступа и сообщение об уязвимостях','THIRD_PARTY_NOTICES.md':'Условия сторонних компонентов и изображений',
+      'web/assets/vendor/LICENSE-popper.txt':'Полное уведомление MIT встроенного Popper 2.11.8',
       '.editorconfig':'Единое форматирование текстовых файлов','.gitattributes':'LF для текста и бинарные типы Git','.gitignore':'Исключения локальной конфигурации и данных выполнения',
       'database/demo.sql':'Полная структура и 4 211 учебных записей шести таблиц','database/schema.sql':'Структура шести таблиц без наполнения','database/catalog.json':'Все 48 столбцов и шесть внешних ключей',
       'deploy/router.php':'Локальный HTTP-роутер с явным списком публичных обработчиков','deploy/private-config.example.php':'Образец закрытой конфигурации без пароля','deploy/nginx.conf.example':'Пример маршрутизации Nginx','deploy/php-fpm.conf.example':'Пример отдельного пула PHP-FPM',
@@ -54,6 +55,9 @@ def directory_purpose(d):
     if d not in exact:raise ValueError('Unclassified directory: '+d)
     return exact[d]
 def dump(obj):return json.dumps(obj,ensure_ascii=False,indent=2)+'\n'
+def count_label(number,one,few,many):
+    form=many if 11<=number%100<=14 else (one if number%10==1 else few if 2<=number%10<=4 else many)
+    return str(number)+' '+form
 def generated(paths):
     dirs={'.'}
     for p in paths:
@@ -79,9 +83,25 @@ def generated(paths):
     dt=table([['<code>'+html.escape(d['path'])+'</code>',str(d['direct_files']),str(d['direct_directories']),str(d['files']),html.escape(d['description'])] for d in drows],['Каталог','Файлов напрямую','Подкаталогов напрямую','Файлов рекурсивно','Назначение'])
     result['docs/STRUCTURE.md']='# Полная структура CodeTrainer 1.0.0\n\n'+f'**{len(paths)} файлов · {len(dirs)-1} каталогов** (без корня и служебного `.git`).\n\n'+dt+'\n<details>\n<summary><strong>Полное дерево всех файлов</strong></summary>\n\n```text\n'+'\n'.join(tree)+'\n```\n\n</details>\n\n[Назначение каждого файла](FILE_CATALOG.md) · [Контрольные суммы](SHA256SUMS.txt) · [Индекс](INDEX.md)\n'
     result['docs/REPO_INVENTORY.json']=dump({'version':'1.0.0','date':'2026-11-08','file_count':len(paths),'directory_count':len(dirs)-1,'web_files':sum(p.startswith('web/') for p in paths),'screenshots':sum(p.startswith('screenshots/') for p in paths),'directories':drows})
+    shots=json.loads((ROOT/'docs/SCREENSHOT_CATALOG.json').read_text(encoding='utf-8'))['screenshots']
+    role_names={'public':'Гость','student':'Ученик','admin':'Администратор'}
+    shot_rows=[]
+    for s in shots:
+        png=(ROOT/s['file']).read_bytes()
+        if not png.startswith(b'\x89PNG\r\n\x1a\n'):raise ValueError('Expected PNG: '+s['file'])
+        image_width=int.from_bytes(png[16:20],'big');image_height=int.from_bytes(png[20:24],'big')
+        observed=html.escape(s['state'])
+        if s.get('captureSource'):observed+='<br><small>Источник: '+html.escape(s['captureSource'])+'</small>'
+        if s.get('captureMethod'):observed+='<br><small>Получение: '+html.escape(s['captureMethod'])+'</small>'
+        shot_rows.append([html.escape(s['name']),html.escape(role_names[s['role']])+f'<br>{image_width} × {image_height} px',observed,'<code>'+html.escape(s['route'])+'</code>','<a href="../'+html.escape(s['file'])+'">Открыть снимок</a>'])
+    shot_label=count_label(len(shots),'снимок','снимка','снимков')
+    index=(ROOT/'docs/INDEX.md').read_text(encoding='utf-8')
+    result['docs/INDEX.md']=re.sub(r'(<td>Скриншоты</td><td>)(?:Все|Всего) \d+ изображени[а-я]+',lambda m:m[1]+'Всего '+count_label(len(shots),'изображение','изображения','изображений'),index)
+    result['docs/SCREENSHOTS.md']='# Каталог экранов CodeTrainer\n\n'+f'**{shot_label} версии 1.0.0.** Учебные данные вымышлены. Основной набор снят с публичной демонстрации; изолированные проверки отмечены отдельно. Дата и способ получения новых кадров указаны в машинном каталоге. Ссылки открывают оригиналы; в таблице приведены фактические размеры PNG.\n\n'+table(shot_rows,['Экран','Роль / размер снимка','Наблюдаемое состояние','Адрес','Изображение'],[200,140,300,220,140])+'\n[Карта интерфейса](UI_MAP.md) · [Машинный каталог](SCREENSHOT_CATALOG.json)\n'
     compact=table([['<code>'+html.escape(d['path'])+'</code>',str(d['direct_files']),str(d['direct_directories'])] for d in drows],['Каталог','Файлов напрямую','Подкаталогов напрямую'],[650,175,175])
-    content=f'**{len(paths)} файлов · {len(dirs)-1} каталогов · '+str(sum(p.startswith('web/') for p in paths))+' файла приложения · 71 снимок.**\n\nСостав исходной поставки 1.0.0, ветка `main`. Корень показан отдельно; локальные настройки и данные выполнения находятся вне Git.\n\n<p align="center"><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Полный состав поставки CodeTrainer"></a></p>\n\n<details>\n<summary><strong>📂 Все каталоги и корень · '+str(len(dirs))+' строка</strong></summary>\n\n'+compact+'\n</details>\n\n[Полное дерево](docs/STRUCTURE.md) · [Все файлы и назначение](docs/FILE_CATALOG.md) · [Машиночитаемый состав](docs/REPO_INVENTORY.json) · [SHA-256](docs/SHA256SUMS.txt)\n'
+    content=f'**{len(paths)} файлов · {len(dirs)-1} каталогов · '+str(sum(p.startswith('web/') for p in paths))+' файла приложения · '+shot_label+'.**\n\nСостав исходной поставки 1.0.0, ветка `main`. Корень показан отдельно; локальные настройки и данные выполнения находятся вне Git.\n\n<p align="center"><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Полный состав поставки CodeTrainer"></a></p>\n\n<details>\n<summary><strong>📂 Все каталоги и корень · '+str(len(dirs))+' строка</strong></summary>\n\n'+compact+'\n</details>\n\n[Полное дерево](docs/STRUCTURE.md) · [Все файлы и назначение](docs/FILE_CATALOG.md) · [Машиночитаемый состав](docs/REPO_INVENTORY.json) · [SHA-256](docs/SHA256SUMS.txt)\n'
     readme=(ROOT/'README.md').read_text(encoding='utf-8')
+    readme=re.sub(r'Полный каталог: \d+ сним(?:ок|ка|ков)',lambda m:'Полный каталог: '+shot_label,readme)
     result['README.md']=re.sub(r'(?s)(<!-- repository-inventory:start -->).*?(<!-- repository-inventory:end -->)',lambda m:m[1]+'\n\n'+content+'\n'+m[2],readme)
     body=''
     groups=[('web','Приложение','PHP · стили · скрипты · шрифты'),('database','Учебная база','Дамп · структура · 48 столбцов'),('docs','Документация','Роли · установка · каталоги'),('screenshots','Экраны','Публичная часть · ученик · администратор'),('deploy','Развёртывание','Nginx · PHP-FPM · ошибки'),('tools','Инструменты','Установка · HTTP · состав поставки')]

@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "date": "2026-11-08",
-  "file_count": 245,
+  "file_count": 248,
   "directory_count": 30,
-  "web_files": 103,
-  "screenshots": 71,
+  "web_files": 104,
+  "screenshots": 73,
   "directories": [
     {
       "path": ".",
-      "files": 245,
+      "files": 248,
       "direct_files": 10,
       "direct_directories": 7,
       "description": "Корень поставки"
@@ -78,14 +78,14 @@
     },
     {
       "path": "screenshots",
-      "files": 71,
+      "files": 73,
       "direct_files": 0,
       "direct_directories": 1,
       "description": "Снимки приложения"
     },
     {
       "path": "screenshots/1.0.0",
-      "files": 71,
+      "files": 73,
       "direct_files": 0,
       "direct_directories": 3,
       "description": "Каталог версии 1.0.0"
@@ -99,8 +99,8 @@
     },
     {
       "path": "screenshots/1.0.0/public",
-      "files": 58,
-      "direct_files": 58,
+      "files": 60,
+      "direct_files": 60,
       "direct_directories": 0,
       "description": "Публичные экраны"
     },
@@ -120,7 +120,7 @@
     },
     {
       "path": "web",
-      "files": 103,
+      "files": 104,
       "direct_files": 16,
       "direct_directories": 4,
       "description": "Публичный корень приложения"
@@ -134,7 +134,7 @@
     },
     {
       "path": "web/assets",
-      "files": 61,
+      "files": 62,
       "direct_files": 0,
       "direct_directories": 6,
       "description": "Локальные ресурсы интерфейса"
@@ -176,8 +176,8 @@
     },
     {
       "path": "web/assets/vendor",
-      "files": 18,
-      "direct_files": 2,
+      "files": 19,
+      "direct_files": 3,
       "direct_directories": 2,
       "description": "Локальные сторонние компоненты"
     },

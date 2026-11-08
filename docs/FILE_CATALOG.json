@@ -522,6 +522,14 @@
       "description": "Снимок публичной части: practice-sql-1440"
     },
     {
+      "path": "screenshots/1.0.0/public/practice-storage-warning-1440.png",
+      "description": "Снимок публичной части: practice-storage-warning-1440"
+    },
+    {
+      "path": "screenshots/1.0.0/public/practice-storage-warning-390.png",
+      "description": "Снимок публичной части: practice-storage-warning-390"
+    },
+    {
       "path": "screenshots/1.0.0/public/practice-typescript-1440.png",
       "description": "Снимок публичной части: practice-typescript-1440"
     },
@@ -768,6 +776,10 @@
     {
       "path": "web/assets/original/typescript-original.svg",
       "description": "Локальный логотип typescript-original"
+    },
+    {
+      "path": "web/assets/vendor/LICENSE-popper.txt",
+      "description": "Полное уведомление MIT встроенного Popper 2.11.8"
     },
     {
       "path": "web/assets/vendor/bootstrap.bundle.min.js",

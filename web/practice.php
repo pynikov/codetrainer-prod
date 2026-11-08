@@ -15,6 +15,7 @@ if($question!==null){
 }
 $counts=array_count_values(array_column($curriculum['exercises'],'language'));
 $pageTitle='Тренажёр '.$languages[$language]['name'];$siteName='CodeTrainer';
+$pageDescription='Практика '.$languages[$language]['name'].': 25 заданий с примерами кода, проверкой ответа и объяснениями. Личный прогресс в вашем браузере.';
 $pageStyles=['/assets/css/practice.css?v=20261108-1'];
 $pageCanonical=APP_URL.'/practice.php?language='.$language;
 header('X-Robots-Tag: index, follow');
@@ -29,7 +30,7 @@ include __DIR__.'/includes/original_header.php';
     <nav class="practice-languages" aria-label="Направления обучения">
      <?php foreach($languages as $key=>$details):?><a href="/practice.php?language=<?=e($key)?>" class="practice-language <?=$key===$language?'is-active':''?>" <?=$key===$language?'aria-current="page"':''?>><span class="practice-language-mark language-<?=e($key)?>"><?=e($details['mark'])?></span><span><strong><?=e($details['name'])?></strong><small><?=$counts[$key]??0?> заданий</small></span><span class="practice-language-progress" data-language-progress="<?=e($key)?>">0/<?=$counts[$key]??0?></span></a><?php endforeach;?>
     </nav>
-    <p class="practice-save-note">Ваш прогресс сохраняется в этом браузере. Можно вернуться к любому заданию.</p>
+    <p class="practice-save-note" id="practice-save-note">Ваш прогресс сохраняется в этом браузере. Можно вернуться к любому заданию.</p>
    </aside>
    <section class="practice-workspace" aria-labelledby="practice-language-title">
     <div class="practice-course-head"><div><span class="practice-eyebrow"><?=e($languages[$language]['version'])?></span><h2 id="practice-language-title"><?=e($languages[$language]['name'])?></h2></div><span id="practice-count" class="practice-count">25 заданий</span></div>
@@ -40,6 +41,7 @@ include __DIR__.'/includes/original_header.php';
      <h3 id="practice-title"></h3>
      <pre class="practice-code" id="practice-code-wrap"><code id="practice-code"></code></pre>
      <form id="practice-form"><fieldset><legend id="practice-prompt"></legend><div class="practice-choices" id="practice-choices"></div></fieldset><div class="practice-submit-row"><button type="submit" class="btn btn-primary" id="practice-check">Проверить ответ</button><button type="button" class="practice-text-button" id="practice-reveal">Посмотреть разбор</button></div></form>
+     <p class="practice-storage-warning" id="practice-storage-warning" role="status" aria-live="polite" aria-atomic="true" hidden></p>
      <section class="practice-feedback" id="practice-feedback" role="status" aria-live="polite" hidden><h4 id="practice-feedback-title"></h4><p id="practice-correct"></p><p id="practice-explanation"></p><a id="practice-source" target="_blank" rel="noopener noreferrer">Открыть документацию языка <span aria-hidden="true">↗</span></a></section>
      <div class="practice-bottom"><button type="button" class="btn btn-outline-primary" id="practice-prev">← Предыдущее</button><span id="practice-completed"></span><button type="button" class="btn btn-primary" id="practice-next">Следующее →</button></div>
     </article>

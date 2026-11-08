@@ -5,7 +5,8 @@
 <table width="100%">
 <thead><tr><th align="left">Компонент</th><th align="left">Использование</th><th align="left">Лицензия и источник</th></tr></thead>
 <tbody>
-<tr><td>Bootstrap 5.3.8</td><td>CSS и JavaScript публичных страниц; комплект включает Popper.</td><td><a href="docs/licenses/bootstrap-MIT.txt">MIT, Bootstrap authors</a>; лицензия Popper сохранена в заголовке bundle.</td></tr>
+<tr><td>Bootstrap 5.3.8</td><td>CSS и JavaScript публичных страниц; комплект включает Popper.</td><td><a href="docs/licenses/bootstrap-MIT.txt">MIT, Bootstrap authors</a>.</td></tr>
+<tr><td>Popper 2.11.8</td><td>Встроен в Bootstrap bundle; размещение меню и подсказок.</td><td><a href="web/assets/vendor/LICENSE-popper.txt">MIT, Federico Zivolo</a>; <a href="https://github.com/twbs/bootstrap/blob/v5.3.8/package-lock.json">версия в исходной сборке Bootstrap</a>.</td></tr>
 <tr><td>Font Awesome Free 6.7.2</td><td>Иконки, CSS и веб-шрифты.</td><td><a href="web/assets/vendor/fontawesome/LICENSE.txt">Fonticons, Inc.: CC BY 4.0 для иконок, SIL OFL 1.1 для шрифтов, MIT для кода</a>.</td></tr>
 <tr><td>Montserrat</td><td>Локальные WOFF2-шрифты.</td><td><a href="docs/licenses/montserrat-OFL.txt">SIL OFL 1.1, The Montserrat Project Authors</a>.</td></tr>
 <tr><td>Roboto</td><td>Локальные WOFF2-шрифты.</td><td><a href="docs/licenses/roboto-OFL.txt">SIL OFL 1.1, The Roboto Project Authors</a>; сведения конкретных файлов сохранены в каталоге источников.</td></tr>

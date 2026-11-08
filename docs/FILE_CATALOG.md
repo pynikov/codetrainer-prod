@@ -1,6 +1,6 @@
 # Полный каталог файлов CodeTrainer 1.0.0
 
-В поставке **245 файлов**. Локальные настройки, сессии и пользовательские вложения в каталог не входят.
+В поставке **248 файлов**. Локальные настройки, сессии и пользовательские вложения в каталог не входят.
 
 <details>
 <summary><strong>.github — 1</strong></summary>
@@ -99,7 +99,7 @@
 </details>
 
 <details>
-<summary><strong>screenshots — 71</strong></summary>
+<summary><strong>screenshots — 73</strong></summary>
 
 <table width="100%">
 <thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead>
@@ -168,6 +168,8 @@
 <tr><td><a href="../screenshots/1.0.0/public/practice-python-390.png"><code>screenshots/1.0.0/public/practice-python-390.png</code></a></td><td>Снимок публичной части: practice-python-390</td></tr>
 <tr><td><a href="../screenshots/1.0.0/public/practice-rust-1440.png"><code>screenshots/1.0.0/public/practice-rust-1440.png</code></a></td><td>Снимок публичной части: practice-rust-1440</td></tr>
 <tr><td><a href="../screenshots/1.0.0/public/practice-sql-1440.png"><code>screenshots/1.0.0/public/practice-sql-1440.png</code></a></td><td>Снимок публичной части: practice-sql-1440</td></tr>
+<tr><td><a href="../screenshots/1.0.0/public/practice-storage-warning-1440.png"><code>screenshots/1.0.0/public/practice-storage-warning-1440.png</code></a></td><td>Снимок публичной части: practice-storage-warning-1440</td></tr>
+<tr><td><a href="../screenshots/1.0.0/public/practice-storage-warning-390.png"><code>screenshots/1.0.0/public/practice-storage-warning-390.png</code></a></td><td>Снимок публичной части: practice-storage-warning-390</td></tr>
 <tr><td><a href="../screenshots/1.0.0/public/practice-typescript-1440.png"><code>screenshots/1.0.0/public/practice-typescript-1440.png</code></a></td><td>Снимок публичной части: practice-typescript-1440</td></tr>
 <tr><td><a href="../screenshots/1.0.0/student/01-profile-1440.png"><code>screenshots/1.0.0/student/01-profile-1440.png</code></a></td><td>Снимок кабинета ученика: 01-profile-1440</td></tr>
 <tr><td><a href="../screenshots/1.0.0/student/01-profile-390.png"><code>screenshots/1.0.0/student/01-profile-390.png</code></a></td><td>Снимок кабинета ученика: 01-profile-390</td></tr>
@@ -195,7 +197,7 @@
 </details>
 
 <details>
-<summary><strong>web — 103</strong></summary>
+<summary><strong>web — 104</strong></summary>
 
 <table width="100%">
 <thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead>
@@ -250,6 +252,7 @@
 <tr><td><a href="../web/assets/original/scala-original.svg"><code>web/assets/original/scala-original.svg</code></a></td><td>Локальный логотип scala-original</td></tr>
 <tr><td><a href="../web/assets/original/swift-original.svg"><code>web/assets/original/swift-original.svg</code></a></td><td>Локальный логотип swift-original</td></tr>
 <tr><td><a href="../web/assets/original/typescript-original.svg"><code>web/assets/original/typescript-original.svg</code></a></td><td>Локальный логотип typescript-original</td></tr>
+<tr><td><a href="../web/assets/vendor/LICENSE-popper.txt"><code>web/assets/vendor/LICENSE-popper.txt</code></a></td><td>Полное уведомление MIT встроенного Popper 2.11.8</td></tr>
 <tr><td><a href="../web/assets/vendor/bootstrap.bundle.min.js"><code>web/assets/vendor/bootstrap.bundle.min.js</code></a></td><td>Bootstrap и встроенные зависимости</td></tr>
 <tr><td><a href="../web/assets/vendor/bootstrap.min.css"><code>web/assets/vendor/bootstrap.min.css</code></a></td><td>Оформление Bootstrap</td></tr>
 <tr><td><a href="../web/assets/vendor/fontawesome/LICENSE.txt"><code>web/assets/vendor/fontawesome/LICENSE.txt</code></a></td><td>Font Awesome Free: LICENSE.txt</td></tr>

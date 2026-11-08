@@ -2,11 +2,39 @@
 document.addEventListener('DOMContentLoaded',()=>{
  const root=document.getElementById('practice-main'),bank=window.CT_PRACTICE_BANK;if(!root||!bank)return;
  const all=bank.exercises,items=all.filter(q=>q.language===root.dataset.language),key='codetrainer.practice.v1';if(!items.length)return;
- let progress={};try{const raw=JSON.parse(localStorage.getItem(key)||'{}');if(raw&&typeof raw==='object'&&!Array.isArray(raw))for(const[id,v]of Object.entries(raw)){if(/^\d{1,4}$/.test(id)&&all.some(q=>q.id===Number(id))&&v&&typeof v==='object')progress[id]={passed:v.passed===true,attempts:Number.isSafeInteger(v.attempts)&&v.attempts>=0?v.attempts:0};}}catch{}
+ function readProgress(){
+  const raw=JSON.parse(localStorage.getItem(key)||'{}'),saved={};
+  if(!raw||typeof raw!=='object'||Array.isArray(raw))throw new TypeError('Invalid practice progress');
+  for(const[id,v]of Object.entries(raw))if(/^\d{1,4}$/.test(id)&&all.some(q=>q.id===Number(id))&&v&&typeof v==='object')saved[id]={passed:v.passed===true,attempts:Number.isSafeInteger(v.attempts)&&v.attempts>=0?v.attempts:0};
+  return saved;
+ }
+ let progress={},readFailed=false;
+ const storageNote=document.getElementById('practice-save-note'),storageWarning=document.getElementById('practice-storage-warning');
+ function storageStatus(state,message){
+  if(storageNote){storageNote.dataset.state=state;storageNote.textContent=message;}
+  if(storageWarning){storageWarning.hidden=state!=='unavailable';storageWarning.textContent=state==='unavailable'?message:'';}
+ }
+ const readyMessage='Ваш прогресс сохраняется в этом браузере. Можно вернуться к любому заданию.';
+ const readErrorMessage='Не удалось прочитать сохранённый прогресс. Новые ответы доступны только на этой странице и могут потеряться после перехода, обновления или закрытия.';
+ try{progress=readProgress();storageStatus('ready',readyMessage);}catch{readFailed=true;storageStatus('unavailable',readErrorMessage);}
  const $=id=>document.getElementById('practice-'+id),nav=$('question-nav'),choices=$('choices'),feedback=$('feedback'),form=$('form');
  let index=Math.max(0,items.findIndex(q=>q.id===Number(root.dataset.initial)));if(!Number(root.dataset.initial)){const next=items.findIndex(q=>!progress[q.id]?.passed);if(next>=0)index=next;}
  let selected=null,checked=false;
- function save(){try{localStorage.setItem(key,JSON.stringify(progress));}catch{}}
+ function save(){
+  if(readFailed){
+   try{
+    const saved=readProgress();
+    for(const[id,value]of Object.entries(progress)){const previous=saved[id]||{passed:false,attempts:0};saved[id]={passed:previous.passed||value.passed,attempts:Math.min(Number.MAX_SAFE_INTEGER,previous.attempts+value.attempts)};}
+    progress=saved;readFailed=false;
+   }catch{storageStatus('unavailable',readErrorMessage);return false;}
+  }
+  try{localStorage.setItem(key,JSON.stringify(progress));storageStatus('saved','Прогресс сохранён в этом браузере. Можно вернуться к любому заданию.');return true;}
+  catch(error){
+   const quota=error&&['QuotaExceededError','NS_ERROR_DOM_QUOTA_REACHED'].includes(error.name);
+   storageStatus('unavailable',quota?'В хранилище браузера недостаточно места. Новые результаты пока доступны только на этой странице и могут потеряться после перехода, обновления или закрытия.':'Не удалось сохранить прогресс в браузере. Новые результаты доступны только на этой странице и могут потеряться после перехода, обновления или закрытия.');
+   return false;
+  }
+ }
  function update(){
   const passed=items.filter(q=>progress[q.id]?.passed).length;$('completed').textContent=`Решено ${passed} из ${items.length}`;$('count').textContent=`${items.length} заданий`;$('progress-fill').style.width=(passed/items.length*100)+'%';
   const track=document.querySelector('.practice-progress-track');track.setAttribute('aria-valuenow',passed);track.setAttribute('aria-valuemax',items.length);

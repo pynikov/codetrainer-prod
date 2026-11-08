@@ -10,6 +10,7 @@
 <tr><td>MySQL</td><td>8.0; исходная установка 8.0.46</td><td>Шесть таблиц каталога и истории</td></tr>
 <tr><td>HTML / CSS / JavaScript</td><td>Браузер без сборки</td><td>Интерфейс и интерактивная практика</td></tr>
 <tr><td>Bootstrap</td><td>5.3.8</td><td>Локальные компоненты публичной части</td></tr>
+<tr><td>Popper</td><td>2.11.8; встроен в Bootstrap bundle</td><td>Размещение выпадающих меню и подсказок</td></tr>
 <tr><td>Font Awesome Free</td><td>6.7.2</td><td>Локальные иконки и шрифты</td></tr>
 <tr><td>Montserrat</td><td>9.000</td><td>Заголовки и оформление</td></tr>
 <tr><td>Roboto</td><td>3.015; 2026</td><td>Основной текст и управление</td></tr>

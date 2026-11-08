@@ -73,8 +73,12 @@ require(len(re.findall(r'CREATE TABLE ',dump))==6 and 'INSERT INTO' in dump,'Ful
 require(not re.search(r'^\s*(?:CREATE DATABASE|USE )',dump,re.M|re.I),'Dump fixes the database name')
 screens=json.loads((R/'docs/SCREENSHOT_CATALOG.json').read_text(encoding='utf-8'))
 items=screens['screenshots'] if isinstance(screens,dict) else screens
-require(len(items)==71,'Screenshot count')
-for s in items:require((R/s['file']).is_file(),'Missing screenshot '+s['file'])
+require(len(items)==len(list((R/'screenshots').rglob('*.png'))),'Screenshot file/catalogue count differs')
+require(len({s['file'] for s in items})==len(items),'Duplicate screenshot catalogue entry')
+for s in items:
+    require((R/s['file']).is_file(),'Missing screenshot '+s['file'])
+    require(bool(s.get('state','').strip()),'Missing observed screenshot state: '+s['file'])
+require('Наблюдаемое состояние' in (R/'docs/SCREENSHOTS.md').read_text(encoding='utf-8'),'Screenshot states not shown in catalogue')
 cur=json.loads((R/'web/includes/exercise-curriculum.json').read_text(encoding='utf-8'))
 require(len(cur['languages'])==12 and len(cur['exercises'])==300,'Actual practice bank count')
 require(len({e['id'] for e in cur['exercises']})==300,'Duplicate practice IDs')
@@ -92,7 +96,13 @@ for f in svgs:
     require(len(ids)==len(set(ids)),'Duplicate SVG ids: '+f.name)
 asset=json.loads((R/'docs/ASSET_SOURCES.json').read_text(encoding='utf-8'))
 for a in asset['photos']:require(hashlib.sha256((R/a['file']).read_bytes()).hexdigest()==a['sha256'],'Photo SHA mismatch')
+license_sources=json.loads((R/'docs/licenses/SOURCES.json').read_text(encoding='utf-8'))
+for source in license_sources:
+    require(hashlib.sha256((R/source['file']).read_bytes()).hexdigest()==source['sha256'],'License SHA mismatch: '+source['file'])
+popper=next((s for s in license_sources if s.get('component')=='@popperjs/core'),None)
+require(popper is not None and popper.get('version')=='2.11.8','Bundled Popper source/version missing')
+if popper:require(hashlib.sha256((R/'web/assets/vendor/bootstrap.bundle.min.js').read_bytes()).hexdigest()==popper['bundle_sha256'],'Bundled Bootstrap differs from documented Popper source')
 subprocess.run([sys.executable,str(R/'tools/inventory.py'),'--check'],check=True)
 if errors:
     print('\n'.join('FAIL: '+e for e in errors));raise SystemExit(1)
-print(f'PASS: {links} local documentation links; 5 diagrams; 71 screenshots; 6 base tables / 48 columns / 6 FK; LF and inventory')
+print(f'PASS: {links} local documentation links; 5 diagrams; {len(items)} screenshots; 6 base tables / 48 columns / 6 FK; LF and inventory')

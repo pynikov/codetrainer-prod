@@ -38,7 +38,7 @@
       "width": 1440,
       "height": 1000,
       "fullPage": true,
-      "state": "",
+      "state": "Описание обучения, браузерной практики и учебных кабинетов.",
       "version": "1.0.0",
       "capturedAt": "2026-11-08"
     },
@@ -51,7 +51,7 @@
       "width": 1440,
       "height": 1000,
       "fullPage": true,
-      "state": "",
+      "state": "Каталог направлений без фильтра уровня; карточки тем и количество вопросов.",
       "version": "1.0.0",
       "capturedAt": "2026-11-08"
     },
@@ -64,7 +64,7 @@
       "width": 1440,
       "height": 1000,
       "fullPage": false,
-      "state": "",
+      "state": "Первая страница вопросов без поискового запроса и фильтров.",
       "version": "1.0.0",
       "capturedAt": "2026-11-08"
     },
@@ -77,7 +77,7 @@
       "width": 1440,
       "height": 1000,
       "fullPage": false,
-      "state": "",
+      "state": "Поисковый запрос Python и соответствующий список вопросов.",
       "version": "1.0.0",
       "capturedAt": "2026-11-08"
     },
@@ -90,7 +90,7 @@
       "width": 1440,
       "height": 1000,
       "fullPage": false,
-      "state": "",
+      "state": "Общий каталог учебных материалов; все направления, пустой поиск.",
       "version": "1.0.0",
       "capturedAt": "2026-11-08"
     },
@@ -553,14 +553,19 @@
       "id": "practice-python",
       "role": "public",
       "name": "Тренажёр Python",
-      "route": "/practice.php?language=python",
+      "route": "/practice.php?language=python&question=1",
       "file": "screenshots/1.0.0/public/practice-python-1440.png",
       "width": 1440,
       "height": 1000,
       "fullPage": true,
-      "state": "Первое задание, выбор ответа и навигация направления",
+      "state": "Первое задание Python, варианты ответа и навигация. Обычное сохранение в браузере.",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "capturedAtUtc": "2026-11-08T18:44:44.680Z",
+      "imageWidth": 1440,
+      "imageHeight": 2000,
+      "captureMethod": "Автоматический снимок Edge в отдельном временном профиле; не CUA.",
+      "captureSource": "Изолированная копия приложения, обычная браузерная практика."
     },
     {
       "id": "practice-javascript",
@@ -708,15 +713,20 @@
     {
       "id": "08-practice-feedback",
       "role": "public",
-      "name": "Разбор ответа",
-      "route": "/practice.php?language=python",
+      "name": "Разбор ответа, фрагмент страницы",
+      "route": "/practice.php?language=python&question=1",
       "file": "screenshots/1.0.0/public/08-practice-feedback-1440.png",
       "width": 1440,
       "height": 1000,
-      "fullPage": true,
-      "state": "Выбран ответ, показаны результат и объяснение",
+      "fullPage": false,
+      "state": "Выбран верный ответ, показаны результат, объяснение и подтверждение сохранения в браузере. Фрагмент страницы.",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "capturedAtUtc": "2026-11-08T17:54:52.811737+00:00",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "captureMethod": "Автоматический снимок Edge в отдельном временном профиле; не CUA.",
+      "captureSource": "Изолированная копия приложения, обычная браузерная практика."
     },
     {
       "id": "01-home",
@@ -727,7 +737,7 @@
       "width": 390,
       "height": 1000,
       "fullPage": true,
-      "state": "",
+      "state": "Главная страница в мобильном виде: направления обучения и форматы занятий.",
       "version": "1.0.0",
       "capturedAt": "2026-11-08"
     },
@@ -740,22 +750,27 @@
       "width": 390,
       "height": 1000,
       "fullPage": true,
-      "state": "",
+      "state": "Выбор ученика или администратора; вход без пароля, мобильный вид.",
       "version": "1.0.0",
       "capturedAt": "2026-11-08"
     },
     {
       "id": "practice-python",
       "role": "public",
-      "name": "Тренажёр на телефоне",
-      "route": "/practice.php?language=python",
+      "name": "Тренажёр Python на телефоне",
+      "route": "/practice.php?language=python&question=1",
       "file": "screenshots/1.0.0/public/practice-python-390.png",
       "width": 390,
       "height": 1000,
       "fullPage": true,
-      "state": "",
+      "state": "Первое задание Python, варианты ответа и навигация; мобильный вид.",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "capturedAtUtc": "2026-11-08T18:44:46.038Z",
+      "imageWidth": 390,
+      "imageHeight": 3394,
+      "captureMethod": "Автоматический снимок Edge в отдельном временном профиле; не CUA.",
+      "captureSource": "Изолированная копия приложения, обычная браузерная практика."
     },
     {
       "id": "01-profile",
@@ -818,7 +833,7 @@
       "width": 390,
       "height": 1000,
       "fullPage": true,
-      "state": "",
+      "state": "Учебный профиль ученика и показатели подготовленной истории; мобильный вид.",
       "version": "1.0.0",
       "capturedAt": "2026-11-08"
     },
@@ -831,7 +846,7 @@
       "width": 390,
       "height": 1000,
       "fullPage": false,
-      "state": "",
+      "state": "Первая страница истории ученика, выбраны все состояния; мобильный вид.",
       "version": "1.0.0",
       "capturedAt": "2026-11-08"
     },
@@ -909,7 +924,7 @@
       "width": 390,
       "height": 1000,
       "fullPage": true,
-      "state": "",
+      "state": "Обзор администратора и показатели учебного набора; мобильный вид.",
       "version": "1.0.0",
       "capturedAt": "2026-11-08"
     },
@@ -922,9 +937,46 @@
       "width": 390,
       "height": 1000,
       "fullPage": true,
-      "state": "",
+      "state": "Настройки демонстрации, направления и хранение прогресса; мобильный вид.",
       "version": "1.0.0",
       "capturedAt": "2026-11-08"
+    },
+    {
+      "id": "practice-storage-warning",
+      "role": "public",
+      "name": "Отказ сохранения прогресса",
+      "route": "/practice.php?language=python&question=1",
+      "file": "screenshots/1.0.0/public/practice-storage-warning-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "fullPage": false,
+      "state": "Проверка отказа localStorage: ответ проверен, новые результаты остаются только в памяти страницы; показано предупреждение. Фрагмент страницы.",
+      "version": "1.0.0",
+      "capturedAt": "2026-11-08",
+      "capturedAtUtc": "2026-11-08T17:54:54.472608+00:00",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "captureMethod": "Автоматический снимок Edge в отдельном временном профиле; не CUA.",
+      "captureSource": "Изолированная копия приложения: контролируемый отказ записи localStorage. Не обычное production-состояние."
+    },
+    {
+      "id": "practice-storage-warning",
+      "role": "public",
+      "name": "Отказ сохранения прогресса на телефоне",
+      "route": "/practice.php?language=python&question=1",
+      "file": "screenshots/1.0.0/public/practice-storage-warning-390.png",
+      "width": 390,
+      "height": 1000,
+      "fullPage": false,
+      "state": "Проверка отказа localStorage: предупреждение о несохранённых результатах; мобильный фрагмент страницы.",
+      "version": "1.0.0",
+      "capturedAt": "2026-11-08",
+      "capturedAtUtc": "2026-11-08T17:54:59.391494+00:00",
+      "imageWidth": 390,
+      "imageHeight": 1000,
+      "captureMethod": "Автоматический снимок Edge в отдельном временном профиле; не CUA.",
+      "captureSource": "Изолированная копия приложения: контролируемый отказ записи localStorage. Не обычное production-состояние."
     }
-  ]
+  ],
+  "sourceNote": "Адрес source обозначает продукт. Если кадр получен в изолированной копии или при контролируемом отказе, это явно указано в captureSource и captureMethod соответствующей записи."
 }

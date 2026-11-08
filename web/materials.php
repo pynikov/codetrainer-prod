@@ -5,6 +5,7 @@ $all=ctMaterials();$language=$_GET['language']??'';$lesson=$_GET['lesson']??'';$
 if(mb_strlen($search)>100){ctPublicError(400,'Слишком длинный запрос','Введите не более 100 символов.');}
 if($language!==''&&!isset($all[$language])){ctPublicError(404,'Направление не найдено','Выберите язык из каталога учебных материалов.');}
 if($lesson!==''&&($language===''||!isset($all[$language]['lessons'][$lesson]))){ctPublicError(404,'Материал не найден','Вернитесь к материалам и выберите существующую тему.');}
+$pageDescription=$lesson!==''?mb_strimwidth($all[$language]['lessons'][$lesson][1],0,170,'…'):($language!==''?'Учебные материалы '.$all[$language]['name'].': объяснения, примеры кода и самостоятельные задачи.':'35 учебных материалов по 20 направлениям: объяснения, примеры кода и задачи для самостоятельной практики.');
 $pageTitle=$lesson!==''?$all[$language]['lessons'][$lesson][0]:($language!==''?'Материалы '.$all[$language]['name']:'Учебные материалы');$pageCanonical=APP_URL.'/materials.php'.($language!==''?'?language='.rawurlencode($language).($lesson!==''?'&lesson='.rawurlencode($lesson):''):'');$pageStyles=['/assets/css/ui-components.css?v=20261108-1'];include __DIR__.'/includes/original_header.php';
 ?>
 <main class="container py-5 ct-materials" id="main"><a class="d-inline-block mb-3" href="/">← На главную</a><h1><?=e($pageTitle)?></h1>

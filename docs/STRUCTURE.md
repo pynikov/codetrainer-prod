@@ -1,11 +1,11 @@
 # Полная структура CodeTrainer 1.0.0
 
-**245 файлов · 30 каталогов** (без корня и служебного `.git`).
+**248 файлов · 30 каталогов** (без корня и служебного `.git`).
 
 <table width="100%">
 <thead><tr><th align="left">Каталог</th><th align="left">Файлов напрямую</th><th align="left">Подкаталогов напрямую</th><th align="left">Файлов рекурсивно</th><th align="left">Назначение</th></tr></thead>
 <tbody>
-<tr><td><code>.</code></td><td>10</td><td>7</td><td>245</td><td>Корень поставки</td></tr>
+<tr><td><code>.</code></td><td>10</td><td>7</td><td>248</td><td>Корень поставки</td></tr>
 <tr><td><code>.github</code></td><td>0</td><td>1</td><td>1</td><td>Настройки GitHub</td></tr>
 <tr><td><code>.github/workflows</code></td><td>1</td><td>0</td><td>1</td><td>Автоматические проверки</td></tr>
 <tr><td><code>database</code></td><td>3</td><td>0</td><td>3</td><td>Полный учебный дамп, структура и каталог</td></tr>
@@ -15,21 +15,21 @@
 <tr><td><code>docs/assets</code></td><td>5</td><td>1</td><td>17</td><td>Пять схем приложения</td></tr>
 <tr><td><code>docs/assets/technology-logos</code></td><td>12</td><td>0</td><td>12</td><td>Оригинальные логотипы Devicon</td></tr>
 <tr><td><code>docs/licenses</code></td><td>4</td><td>0</td><td>4</td><td>Тексты лицензий</td></tr>
-<tr><td><code>screenshots</code></td><td>0</td><td>1</td><td>71</td><td>Снимки приложения</td></tr>
-<tr><td><code>screenshots/1.0.0</code></td><td>0</td><td>3</td><td>71</td><td>Каталог версии 1.0.0</td></tr>
+<tr><td><code>screenshots</code></td><td>0</td><td>1</td><td>73</td><td>Снимки приложения</td></tr>
+<tr><td><code>screenshots/1.0.0</code></td><td>0</td><td>3</td><td>73</td><td>Каталог версии 1.0.0</td></tr>
 <tr><td><code>screenshots/1.0.0/admin</code></td><td>7</td><td>0</td><td>7</td><td>Административные экраны</td></tr>
-<tr><td><code>screenshots/1.0.0/public</code></td><td>58</td><td>0</td><td>58</td><td>Публичные экраны</td></tr>
+<tr><td><code>screenshots/1.0.0/public</code></td><td>60</td><td>0</td><td>60</td><td>Публичные экраны</td></tr>
 <tr><td><code>screenshots/1.0.0/student</code></td><td>6</td><td>0</td><td>6</td><td>Кабинет ученика</td></tr>
 <tr><td><code>tools</code></td><td>5</td><td>0</td><td>5</td><td>Проверка установки и состава поставки</td></tr>
-<tr><td><code>web</code></td><td>16</td><td>4</td><td>103</td><td>Публичный корень приложения</td></tr>
+<tr><td><code>web</code></td><td>16</td><td>4</td><td>104</td><td>Публичный корень приложения</td></tr>
 <tr><td><code>web/admin</code></td><td>5</td><td>0</td><td>5</td><td>Пять разделов администратора</td></tr>
-<tr><td><code>web/assets</code></td><td>0</td><td>6</td><td>61</td><td>Локальные ресурсы интерфейса</td></tr>
+<tr><td><code>web/assets</code></td><td>0</td><td>6</td><td>62</td><td>Локальные ресурсы интерфейса</td></tr>
 <tr><td><code>web/assets/css</code></td><td>8</td><td>0</td><td>8</td><td>Стили приложения</td></tr>
 <tr><td><code>web/assets/fonts</code></td><td>7</td><td>0</td><td>7</td><td>Шрифты исходного оформления</td></tr>
 <tr><td><code>web/assets/img</code></td><td>1</td><td>0</td><td>1</td><td>Логотип приложения</td></tr>
 <tr><td><code>web/assets/js</code></td><td>4</td><td>0</td><td>4</td><td>Интерактивные компоненты</td></tr>
 <tr><td><code>web/assets/original</code></td><td>23</td><td>0</td><td>23</td><td>Исходные логотипы и иллюстрации</td></tr>
-<tr><td><code>web/assets/vendor</code></td><td>2</td><td>2</td><td>18</td><td>Локальные сторонние компоненты</td></tr>
+<tr><td><code>web/assets/vendor</code></td><td>3</td><td>2</td><td>19</td><td>Локальные сторонние компоненты</td></tr>
 <tr><td><code>web/assets/vendor/fontawesome</code></td><td>1</td><td>2</td><td>6</td><td>Иконки и лицензия Font Awesome</td></tr>
 <tr><td><code>web/assets/vendor/fontawesome/css</code></td><td>1</td><td>0</td><td>1</td><td>Стили иконок</td></tr>
 <tr><td><code>web/assets/vendor/fontawesome/webfonts</code></td><td>4</td><td>0</td><td>4</td><td>Шрифты иконок</td></tr>
@@ -186,6 +186,8 @@ codetrainer-prod/
         practice-python-390.png
         practice-rust-1440.png
         practice-sql-1440.png
+        practice-storage-warning-1440.png
+        practice-storage-warning-390.png
         practice-typescript-1440.png
       student/
         01-profile-1440.png
@@ -259,6 +261,7 @@ codetrainer-prod/
         swift-original.svg
         typescript-original.svg
       vendor/
+        LICENSE-popper.txt
         bootstrap.bundle.min.js
         bootstrap.min.css
         fontawesome/

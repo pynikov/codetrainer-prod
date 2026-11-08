@@ -9,6 +9,9 @@ if (!isset($siteName)) {
 if (!isset($pageTitle)) {
     $pageTitle = "Интерактивная платформа для обучения программированию";
 }
+if (!isset($pageDescription)) {
+    $pageDescription = 'CodeTrainer: учебные материалы, вопросы и интерактивная практика программирования с объяснениями и личным прогрессом в браузере.';
+}
 ?>
 <!DOCTYPE html>
 <html lang="ru">
@@ -16,6 +19,7 @@ if (!isset($pageTitle)) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?=e($pageTitle)?> - <?=e($siteName)?></title>
+    <meta name="description" content="<?=e($pageDescription)?>">
     <!-- Bootstrap CSS -->
     <link href="/assets/vendor/bootstrap.min.css" rel="stylesheet">
     <!-- Font Awesome -->

@@ -63,7 +63,7 @@
 
 Реальные экраны CodeTrainer с учебным наполнением. Снимки версии 1.0.0 получены 08.11.2026. Каждый экран раскрывается отдельно и открывается в полном размере.
 
-[Полный каталог: 71 снимок](docs/SCREENSHOTS.md) · [Карта интерфейса](docs/UI_MAP.md).
+[Полный каталог: 73 снимка](docs/SCREENSHOTS.md) · [Карта интерфейса](docs/UI_MAP.md).
 
 <details>
 <summary><strong>💻 Главная страница</strong></summary>
@@ -189,7 +189,7 @@
 
 <!-- repository-inventory:start -->
 
-**245 файлов · 30 каталогов · 103 файла приложения · 71 снимок.**
+**248 файлов · 30 каталогов · 104 файла приложения · 73 снимка.**
 
 Состав исходной поставки 1.0.0, ветка `main`. Корень показан отдельно; локальные настройки и данные выполнения находятся вне Git.
 
@@ -214,7 +214,7 @@
 <tr><td><code>screenshots</code></td><td>0</td><td>1</td></tr>
 <tr><td><code>screenshots/1.0.0</code></td><td>0</td><td>3</td></tr>
 <tr><td><code>screenshots/1.0.0/admin</code></td><td>7</td><td>0</td></tr>
-<tr><td><code>screenshots/1.0.0/public</code></td><td>58</td><td>0</td></tr>
+<tr><td><code>screenshots/1.0.0/public</code></td><td>60</td><td>0</td></tr>
 <tr><td><code>screenshots/1.0.0/student</code></td><td>6</td><td>0</td></tr>
 <tr><td><code>tools</code></td><td>5</td><td>0</td></tr>
 <tr><td><code>web</code></td><td>16</td><td>4</td></tr>
@@ -225,7 +225,7 @@
 <tr><td><code>web/assets/img</code></td><td>1</td><td>0</td></tr>
 <tr><td><code>web/assets/js</code></td><td>4</td><td>0</td></tr>
 <tr><td><code>web/assets/original</code></td><td>23</td><td>0</td></tr>
-<tr><td><code>web/assets/vendor</code></td><td>2</td><td>2</td></tr>
+<tr><td><code>web/assets/vendor</code></td><td>3</td><td>2</td></tr>
 <tr><td><code>web/assets/vendor/fontawesome</code></td><td>1</td><td>2</td></tr>
 <tr><td><code>web/assets/vendor/fontawesome/css</code></td><td>1</td><td>0</td></tr>
 <tr><td><code>web/assets/vendor/fontawesome/webfonts</code></td><td>4</td><td>0</td></tr>
@@ -528,7 +528,7 @@
 
 <p align="center"><a href="docs/assets/readme-technologies.svg"><img src="docs/assets/readme-technologies.svg" width="1000" alt="Основные технологии CodeTrainer: 10 локальных оригинальных логотипов"></a></p>
 <details>
-<summary><strong>🧰 Технологии, версии и применение · 15 записей</strong></summary>
+<summary><strong>🧰 Технологии, версии и применение · 16 записей</strong></summary>
 
 <table width="100%">
 <thead><tr><th align="left" width="250">Технология</th><th align="left" width="450">Версия / состав</th><th align="left" width="300">Применение</th></tr></thead>
@@ -540,6 +540,7 @@
 <tr><td>MySQL</td><td>8.0; исходная установка 8.0.46</td><td>Шесть таблиц каталога и истории</td></tr>
 <tr><td>HTML / CSS / JavaScript</td><td>Браузер без сборки</td><td>Интерфейс и интерактивная практика</td></tr>
 <tr><td>Bootstrap</td><td>5.3.8</td><td>Локальные компоненты публичной части</td></tr>
+<tr><td>Popper</td><td>2.11.8; встроен в Bootstrap bundle</td><td>Размещение выпадающих меню и подсказок</td></tr>
 <tr><td>Font Awesome Free</td><td>6.7.2</td><td>Локальные иконки и шрифты</td></tr>
 <tr><td>Montserrat</td><td>9.000</td><td>Заголовки и оформление</td></tr>
 <tr><td>Roboto</td><td>3.015; 2026</td><td>Основной текст и управление</td></tr>

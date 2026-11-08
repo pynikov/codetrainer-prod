@@ -7,7 +7,7 @@
 <tr><td>Установка</td><td>Среда, SQL и конфигурация</td><td><a href="INSTALL.md">INSTALL.md</a></td></tr>
 <tr><td>Занятия</td><td>Практика и история</td><td><a href="WORKFLOWS.md">WORKFLOWS.md</a></td></tr>
 <tr><td>Карта интерфейса</td><td>Экраны и вложенные действия</td><td><a href="UI_MAP.md">UI_MAP.md</a></td></tr>
-<tr><td>Скриншоты</td><td>Все 71 изображение</td><td><a href="SCREENSHOTS.md">SCREENSHOTS.md</a></td></tr>
+<tr><td>Скриншоты</td><td>Всего 73 изображения</td><td><a href="SCREENSHOTS.md">SCREENSHOTS.md</a></td></tr>
 <tr><td>HTTP и формы</td><td>Все 22 адреса и 7 форм</td><td><a href="ROUTES.md">ROUTES.md</a></td></tr>
 <tr><td>Материалы</td><td>Каталог 35 тем</td><td><a href="MATERIALS.md">MATERIALS.md</a></td></tr>
 <tr><td>База данных</td><td>6 таблиц, 48 столбцов, ключи</td><td><a href="DATABASE.md">DATABASE.md</a></td></tr>
