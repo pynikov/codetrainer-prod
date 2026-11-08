@@ -1,0 +1,15 @@
+# Local settings and runtime data
+.env
+.env.local
+private/
+runtime/
+deploy/config.local.php
+web/logs/
+web/cache/
+web/.cache/
+*.log
+*.pid
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

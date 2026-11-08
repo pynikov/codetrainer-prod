@@ -1,0 +1,227 @@
+{
+  "version": "1.0.0",
+  "date": "2026-11-08",
+  "file_count": 245,
+  "directory_count": 30,
+  "web_files": 103,
+  "screenshots": 71,
+  "directories": [
+    {
+      "path": ".",
+      "files": 245,
+      "direct_files": 10,
+      "direct_directories": 7,
+      "description": "Корень поставки"
+    },
+    {
+      "path": ".github",
+      "files": 1,
+      "direct_files": 0,
+      "direct_directories": 1,
+      "description": "Настройки GitHub"
+    },
+    {
+      "path": ".github/workflows",
+      "files": 1,
+      "direct_files": 1,
+      "direct_directories": 0,
+      "description": "Автоматические проверки"
+    },
+    {
+      "path": "database",
+      "files": 3,
+      "direct_files": 3,
+      "direct_directories": 0,
+      "description": "Полный учебный дамп, структура и каталог"
+    },
+    {
+      "path": "deploy",
+      "files": 12,
+      "direct_files": 4,
+      "direct_directories": 1,
+      "description": "Образцы развёртывания"
+    },
+    {
+      "path": "deploy/errors",
+      "files": 8,
+      "direct_files": 8,
+      "direct_directories": 0,
+      "description": "Оформленные серверные ошибки"
+    },
+    {
+      "path": "docs",
+      "files": 40,
+      "direct_files": 19,
+      "direct_directories": 2,
+      "description": "Документация и полные каталоги"
+    },
+    {
+      "path": "docs/assets",
+      "files": 17,
+      "direct_files": 5,
+      "direct_directories": 1,
+      "description": "Пять схем приложения"
+    },
+    {
+      "path": "docs/assets/technology-logos",
+      "files": 12,
+      "direct_files": 12,
+      "direct_directories": 0,
+      "description": "Оригинальные логотипы Devicon"
+    },
+    {
+      "path": "docs/licenses",
+      "files": 4,
+      "direct_files": 4,
+      "direct_directories": 0,
+      "description": "Тексты лицензий"
+    },
+    {
+      "path": "screenshots",
+      "files": 71,
+      "direct_files": 0,
+      "direct_directories": 1,
+      "description": "Снимки приложения"
+    },
+    {
+      "path": "screenshots/1.0.0",
+      "files": 71,
+      "direct_files": 0,
+      "direct_directories": 3,
+      "description": "Каталог версии 1.0.0"
+    },
+    {
+      "path": "screenshots/1.0.0/admin",
+      "files": 7,
+      "direct_files": 7,
+      "direct_directories": 0,
+      "description": "Административные экраны"
+    },
+    {
+      "path": "screenshots/1.0.0/public",
+      "files": 58,
+      "direct_files": 58,
+      "direct_directories": 0,
+      "description": "Публичные экраны"
+    },
+    {
+      "path": "screenshots/1.0.0/student",
+      "files": 6,
+      "direct_files": 6,
+      "direct_directories": 0,
+      "description": "Кабинет ученика"
+    },
+    {
+      "path": "tools",
+      "files": 5,
+      "direct_files": 5,
+      "direct_directories": 0,
+      "description": "Проверка установки и состава поставки"
+    },
+    {
+      "path": "web",
+      "files": 103,
+      "direct_files": 16,
+      "direct_directories": 4,
+      "description": "Публичный корень приложения"
+    },
+    {
+      "path": "web/admin",
+      "files": 5,
+      "direct_files": 5,
+      "direct_directories": 0,
+      "description": "Пять разделов администратора"
+    },
+    {
+      "path": "web/assets",
+      "files": 61,
+      "direct_files": 0,
+      "direct_directories": 6,
+      "description": "Локальные ресурсы интерфейса"
+    },
+    {
+      "path": "web/assets/css",
+      "files": 8,
+      "direct_files": 8,
+      "direct_directories": 0,
+      "description": "Стили приложения"
+    },
+    {
+      "path": "web/assets/fonts",
+      "files": 7,
+      "direct_files": 7,
+      "direct_directories": 0,
+      "description": "Шрифты исходного оформления"
+    },
+    {
+      "path": "web/assets/img",
+      "files": 1,
+      "direct_files": 1,
+      "direct_directories": 0,
+      "description": "Логотип приложения"
+    },
+    {
+      "path": "web/assets/js",
+      "files": 4,
+      "direct_files": 4,
+      "direct_directories": 0,
+      "description": "Интерактивные компоненты"
+    },
+    {
+      "path": "web/assets/original",
+      "files": 23,
+      "direct_files": 23,
+      "direct_directories": 0,
+      "description": "Исходные логотипы и иллюстрации"
+    },
+    {
+      "path": "web/assets/vendor",
+      "files": 18,
+      "direct_files": 2,
+      "direct_directories": 2,
+      "description": "Локальные сторонние компоненты"
+    },
+    {
+      "path": "web/assets/vendor/fontawesome",
+      "files": 6,
+      "direct_files": 1,
+      "direct_directories": 2,
+      "description": "Иконки и лицензия Font Awesome"
+    },
+    {
+      "path": "web/assets/vendor/fontawesome/css",
+      "files": 1,
+      "direct_files": 1,
+      "direct_directories": 0,
+      "description": "Стили иконок"
+    },
+    {
+      "path": "web/assets/vendor/fontawesome/webfonts",
+      "files": 4,
+      "direct_files": 4,
+      "direct_directories": 0,
+      "description": "Шрифты иконок"
+    },
+    {
+      "path": "web/assets/vendor/fonts",
+      "files": 10,
+      "direct_files": 10,
+      "direct_directories": 0,
+      "description": "Локальные шрифты и подключение"
+    },
+    {
+      "path": "web/includes",
+      "files": 18,
+      "direct_files": 18,
+      "direct_directories": 0,
+      "description": "Внутренние обработчики, материалы и конфигурация"
+    },
+    {
+      "path": "web/templates",
+      "files": 3,
+      "direct_files": 3,
+      "direct_directories": 0,
+      "description": "Совместимые шаблоны"
+    }
+  ]
+}

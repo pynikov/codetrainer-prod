@@ -1,0 +1,369 @@
+{
+  "photos": [
+    {
+      "file": "web/assets/original/original-photo-18.jpg",
+      "source": "https://cdn.pixabay.com/photo/2016/11/19/14/00/code-1839406_1280.jpg",
+      "sha256": "fd0604c03c6bcda583406b339a2d384383a9742eed837ecd0855a307b38f0e42",
+      "provider": "Pixabay",
+      "terms": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "file": "web/assets/original/original-photo-19.jpg",
+      "source": "https://cdn.pixabay.com/photo/2018/05/08/08/44/artificial-intelligence-3382507_1280.jpg",
+      "sha256": "2e7a04e61c9b3b6d86889bb4d694f09e01693a244e0a249fb5d48b07c874b30f",
+      "provider": "Pixabay",
+      "terms": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "file": "web/assets/original/original-photo-20.jpg",
+      "source": "https://randomuser.me/api/portraits/men/32.jpg",
+      "sha256": "a634d4f02fe5b77804943c1d74b8d70e35ffe26454e0e9af9717432a2c72bfde",
+      "provider": "Random User",
+      "terms": "https://randomuser.me/copyright"
+    },
+    {
+      "file": "web/assets/original/original-photo-21.jpg",
+      "source": "https://randomuser.me/api/portraits/men/67.jpg",
+      "sha256": "d1db668ef30403e132bab1de4720f1c9159e8ba03dc0f3d65d5bf95f3985b80a",
+      "provider": "Random User",
+      "terms": "https://randomuser.me/copyright"
+    },
+    {
+      "file": "web/assets/original/original-photo-22.jpg",
+      "source": "https://randomuser.me/api/portraits/women/44.jpg",
+      "sha256": "d8dab29a5736d5c2b0084d720d3db02c785560071609be501541922928fdf831",
+      "provider": "Random User",
+      "terms": "https://randomuser.me/copyright"
+    }
+  ],
+  "font_metadata": [
+    {
+      "file": "web/assets/fonts/247f052d2f5b84a5bbe7831c.woff2",
+      "metadata": {
+        "0": [
+          "Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)"
+        ],
+        "1": [
+          "Montserrat"
+        ],
+        "2": [
+          "Bold"
+        ],
+        "5": [
+          "Version 9.000"
+        ],
+        "14": [
+          "https://openfontlicense.org"
+        ]
+      }
+    },
+    {
+      "file": "web/assets/fonts/35757eaa996b3359022f47f1.woff2",
+      "metadata": {
+        "0": [
+          "Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)"
+        ],
+        "1": [
+          "Roboto"
+        ],
+        "2": [
+          "Bold"
+        ],
+        "5": [
+          "Version 3.015; 2026"
+        ],
+        "14": [
+          "https://openfontlicense.org"
+        ]
+      }
+    },
+    {
+      "file": "web/assets/fonts/4d984240cefb093a74300bca.woff2",
+      "metadata": {
+        "0": [
+          "Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)"
+        ],
+        "1": [
+          "Roboto Medium"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 3.015; 2026"
+        ],
+        "14": [
+          "https://openfontlicense.org"
+        ]
+      }
+    },
+    {
+      "file": "web/assets/fonts/637639da93fdd9178e52662c.woff2",
+      "metadata": {
+        "0": [
+          "Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)"
+        ],
+        "1": [
+          "Montserrat Medium"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 9.000"
+        ],
+        "14": [
+          "https://openfontlicense.org"
+        ]
+      }
+    },
+    {
+      "file": "web/assets/fonts/84f3d3275dfb159dd311c618.woff2",
+      "metadata": {
+        "0": [
+          "Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)"
+        ],
+        "1": [
+          "Montserrat"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 9.000"
+        ],
+        "14": [
+          "https://openfontlicense.org"
+        ]
+      }
+    },
+    {
+      "file": "web/assets/fonts/c535bb158e8cfc3c27654f73.woff2",
+      "metadata": {
+        "0": [
+          "Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)"
+        ],
+        "1": [
+          "Montserrat SemiBold"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 9.000"
+        ],
+        "14": [
+          "https://openfontlicense.org"
+        ]
+      }
+    },
+    {
+      "file": "web/assets/fonts/dece7c71bbe61710787f0839.woff2",
+      "metadata": {
+        "0": [
+          "Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)"
+        ],
+        "1": [
+          "Roboto"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 3.015; 2026"
+        ],
+        "14": [
+          "https://openfontlicense.org"
+        ]
+      }
+    },
+    {
+      "file": "web/assets/vendor/fonts/font-0.woff2",
+      "metadata": {
+        "0": [
+          "Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)"
+        ],
+        "1": [
+          "Montserrat Light"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 9.000"
+        ],
+        "14": [
+          "https://openfontlicense.org"
+        ]
+      }
+    },
+    {
+      "file": "web/assets/vendor/fonts/font-1.woff2",
+      "metadata": {
+        "0": [
+          "Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)"
+        ],
+        "1": [
+          "Montserrat"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 9.000"
+        ],
+        "14": [
+          "https://openfontlicense.org"
+        ]
+      }
+    },
+    {
+      "file": "web/assets/vendor/fonts/font-2.woff2",
+      "metadata": {
+        "0": [
+          "Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)"
+        ],
+        "1": [
+          "Montserrat Medium"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 9.000"
+        ],
+        "14": [
+          "https://openfontlicense.org"
+        ]
+      }
+    },
+    {
+      "file": "web/assets/vendor/fonts/font-3.woff2",
+      "metadata": {
+        "0": [
+          "Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)"
+        ],
+        "1": [
+          "Montserrat SemiBold"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 9.000"
+        ],
+        "14": [
+          "https://openfontlicense.org"
+        ]
+      }
+    },
+    {
+      "file": "web/assets/vendor/fonts/font-4.woff2",
+      "metadata": {
+        "0": [
+          "Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)"
+        ],
+        "1": [
+          "Montserrat"
+        ],
+        "2": [
+          "Bold"
+        ],
+        "5": [
+          "Version 9.000"
+        ],
+        "14": [
+          "https://openfontlicense.org"
+        ]
+      }
+    },
+    {
+      "file": "web/assets/vendor/fonts/font-5.woff2",
+      "metadata": {
+        "0": [
+          "Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)"
+        ],
+        "1": [
+          "Roboto Light"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 3.015; 2026"
+        ],
+        "14": [
+          "https://openfontlicense.org"
+        ]
+      }
+    },
+    {
+      "file": "web/assets/vendor/fonts/font-6.woff2",
+      "metadata": {
+        "0": [
+          "Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)"
+        ],
+        "1": [
+          "Roboto"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 3.015; 2026"
+        ],
+        "14": [
+          "https://openfontlicense.org"
+        ]
+      }
+    },
+    {
+      "file": "web/assets/vendor/fonts/font-7.woff2",
+      "metadata": {
+        "0": [
+          "Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)"
+        ],
+        "1": [
+          "Roboto Medium"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 3.015; 2026"
+        ],
+        "14": [
+          "https://openfontlicense.org"
+        ]
+      }
+    },
+    {
+      "file": "web/assets/vendor/fonts/font-8.woff2",
+      "metadata": {
+        "0": [
+          "Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)"
+        ],
+        "1": [
+          "Roboto"
+        ],
+        "2": [
+          "Bold"
+        ],
+        "5": [
+          "Version 3.015; 2026"
+        ],
+        "14": [
+          "https://openfontlicense.org"
+        ]
+      }
+    }
+  ],
+  "icons": {
+    "runtime_directory": "web/assets/original",
+    "documentation_directory": "docs/assets/technology-logos",
+    "provider": "Devicon",
+    "license": "docs/assets/technology-logos/LICENSE",
+    "source": "https://github.com/devicons/devicon",
+    "note": "Оригинальные логотипы языков и инструментов; товарные знаки принадлежат их владельцам."
+  }
+}

@@ -1,0 +1,52 @@
+# Local HTTP example. For a public domain configure HTTPS and matching base_url.
+# Public root: /srv/codetrainer/web. Other repository directories stay private.
+server {
+    listen 127.0.0.1:8080;
+    server_name localhost 127.0.0.1;
+    root /srv/codetrainer/web;
+    index index.php;
+    charset utf-8;
+    client_max_body_size 1m;
+
+    error_page 400 403 404 405 413 500 502 503 /_errors/$status.html;
+    location ~ ^/_errors/(400|403|404|405|413|500|502|503)\.html$ {
+        internal;
+        alias /srv/codetrainer/deploy/errors/$1.html;
+        add_header X-Content-Type-Options nosniff always;
+        add_header X-Robots-Tag "noindex, nofollow" always;
+        add_header Content-Security-Policy "default-src 'none'; style-src 'sha256-mWQZM/SFjBkZl3F32VkIo7VBGZGIJFlwreIbJ4Hoa+Y='; base-uri 'none'; frame-ancestors 'none'" always;
+    }
+
+    location ~ (^|/)\. { return 404; }
+    location ~ ^/(includes|templates)(/|$) { return 404; }
+    location = /router.php { return 404; }
+    location = /logout { rewrite ^ /logout.php last; }
+    location = /admin { return 308 /admin/$is_args$args; }
+
+    location ~ ^/assets/.+\.(css|js|svg|png|jpe?g|woff2?|ttf|ico)$ {
+        limit_except GET HEAD { deny all; }
+        try_files $uri =404;
+        add_header X-Content-Type-Options nosniff always;
+    }
+    location ~ ^/(robots\.txt|sitemap\.xml)$ {
+        limit_except GET HEAD { deny all; }
+        try_files $uri =404;
+    }
+    location ~ ^/(index|about|categories|questions|question|materials|practice|login|logout|register|profile|knowledge_base)\.php$ {
+        try_files $uri =404;
+        include /etc/nginx/fastcgi_params;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        fastcgi_pass unix:/run/php/codetrainer.sock;
+        fastcgi_intercept_errors off;
+    }
+    location ~ ^/admin/(index|categories|questions|users|settings)\.php$ {
+        try_files $uri =404;
+        include /etc/nginx/fastcgi_params;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        fastcgi_pass unix:/run/php/codetrainer.sock;
+        fastcgi_intercept_errors off;
+    }
+    location = / { rewrite ^ /index.php last; }
+    location = /admin/ { rewrite ^ /admin/index.php last; }
+    location / { return 404; }
+}

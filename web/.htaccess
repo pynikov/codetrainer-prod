@@ -1,0 +1,5 @@
+Options -Indexes
+DirectoryIndex index.php
+<FilesMatch "(^\.|\.(log|ini|sql|bak|zip|tar|gz)$)">
+    Require all denied
+</FilesMatch>

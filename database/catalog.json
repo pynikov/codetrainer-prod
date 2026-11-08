@@ -1,0 +1,479 @@
+{
+  "version": "1.0.0",
+  "tables": [
+    {
+      "name": "categories",
+      "description": "Языки, темы и уровни учебного каталога",
+      "rows": 36,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "varchar(100)",
+          "extra": "",
+          "column": "name",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "column": "description",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "MUL",
+          "type": "int",
+          "extra": "",
+          "column": "parent_id",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "enum('junior','middle','senior','additional','sql','ux_dx')",
+          "extra": "",
+          "column": "level",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "int",
+          "extra": "",
+          "column": "display_order",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "varchar(32)",
+          "extra": "",
+          "column": "language",
+          "default": "python",
+          "nullable": "NO"
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "categories_ibfk_1",
+          "column": "parent_id",
+          "table": "categories",
+          "target": "id"
+        }
+      ]
+    },
+    {
+      "name": "questions",
+      "description": "Вопросы, объяснения, примеры и ссылки на материалы",
+      "rows": 300,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "MUL",
+          "type": "int",
+          "extra": "",
+          "column": "category_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "varchar(255)",
+          "extra": "",
+          "column": "title",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "enum('theoretical','practical')",
+          "extra": "",
+          "column": "type",
+          "default": "theoretical",
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "int",
+          "extra": "",
+          "column": "difficulty",
+          "default": "1",
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "timestamp",
+          "extra": "DEFAULT_GENERATED",
+          "column": "created_at",
+          "default": "CURRENT_TIMESTAMP",
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "timestamp",
+          "extra": "on update CURRENT_TIMESTAMP",
+          "column": "updated_at",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "column": "explanation",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "column": "practice_prompt",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "column": "reference_answer",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "varchar(100)",
+          "extra": "",
+          "column": "material_key",
+          "default": null,
+          "nullable": "YES"
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "questions_ibfk_1",
+          "column": "category_id",
+          "table": "categories",
+          "target": "id"
+        }
+      ]
+    },
+    {
+      "name": "settings",
+      "description": "Параметры учебного приложения",
+      "rows": 1,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "UNI",
+          "type": "varchar(50)",
+          "extra": "",
+          "column": "setting_key",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "column": "setting_value",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "column": "description",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "timestamp",
+          "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+          "column": "updated_at",
+          "default": "CURRENT_TIMESTAMP",
+          "nullable": "YES"
+        }
+      ],
+      "foreign_keys": []
+    },
+    {
+      "name": "user_knowledge",
+      "description": "История ответов и разборов учебных аккаунтов",
+      "rows": 2866,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "MUL",
+          "type": "int",
+          "extra": "",
+          "column": "user_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "MUL",
+          "type": "int",
+          "extra": "",
+          "column": "question_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "column": "theoretical_content",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "column": "practical_question",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "column": "user_answer",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "column": "ai_feedback",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "enum('passed','failed','in_progress')",
+          "extra": "",
+          "column": "status",
+          "default": "in_progress",
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "timestamp",
+          "extra": "DEFAULT_GENERATED",
+          "column": "created_at",
+          "default": "CURRENT_TIMESTAMP",
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "timestamp",
+          "extra": "on update CURRENT_TIMESTAMP",
+          "column": "updated_at",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "varchar(24)",
+          "extra": "",
+          "column": "assessment_method",
+          "default": "reference",
+          "nullable": "NO"
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "user_knowledge_ibfk_1",
+          "column": "user_id",
+          "table": "users",
+          "target": "id"
+        },
+        {
+          "name": "user_knowledge_ibfk_2",
+          "column": "question_id",
+          "table": "questions",
+          "target": "id"
+        }
+      ]
+    },
+    {
+      "name": "user_progress",
+      "description": "Подготовленные показатели занятий по категориям",
+      "rows": 978,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "MUL",
+          "type": "int",
+          "extra": "",
+          "column": "user_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "MUL",
+          "type": "int",
+          "extra": "",
+          "column": "category_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "int",
+          "extra": "",
+          "column": "completed_questions",
+          "default": "0",
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "int",
+          "extra": "",
+          "column": "total_questions",
+          "default": "0",
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "timestamp",
+          "extra": "",
+          "column": "last_activity",
+          "default": null,
+          "nullable": "YES"
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "user_progress_ibfk_1",
+          "column": "user_id",
+          "table": "users",
+          "target": "id"
+        },
+        {
+          "name": "user_progress_ibfk_2",
+          "column": "category_id",
+          "table": "categories",
+          "target": "id"
+        }
+      ]
+    },
+    {
+      "name": "users",
+      "description": "Учебные аккаунты, роли и профили",
+      "rows": 30,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "UNI",
+          "type": "varchar(50)",
+          "extra": "",
+          "column": "username",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "varchar(255)",
+          "extra": "",
+          "column": "password",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "UNI",
+          "type": "varchar(100)",
+          "extra": "",
+          "column": "email",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "enum('user','admin')",
+          "extra": "",
+          "column": "role",
+          "default": "user",
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "timestamp",
+          "extra": "DEFAULT_GENERATED",
+          "column": "created_at",
+          "default": "CURRENT_TIMESTAMP",
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "timestamp",
+          "extra": "",
+          "column": "last_login",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "varchar(100)",
+          "extra": "",
+          "column": "display_name",
+          "default": "",
+          "nullable": "NO"
+        }
+      ],
+      "foreign_keys": []
+    }
+  ],
+  "rows": 4211,
+  "columns": 48
+}

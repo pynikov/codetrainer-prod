@@ -1,0 +1,283 @@
+{
+  "version": "1.0.0",
+  "routes": [
+    {
+      "path": "/",
+      "name": "Главная",
+      "role": "Гость",
+      "source": "web/index.php",
+      "description": "Знакомство с направлениями, материалами и форматами занятий.",
+      "parameters": "",
+      "methods": "GET, HEAD",
+      "status": "200"
+    },
+    {
+      "path": "/index.php",
+      "name": "Главная: прямой адрес",
+      "role": "Гость",
+      "source": "web/index.php",
+      "description": "Тот же публичный обзор приложения.",
+      "parameters": "",
+      "methods": "GET, HEAD",
+      "status": "200"
+    },
+    {
+      "path": "/about.php",
+      "name": "О проекте",
+      "role": "Гость",
+      "source": "web/about.php",
+      "description": "Назначение учебной платформы и способы изучения материалов.",
+      "parameters": "",
+      "methods": "GET, HEAD",
+      "status": "200"
+    },
+    {
+      "path": "/categories.php",
+      "name": "Каталог направлений",
+      "role": "Гость",
+      "source": "web/categories.php",
+      "description": "Категории с числом вопросов и уровнями подготовки.",
+      "parameters": "",
+      "methods": "GET, HEAD",
+      "status": "200"
+    },
+    {
+      "path": "/questions.php",
+      "name": "Каталог вопросов",
+      "role": "Гость",
+      "source": "web/questions.php",
+      "description": "Поиск и фильтры по каталогу; 24 вопроса на странице.",
+      "parameters": "category_id, type, search, demo, page",
+      "methods": "GET, HEAD",
+      "status": "200"
+    },
+    {
+      "path": "/question.php",
+      "name": "Переход к упражнению",
+      "role": "Гость",
+      "source": "web/question.php",
+      "description": "Открытие выбранного вопроса в соответствующем тренажёре.",
+      "parameters": "id",
+      "methods": "GET, HEAD",
+      "status": "302"
+    },
+    {
+      "path": "/materials.php",
+      "name": "Учебные материалы",
+      "role": "Гость",
+      "source": "web/materials.php",
+      "description": "Каталог и отдельная тема: объяснение, пример кода и самостоятельное задание.",
+      "parameters": "language, lesson, q",
+      "methods": "GET, HEAD",
+      "status": "200"
+    },
+    {
+      "path": "/practice.php",
+      "name": "Тренажёр",
+      "role": "Гость",
+      "source": "web/practice.php",
+      "description": "Выбор направления, проверка ответа, разбор и прогресс в браузере.",
+      "parameters": "language, question",
+      "methods": "GET, HEAD",
+      "status": "200"
+    },
+    {
+      "path": "/login.php",
+      "name": "Выбор кабинета",
+      "role": "Гость",
+      "source": "web/login.php",
+      "description": "Выбор учебной роли и создание браузерной сессии.",
+      "parameters": "role, csrf_token",
+      "methods": "GET, HEAD, POST",
+      "status": "200 / 303"
+    },
+    {
+      "path": "/register.php",
+      "name": "Вход без регистрации",
+      "role": "Гость",
+      "source": "web/register.php",
+      "description": "Объяснение входа через готовый учебный кабинет.",
+      "parameters": "",
+      "methods": "GET, HEAD",
+      "status": "200"
+    },
+    {
+      "path": "/profile.php",
+      "name": "Профиль ученика",
+      "role": "Ученик",
+      "source": "web/profile.php",
+      "description": "Учебный аккаунт, показатели истории, переходы к занятиям.",
+      "parameters": "",
+      "methods": "GET, HEAD",
+      "status": "200"
+    },
+    {
+      "path": "/knowledge_base.php",
+      "name": "История занятий",
+      "role": "Ученик",
+      "source": "web/knowledge_base.php",
+      "description": "Своя история, статусы, сохранённые ответы и разборы; 12 записей на странице.",
+      "parameters": "status, id, page",
+      "methods": "GET, HEAD",
+      "status": "200"
+    },
+    {
+      "path": "/logout.php",
+      "name": "Выход из кабинета",
+      "role": "Ученик",
+      "source": "web/logout.php",
+      "description": "Завершение текущей сессии после проверки формы.",
+      "parameters": "csrf_token",
+      "methods": "POST",
+      "status": "303"
+    },
+    {
+      "path": "/logout",
+      "name": "Совместимый адрес выхода",
+      "role": "Ученик",
+      "source": "web/logout.php",
+      "description": "Точный адрес с теми же правилами выхода.",
+      "parameters": "csrf_token",
+      "methods": "POST",
+      "status": "303"
+    },
+    {
+      "path": "/admin/",
+      "name": "Панель администратора",
+      "role": "Администратор",
+      "source": "web/admin/index.php",
+      "description": "Обзор категорий, вопросов, аккаунтов и учебных результатов.",
+      "parameters": "",
+      "methods": "GET, HEAD",
+      "status": "200"
+    },
+    {
+      "path": "/admin/index.php",
+      "name": "Обзор: прямой адрес",
+      "role": "Администратор",
+      "source": "web/admin/index.php",
+      "description": "Тот же обзор учебных данных.",
+      "parameters": "",
+      "methods": "GET, HEAD",
+      "status": "200"
+    },
+    {
+      "path": "/admin/categories.php",
+      "name": "Категории",
+      "role": "Администратор",
+      "source": "web/admin/categories.php",
+      "description": "Каталог направлений и уровней учебной программы.",
+      "parameters": "",
+      "methods": "GET, HEAD",
+      "status": "200"
+    },
+    {
+      "path": "/admin/questions.php",
+      "name": "Вопросы",
+      "role": "Администратор",
+      "source": "web/admin/questions.php",
+      "description": "Поиск и постраничный просмотр учебных вопросов.",
+      "parameters": "category_id, type, search, demo, page",
+      "methods": "GET, HEAD",
+      "status": "200"
+    },
+    {
+      "path": "/admin/users.php",
+      "name": "Учебные аккаунты",
+      "role": "Администратор",
+      "source": "web/admin/users.php",
+      "description": "Профили, роли и количество записей истории без показа паролей.",
+      "parameters": "",
+      "methods": "GET, HEAD",
+      "status": "200"
+    },
+    {
+      "path": "/admin/settings.php",
+      "name": "Настройки демонстрации",
+      "role": "Администратор",
+      "source": "web/admin/settings.php",
+      "description": "Сведения о доступе, учебных направлениях и хранении личного прогресса.",
+      "parameters": "",
+      "methods": "GET, HEAD",
+      "status": "200"
+    },
+    {
+      "path": "/robots.txt",
+      "name": "Правила обхода",
+      "role": "Гость",
+      "source": "web/robots.txt",
+      "description": "Указания поисковым системам.",
+      "parameters": "",
+      "methods": "GET, HEAD",
+      "status": "200"
+    },
+    {
+      "path": "/sitemap.xml",
+      "name": "Карта сайта",
+      "role": "Гость",
+      "source": "web/sitemap.xml",
+      "description": "Адреса публичных страниц приложения.",
+      "parameters": "",
+      "methods": "GET, HEAD",
+      "status": "200"
+    }
+  ],
+  "forms": [
+    {
+      "name": "Поиск вопросов",
+      "source": "web/includes/app.php",
+      "route": "/questions.php",
+      "method": "GET",
+      "fields": "search, type, category_id, demo, page",
+      "result": "Отфильтрованный каталог с сохранением выбранных параметров."
+    },
+    {
+      "name": "Поиск материалов",
+      "source": "web/materials.php",
+      "route": "/materials.php",
+      "method": "GET",
+      "fields": "q, language",
+      "result": "Темы, соответствующие направлению и тексту запроса."
+    },
+    {
+      "name": "Вход ученика",
+      "source": "web/includes/app.php",
+      "route": "/login.php",
+      "method": "POST",
+      "fields": "role=student, csrf_token",
+      "result": "Сессия учебного аккаунта ученика."
+    },
+    {
+      "name": "Вход администратора",
+      "source": "web/includes/app.php",
+      "route": "/login.php",
+      "method": "POST",
+      "fields": "role=admin, csrf_token",
+      "result": "Сессия администратора демонстрации."
+    },
+    {
+      "name": "Выход",
+      "source": "web/includes/app.php",
+      "route": "/logout.php",
+      "method": "POST",
+      "fields": "csrf_token",
+      "result": "Завершение сессии, переход на главную."
+    },
+    {
+      "name": "Проверка ответа",
+      "source": "web/practice.php",
+      "route": "/practice.php",
+      "method": "JavaScript",
+      "fields": "answer",
+      "result": "Результат и объяснение; личный прогресс в localStorage."
+    },
+    {
+      "name": "Фильтр истории",
+      "source": "web/includes/app.php",
+      "route": "/knowledge_base.php",
+      "method": "GET",
+      "fields": "status",
+      "result": "Записи текущего учебного аккаунта с выбранным статусом."
+    }
+  ]
+}

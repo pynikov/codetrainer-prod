@@ -1,0 +1,11 @@
+.ct-materials .btn,.ct-public-error .btn{min-height:46px;display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border-radius:9px;font-size:15px;font-weight:600;line-height:1.4}
+.ct-materials .form-control,.ct-materials .form-select{min-height:46px;border-radius:9px;border-color:#aebcd2;color:#253653}
+.ct-materials .form-label{font-weight:600;color:#33435d}
+.ct-materials .card,.ct-public-error .card{border:1px solid #dce3ef;border-radius:15px;box-shadow:0 5px 20px #243b5a06}
+.ct-materials pre{overflow:auto;max-width:100%;color:#243653;white-space:pre;tab-size:4}
+.ct-materials aside a{border-bottom:1px solid #edf1f6;text-underline-offset:3px}
+.ct-materials aside a:last-child{border-bottom:0}
+.ct-materials .card h2{line-height:1.4}
+.ct-public-error{min-height:55vh}
+.ct-public-error .lead{color:#54657d}
+@media(max-width:575px){.ct-materials .btn,.ct-public-error .btn{width:100%}.ct-materials h1,.ct-public-error h1{font-size:28px;overflow-wrap:anywhere}.ct-material-filters>div{min-width:0}}
