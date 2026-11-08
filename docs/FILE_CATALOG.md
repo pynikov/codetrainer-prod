@@ -1,6 +1,6 @@
 # Полный каталог файлов CodeTrainer 1.0.0
 
-В поставке **250 файлов**. Локальные настройки, сессии и пользовательские вложения в каталог не входят.
+В поставке **259 файлов**. Локальные настройки, сессии и пользовательские вложения в каталог не входят.
 
 <details>
 <summary><strong>.github — 1</strong></summary>
@@ -49,7 +49,7 @@
 </details>
 
 <details>
-<summary><strong>docs — 40</strong></summary>
+<summary><strong>docs — 49</strong></summary>
 
 <table width="100%">
 <thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead>
@@ -90,6 +90,15 @@
 <tr><td><a href="../docs/assets/technology-logos/nginx.svg"><code>docs/assets/technology-logos/nginx.svg</code></a></td><td>Оригинальный логотип nginx</td></tr>
 <tr><td><a href="../docs/assets/technology-logos/php.svg"><code>docs/assets/technology-logos/php.svg</code></a></td><td>Оригинальный логотип php</td></tr>
 <tr><td><a href="../docs/assets/technology-logos/python.svg"><code>docs/assets/technology-logos/python.svg</code></a></td><td>Оригинальный логотип python</td></tr>
+<tr><td><a href="../docs/assets/wdsr/LICENSE-CC0.txt"><code>docs/assets/wdsr/LICENSE-CC0.txt</code></a></td><td>Лицензия CC0 значков</td></tr>
+<tr><td><a href="../docs/assets/wdsr/SOURCES.json"><code>docs/assets/wdsr/SOURCES.json</code></a></td><td>Источники значков социальных сетей</td></tr>
+<tr><td><a href="../docs/assets/wdsr/dzen.svg"><code>docs/assets/wdsr/dzen.svg</code></a></td><td>Значок социальной сети dzen</td></tr>
+<tr><td><a href="../docs/assets/wdsr/max.svg"><code>docs/assets/wdsr/max.svg</code></a></td><td>Значок социальной сети max</td></tr>
+<tr><td><a href="../docs/assets/wdsr/rutube.svg"><code>docs/assets/wdsr/rutube.svg</code></a></td><td>Значок социальной сети rutube</td></tr>
+<tr><td><a href="../docs/assets/wdsr/telegram.svg"><code>docs/assets/wdsr/telegram.svg</code></a></td><td>Значок социальной сети telegram</td></tr>
+<tr><td><a href="../docs/assets/wdsr/vk.svg"><code>docs/assets/wdsr/vk.svg</code></a></td><td>Значок социальной сети vk</td></tr>
+<tr><td><a href="../docs/assets/wdsr/x.svg"><code>docs/assets/wdsr/x.svg</code></a></td><td>Значок социальной сети x</td></tr>
+<tr><td><a href="../docs/assets/wdsr/youtube.svg"><code>docs/assets/wdsr/youtube.svg</code></a></td><td>Значок социальной сети youtube</td></tr>
 <tr><td><a href="../docs/licenses/SOURCES.json"><code>docs/licenses/SOURCES.json</code></a></td><td>Лицензия или сведения об источнике: SOURCES.json</td></tr>
 <tr><td><a href="../docs/licenses/bootstrap-MIT.txt"><code>docs/licenses/bootstrap-MIT.txt</code></a></td><td>Лицензия или сведения об источнике: bootstrap-MIT.txt</td></tr>
 <tr><td><a href="../docs/licenses/montserrat-OFL.txt"><code>docs/licenses/montserrat-OFL.txt</code></a></td><td>Лицензия или сведения об источнике: montserrat-OFL.txt</td></tr>

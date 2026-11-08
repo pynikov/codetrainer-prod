@@ -250,6 +250,42 @@
       "description": "Оригинальный логотип python"
     },
     {
+      "path": "docs/assets/wdsr/LICENSE-CC0.txt",
+      "description": "Лицензия CC0 значков"
+    },
+    {
+      "path": "docs/assets/wdsr/SOURCES.json",
+      "description": "Источники значков социальных сетей"
+    },
+    {
+      "path": "docs/assets/wdsr/dzen.svg",
+      "description": "Значок социальной сети dzen"
+    },
+    {
+      "path": "docs/assets/wdsr/max.svg",
+      "description": "Значок социальной сети max"
+    },
+    {
+      "path": "docs/assets/wdsr/rutube.svg",
+      "description": "Значок социальной сети rutube"
+    },
+    {
+      "path": "docs/assets/wdsr/telegram.svg",
+      "description": "Значок социальной сети telegram"
+    },
+    {
+      "path": "docs/assets/wdsr/vk.svg",
+      "description": "Значок социальной сети vk"
+    },
+    {
+      "path": "docs/assets/wdsr/x.svg",
+      "description": "Значок социальной сети x"
+    },
+    {
+      "path": "docs/assets/wdsr/youtube.svg",
+      "description": "Значок социальной сети youtube"
+    },
+    {
       "path": "docs/licenses/SOURCES.json",
       "description": "Лицензия или сведения об источнике: SOURCES.json"
     },

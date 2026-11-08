@@ -1,19 +1,20 @@
 # Полная структура CodeTrainer 1.0.0
 
-**250 файлов · 30 каталогов** (без корня и служебного `.git`).
+**259 файлов · 31 каталогов** (без корня и служебного `.git`).
 
 <table width="100%">
 <thead><tr><th align="left">Каталог</th><th align="left">Файлов напрямую</th><th align="left">Подкаталогов напрямую</th><th align="left">Файлов рекурсивно</th><th align="left">Назначение</th></tr></thead>
 <tbody>
-<tr><td><code>.</code></td><td>10</td><td>7</td><td>250</td><td>Корень поставки</td></tr>
+<tr><td><code>.</code></td><td>10</td><td>7</td><td>259</td><td>Корень поставки</td></tr>
 <tr><td><code>.github</code></td><td>0</td><td>1</td><td>1</td><td>Настройки GitHub</td></tr>
 <tr><td><code>.github/workflows</code></td><td>1</td><td>0</td><td>1</td><td>Автоматические проверки</td></tr>
 <tr><td><code>database</code></td><td>3</td><td>0</td><td>3</td><td>Полный учебный дамп, структура и каталог</td></tr>
 <tr><td><code>deploy</code></td><td>4</td><td>1</td><td>12</td><td>Образцы развёртывания</td></tr>
 <tr><td><code>deploy/errors</code></td><td>8</td><td>0</td><td>8</td><td>Оформленные серверные ошибки</td></tr>
-<tr><td><code>docs</code></td><td>19</td><td>2</td><td>40</td><td>Документация и полные каталоги</td></tr>
-<tr><td><code>docs/assets</code></td><td>5</td><td>1</td><td>17</td><td>Пять схем приложения</td></tr>
+<tr><td><code>docs</code></td><td>19</td><td>2</td><td>49</td><td>Документация и полные каталоги</td></tr>
+<tr><td><code>docs/assets</code></td><td>5</td><td>2</td><td>26</td><td>Пять схем приложения</td></tr>
 <tr><td><code>docs/assets/technology-logos</code></td><td>12</td><td>0</td><td>12</td><td>Оригинальные логотипы Devicon</td></tr>
+<tr><td><code>docs/assets/wdsr</code></td><td>9</td><td>0</td><td>9</td><td>Значки социальных ссылок и их лицензия</td></tr>
 <tr><td><code>docs/licenses</code></td><td>4</td><td>0</td><td>4</td><td>Тексты лицензий</td></tr>
 <tr><td><code>screenshots</code></td><td>0</td><td>1</td><td>73</td><td>Снимки приложения</td></tr>
 <tr><td><code>screenshots/1.0.0</code></td><td>0</td><td>3</td><td>73</td><td>Каталог версии 1.0.0</td></tr>
@@ -113,6 +114,16 @@ codetrainer-prod/
         nginx.svg
         php.svg
         python.svg
+      wdsr/
+        LICENSE-CC0.txt
+        SOURCES.json
+        dzen.svg
+        max.svg
+        rutube.svg
+        telegram.svg
+        vk.svg
+        x.svg
+        youtube.svg
     licenses/
       SOURCES.json
       bootstrap-MIT.txt

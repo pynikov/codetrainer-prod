@@ -29,6 +29,8 @@ def purpose(p):
       '.github/workflows/checks.yml':'Проверки PHP, JavaScript, документации и полного импорта MySQL',
     }
     if p in exact:return exact[p]
+    if p.startswith('docs/assets/wdsr/'):
+      return 'Лицензия CC0 значков' if p.endswith('.txt') else ('Источники значков социальных сетей' if p.endswith('.json') else 'Значок социальной сети '+Path(p).stem)
     if p.endswith('/.htaccess'):return 'Запрет прямого доступа к внутреннему каталогу Apache'
     if p.startswith('screenshots/'):
       role={'public':'публичной части','student':'кабинета ученика','admin':'администратора'}.get(Path(p).parts[2],'приложения')
@@ -52,6 +54,7 @@ def purpose(p):
     raise ValueError('Unclassified file: '+p)
 def directory_purpose(d):
     exact={'.':'Корень поставки','.github':'Настройки GitHub','.github/workflows':'Автоматические проверки','web':'Публичный корень приложения','web/admin':'Пять разделов администратора','web/includes':'Внутренние обработчики, материалы и конфигурация','web/templates':'Совместимые шаблоны','web/assets':'Локальные ресурсы интерфейса','web/assets/css':'Стили приложения','web/assets/js':'Интерактивные компоненты','web/assets/fonts':'Шрифты исходного оформления','web/assets/img':'Логотип приложения','web/assets/original':'Исходные логотипы и иллюстрации','web/assets/vendor':'Локальные сторонние компоненты','web/assets/vendor/fonts':'Локальные шрифты и подключение','web/assets/vendor/fontawesome':'Иконки и лицензия Font Awesome','web/assets/vendor/fontawesome/css':'Стили иконок','web/assets/vendor/fontawesome/webfonts':'Шрифты иконок','database':'Полный учебный дамп, структура и каталог','deploy':'Образцы развёртывания','deploy/errors':'Оформленные серверные ошибки','tools':'Проверка установки и состава поставки','docs':'Документация и полные каталоги','docs/assets':'Пять схем приложения','docs/assets/technology-logos':'Оригинальные логотипы Devicon','docs/licenses':'Тексты лицензий','screenshots':'Снимки приложения','screenshots/1.0.0':'Каталог версии 1.0.0','screenshots/1.0.0/public':'Публичные экраны','screenshots/1.0.0/student':'Кабинет ученика','screenshots/1.0.0/admin':'Административные экраны'}
+    if d=='docs/assets/wdsr':return 'Значки социальных ссылок и их лицензия'
     if d not in exact:raise ValueError('Unclassified directory: '+d)
     return exact[d]
 def dump(obj):return json.dumps(obj,ensure_ascii=False,indent=2)+'\n'

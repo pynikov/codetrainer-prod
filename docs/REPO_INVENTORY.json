@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "date": "2026-11-08",
-  "file_count": 250,
-  "directory_count": 30,
+  "file_count": 259,
+  "directory_count": 31,
   "web_files": 106,
   "screenshots": 73,
   "directories": [
     {
       "path": ".",
-      "files": 250,
+      "files": 259,
       "direct_files": 10,
       "direct_directories": 7,
       "description": "Корень поставки"
@@ -50,16 +50,16 @@
     },
     {
       "path": "docs",
-      "files": 40,
+      "files": 49,
       "direct_files": 19,
       "direct_directories": 2,
       "description": "Документация и полные каталоги"
     },
     {
       "path": "docs/assets",
-      "files": 17,
+      "files": 26,
       "direct_files": 5,
-      "direct_directories": 1,
+      "direct_directories": 2,
       "description": "Пять схем приложения"
     },
     {
@@ -68,6 +68,13 @@
       "direct_files": 12,
       "direct_directories": 0,
       "description": "Оригинальные логотипы Devicon"
+    },
+    {
+      "path": "docs/assets/wdsr",
+      "files": 9,
+      "direct_files": 9,
+      "direct_directories": 0,
+      "description": "Значки социальных ссылок и их лицензия"
     },
     {
       "path": "docs/licenses",
