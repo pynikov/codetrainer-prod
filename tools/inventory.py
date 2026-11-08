@@ -62,7 +62,7 @@ def generated(paths):
     rows=[{'path':p,'description':purpose(p)} for p in paths]
     result={}
     result['docs/FILE_CATALOG.json']=dump({'version':'1.0.0','files':rows})
-    def table(rows,head):return '<table width="100%">\n<thead><tr>'+''.join('<th align="left">'+html.escape(h)+'</th>' for h in head)+'</tr></thead>\n<tbody>\n'+'\n'.join('<tr>'+''.join('<td>'+c+'</td>' for c in r)+'</tr>' for r in rows)+'\n</tbody></table>\n'
+    def table(rows,head,widths=None):return '<table width="100%">\n<thead><tr>'+''.join('<th align="left"'+(' width="'+str(widths[i])+'"' if widths else '')+'>'+html.escape(h)+'</th>' for i,h in enumerate(head))+'</tr></thead>\n<tbody>\n'+'\n'.join('<tr>'+''.join('<td>'+c+'</td>' for c in r)+'</tr>' for r in rows)+'\n</tbody></table>\n'
     cat='# Полный каталог файлов CodeTrainer 1.0.0\n\n'+f'В поставке **{len(paths)} файлов**. Локальные настройки, сессии и пользовательские вложения в каталог не входят.\n\n'
     for section in sorted(set(p.split('/')[0] if '/' in p else 'Корень' for p in paths)):
       selection=[r for r in rows if (r['path'].split('/')[0] if '/' in r['path'] else 'Корень')==section]
@@ -79,7 +79,7 @@ def generated(paths):
     dt=table([['<code>'+html.escape(d['path'])+'</code>',str(d['direct_files']),str(d['direct_directories']),str(d['files']),html.escape(d['description'])] for d in drows],['Каталог','Файлов напрямую','Подкаталогов напрямую','Файлов рекурсивно','Назначение'])
     result['docs/STRUCTURE.md']='# Полная структура CodeTrainer 1.0.0\n\n'+f'**{len(paths)} файлов · {len(dirs)-1} каталогов** (без корня и служебного `.git`).\n\n'+dt+'\n<details>\n<summary><strong>Полное дерево всех файлов</strong></summary>\n\n```text\n'+'\n'.join(tree)+'\n```\n\n</details>\n\n[Назначение каждого файла](FILE_CATALOG.md) · [Контрольные суммы](SHA256SUMS.txt) · [Индекс](INDEX.md)\n'
     result['docs/REPO_INVENTORY.json']=dump({'version':'1.0.0','date':'2026-11-08','file_count':len(paths),'directory_count':len(dirs)-1,'web_files':sum(p.startswith('web/') for p in paths),'screenshots':sum(p.startswith('screenshots/') for p in paths),'directories':drows})
-    compact=table([['<code>'+html.escape(d['path'])+'</code>',str(d['direct_files']),str(d['direct_directories'])] for d in drows],['Каталог','Файлов напрямую','Подкаталогов напрямую'])
+    compact=table([['<code>'+html.escape(d['path'])+'</code>',str(d['direct_files']),str(d['direct_directories'])] for d in drows],['Каталог','Файлов напрямую','Подкаталогов напрямую'],[650,175,175])
     content=f'**{len(paths)} файлов · {len(dirs)-1} каталогов · '+str(sum(p.startswith('web/') for p in paths))+' файла приложения · 71 снимок.**\n\nСостав исходной поставки 1.0.0, ветка `main`. Корень показан отдельно; локальные настройки и данные выполнения находятся вне Git.\n\n<p align="center"><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Полный состав поставки CodeTrainer"></a></p>\n\n<details>\n<summary><strong>📂 Все каталоги и корень · '+str(len(dirs))+' строка</strong></summary>\n\n'+compact+'\n</details>\n\n[Полное дерево](docs/STRUCTURE.md) · [Все файлы и назначение](docs/FILE_CATALOG.md) · [Машиночитаемый состав](docs/REPO_INVENTORY.json) · [SHA-256](docs/SHA256SUMS.txt)\n'
     readme=(ROOT/'README.md').read_text(encoding='utf-8')
     result['README.md']=re.sub(r'(?s)(<!-- repository-inventory:start -->).*?(<!-- repository-inventory:end -->)',lambda m:m[1]+'\n\n'+content+'\n'+m[2],readme)

@@ -199,7 +199,7 @@
 <summary><strong>📂 Все каталоги и корень · 31 строка</strong></summary>
 
 <table width="100%">
-<thead><tr><th align="left">Каталог</th><th align="left">Файлов напрямую</th><th align="left">Подкаталогов напрямую</th></tr></thead>
+<thead><tr><th align="left" width="650">Каталог</th><th align="left" width="175">Файлов напрямую</th><th align="left" width="175">Подкаталогов напрямую</th></tr></thead>
 <tbody>
 <tr><td><code>.</code></td><td>10</td><td>7</td></tr>
 <tr><td><code>.github</code></td><td>0</td><td>1</td></tr>
