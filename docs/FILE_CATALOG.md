@@ -1,6 +1,6 @@
 # Полный каталог файлов CodeTrainer 1.0.0
 
-В поставке **248 файлов**. Локальные настройки, сессии и пользовательские вложения в каталог не входят.
+В поставке **250 файлов**. Локальные настройки, сессии и пользовательские вложения в каталог не входят.
 
 <details>
 <summary><strong>.github — 1</strong></summary>
@@ -197,7 +197,7 @@
 </details>
 
 <details>
-<summary><strong>web — 104</strong></summary>
+<summary><strong>web — 106</strong></summary>
 
 <table width="100%">
 <thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead>
@@ -210,6 +210,7 @@
 <tr><td><a href="../web/admin/settings.php"><code>web/admin/settings.php</code></a></td><td>Административный раздел: Настройки</td></tr>
 <tr><td><a href="../web/admin/users.php"><code>web/admin/users.php</code></a></td><td>Административный раздел: Пользователи</td></tr>
 <tr><td><a href="../web/assets/css/demo-access.css"><code>web/assets/css/demo-access.css</code></a></td><td>Оформление пояснения доступа</td></tr>
+<tr><td><a href="../web/assets/css/demo-presentation.css"><code>web/assets/css/demo-presentation.css</code></a></td><td>Локальный ресурс demo-presentation.css</td></tr>
 <tr><td><a href="../web/assets/css/demo-rail.css"><code>web/assets/css/demo-rail.css</code></a></td><td>Оформление переходов в кабинеты</td></tr>
 <tr><td><a href="../web/assets/css/original-fonts.css"><code>web/assets/css/original-fonts.css</code></a></td><td>Подключение шрифтов исходного оформления</td></tr>
 <tr><td><a href="../web/assets/css/original-home.css"><code>web/assets/css/original-home.css</code></a></td><td>Оформление исходной главной</td></tr>
@@ -226,6 +227,7 @@
 <tr><td><a href="../web/assets/fonts/dece7c71bbe61710787f0839.woff2"><code>web/assets/fonts/dece7c71bbe61710787f0839.woff2</code></a></td><td>Локальный веб-шрифт dece7c71bbe61710787f0839.woff2</td></tr>
 <tr><td><a href="../web/assets/img/logo.svg"><code>web/assets/img/logo.svg</code></a></td><td>Локальный логотип logo</td></tr>
 <tr><td><a href="../web/assets/js/cabinet-ui.js"><code>web/assets/js/cabinet-ui.js</code></a></td><td>Навигация и элементы кабинетов</td></tr>
+<tr><td><a href="../web/assets/js/demo-presentation.js"><code>web/assets/js/demo-presentation.js</code></a></td><td>Локальный ресурс demo-presentation.js</td></tr>
 <tr><td><a href="../web/assets/js/demo-rail.js"><code>web/assets/js/demo-rail.js</code></a></td><td>Открытие демонстрационных кабинетов</td></tr>
 <tr><td><a href="../web/assets/js/practice-bank.js"><code>web/assets/js/practice-bank.js</code></a></td><td>Программный учебный банк заданий</td></tr>
 <tr><td><a href="../web/assets/js/practice.js"><code>web/assets/js/practice.js</code></a></td><td>Проверка ответов и личный прогресс браузера</td></tr>

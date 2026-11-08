@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "date": "2026-11-08",
-  "file_count": 248,
+  "file_count": 250,
   "directory_count": 30,
-  "web_files": 104,
+  "web_files": 106,
   "screenshots": 73,
   "directories": [
     {
       "path": ".",
-      "files": 248,
+      "files": 250,
       "direct_files": 10,
       "direct_directories": 7,
       "description": "Корень поставки"
@@ -120,7 +120,7 @@
     },
     {
       "path": "web",
-      "files": 104,
+      "files": 106,
       "direct_files": 16,
       "direct_directories": 4,
       "description": "Публичный корень приложения"
@@ -134,15 +134,15 @@
     },
     {
       "path": "web/assets",
-      "files": 62,
+      "files": 64,
       "direct_files": 0,
       "direct_directories": 6,
       "description": "Локальные ресурсы интерфейса"
     },
     {
       "path": "web/assets/css",
-      "files": 8,
-      "direct_files": 8,
+      "files": 9,
+      "direct_files": 9,
       "direct_directories": 0,
       "description": "Стили приложения"
     },
@@ -162,8 +162,8 @@
     },
     {
       "path": "web/assets/js",
-      "files": 4,
-      "direct_files": 4,
+      "files": 5,
+      "direct_files": 5,
       "direct_directories": 0,
       "description": "Интерактивные компоненты"
     },

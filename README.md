@@ -189,7 +189,7 @@
 
 <!-- repository-inventory:start -->
 
-**248 файлов · 30 каталогов · 104 файла приложения · 73 снимка.**
+**250 файлов · 30 каталогов · 106 файла приложения · 73 снимка.**
 
 Состав исходной поставки 1.0.0, ветка `main`. Корень показан отдельно; локальные настройки и данные выполнения находятся вне Git.
 
@@ -220,10 +220,10 @@
 <tr><td><code>web</code></td><td>16</td><td>4</td></tr>
 <tr><td><code>web/admin</code></td><td>5</td><td>0</td></tr>
 <tr><td><code>web/assets</code></td><td>0</td><td>6</td></tr>
-<tr><td><code>web/assets/css</code></td><td>8</td><td>0</td></tr>
+<tr><td><code>web/assets/css</code></td><td>9</td><td>0</td></tr>
 <tr><td><code>web/assets/fonts</code></td><td>7</td><td>0</td></tr>
 <tr><td><code>web/assets/img</code></td><td>1</td><td>0</td></tr>
-<tr><td><code>web/assets/js</code></td><td>4</td><td>0</td></tr>
+<tr><td><code>web/assets/js</code></td><td>5</td><td>0</td></tr>
 <tr><td><code>web/assets/original</code></td><td>23</td><td>0</td></tr>
 <tr><td><code>web/assets/vendor</code></td><td>3</td><td>2</td></tr>
 <tr><td><code>web/assets/vendor/fontawesome</code></td><td>1</td><td>2</td></tr>
@@ -488,7 +488,7 @@
 
 </details>
 <details>
-<summary><strong>🌐 Все браузерные скрипты · 5 файлов</strong></summary>
+<summary><strong>🌐 Все браузерные скрипты · 6 файлов</strong></summary>
 
 <table width="100%">
 <thead><tr><th align="left" width="330">Файл в web/</th><th align="left" width="670">Назначение</th></tr></thead>
@@ -498,6 +498,7 @@
 <tr><td><code>assets\js\practice-bank.js</code></td><td>Клиентский учебный банк.</td></tr>
 <tr><td><code>assets\js\practice.js</code></td><td>Проверка ответа, навигация и localStorage.</td></tr>
 <tr><td><code>assets/vendor/bootstrap.bundle.min.js</code></td><td>Компоненты публичных страниц.</td></tr>
+<tr><td><a href="web/assets/js/demo-presentation.js"><code>demo-presentation.js</code></a></td><td>Уведомление о раннем прототипе на главной странице.</td></tr>
 </tbody>
 </table>
 

@@ -610,6 +610,10 @@
       "description": "Оформление пояснения доступа"
     },
     {
+      "path": "web/assets/css/demo-presentation.css",
+      "description": "Локальный ресурс demo-presentation.css"
+    },
+    {
       "path": "web/assets/css/demo-rail.css",
       "description": "Оформление переходов в кабинеты"
     },
@@ -672,6 +676,10 @@
     {
       "path": "web/assets/js/cabinet-ui.js",
       "description": "Навигация и элементы кабинетов"
+    },
+    {
+      "path": "web/assets/js/demo-presentation.js",
+      "description": "Локальный ресурс demo-presentation.js"
     },
     {
       "path": "web/assets/js/demo-rail.js",

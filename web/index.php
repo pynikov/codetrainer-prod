@@ -1,4 +1,5 @@
 <?php
+header('X-Robots-Tag: index, follow, max-image-preview:large');
 // Подключаем необходимые файлы
 require_once __DIR__.'/includes/config.php';
 require_once __DIR__.'/includes/materials.php';

@@ -1,11 +1,11 @@
 # Полная структура CodeTrainer 1.0.0
 
-**248 файлов · 30 каталогов** (без корня и служебного `.git`).
+**250 файлов · 30 каталогов** (без корня и служебного `.git`).
 
 <table width="100%">
 <thead><tr><th align="left">Каталог</th><th align="left">Файлов напрямую</th><th align="left">Подкаталогов напрямую</th><th align="left">Файлов рекурсивно</th><th align="left">Назначение</th></tr></thead>
 <tbody>
-<tr><td><code>.</code></td><td>10</td><td>7</td><td>248</td><td>Корень поставки</td></tr>
+<tr><td><code>.</code></td><td>10</td><td>7</td><td>250</td><td>Корень поставки</td></tr>
 <tr><td><code>.github</code></td><td>0</td><td>1</td><td>1</td><td>Настройки GitHub</td></tr>
 <tr><td><code>.github/workflows</code></td><td>1</td><td>0</td><td>1</td><td>Автоматические проверки</td></tr>
 <tr><td><code>database</code></td><td>3</td><td>0</td><td>3</td><td>Полный учебный дамп, структура и каталог</td></tr>
@@ -21,13 +21,13 @@
 <tr><td><code>screenshots/1.0.0/public</code></td><td>60</td><td>0</td><td>60</td><td>Публичные экраны</td></tr>
 <tr><td><code>screenshots/1.0.0/student</code></td><td>6</td><td>0</td><td>6</td><td>Кабинет ученика</td></tr>
 <tr><td><code>tools</code></td><td>5</td><td>0</td><td>5</td><td>Проверка установки и состава поставки</td></tr>
-<tr><td><code>web</code></td><td>16</td><td>4</td><td>104</td><td>Публичный корень приложения</td></tr>
+<tr><td><code>web</code></td><td>16</td><td>4</td><td>106</td><td>Публичный корень приложения</td></tr>
 <tr><td><code>web/admin</code></td><td>5</td><td>0</td><td>5</td><td>Пять разделов администратора</td></tr>
-<tr><td><code>web/assets</code></td><td>0</td><td>6</td><td>62</td><td>Локальные ресурсы интерфейса</td></tr>
-<tr><td><code>web/assets/css</code></td><td>8</td><td>0</td><td>8</td><td>Стили приложения</td></tr>
+<tr><td><code>web/assets</code></td><td>0</td><td>6</td><td>64</td><td>Локальные ресурсы интерфейса</td></tr>
+<tr><td><code>web/assets/css</code></td><td>9</td><td>0</td><td>9</td><td>Стили приложения</td></tr>
 <tr><td><code>web/assets/fonts</code></td><td>7</td><td>0</td><td>7</td><td>Шрифты исходного оформления</td></tr>
 <tr><td><code>web/assets/img</code></td><td>1</td><td>0</td><td>1</td><td>Логотип приложения</td></tr>
-<tr><td><code>web/assets/js</code></td><td>4</td><td>0</td><td>4</td><td>Интерактивные компоненты</td></tr>
+<tr><td><code>web/assets/js</code></td><td>5</td><td>0</td><td>5</td><td>Интерактивные компоненты</td></tr>
 <tr><td><code>web/assets/original</code></td><td>23</td><td>0</td><td>23</td><td>Исходные логотипы и иллюстрации</td></tr>
 <tr><td><code>web/assets/vendor</code></td><td>3</td><td>2</td><td>19</td><td>Локальные сторонние компоненты</td></tr>
 <tr><td><code>web/assets/vendor/fontawesome</code></td><td>1</td><td>2</td><td>6</td><td>Иконки и лицензия Font Awesome</td></tr>
@@ -214,6 +214,7 @@ codetrainer-prod/
     assets/
       css/
         demo-access.css
+        demo-presentation.css
         demo-rail.css
         original-fonts.css
         original-home.css
@@ -233,6 +234,7 @@ codetrainer-prod/
         logo.svg
       js/
         cabinet-ui.js
+        demo-presentation.js
         demo-rail.js
         practice-bank.js
         practice.js
