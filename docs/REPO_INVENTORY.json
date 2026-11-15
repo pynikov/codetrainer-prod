@@ -1,29 +1,29 @@
 {
   "version": "1.0.0",
   "date": "2026-11-08",
-  "file_count": 259,
+  "file_count": 265,
   "directory_count": 31,
   "web_files": 106,
   "screenshots": 73,
   "directories": [
     {
       "path": ".",
-      "files": 259,
-      "direct_files": 10,
+      "files": 265,
+      "direct_files": 11,
       "direct_directories": 7,
       "description": "Корень поставки"
     },
     {
       "path": ".github",
-      "files": 1,
+      "files": 3,
       "direct_files": 0,
       "direct_directories": 1,
       "description": "Настройки GitHub"
     },
     {
       "path": ".github/workflows",
-      "files": 1,
-      "direct_files": 1,
+      "files": 3,
+      "direct_files": 3,
       "direct_directories": 0,
       "description": "Автоматические проверки"
     },
@@ -120,8 +120,8 @@
     },
     {
       "path": "tools",
-      "files": 5,
-      "direct_files": 5,
+      "files": 8,
+      "direct_files": 8,
       "direct_directories": 0,
       "description": "Проверка установки и состава поставки"
     },

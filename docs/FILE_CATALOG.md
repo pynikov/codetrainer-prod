@@ -1,14 +1,16 @@
 # Полный каталог файлов CodeTrainer 1.0.0
 
-В поставке **259 файлов**. Локальные настройки, сессии и пользовательские вложения в каталог не входят.
+В поставке **265 файлов**. Локальные настройки, сессии и пользовательские вложения в каталог не входят.
 
 <details>
-<summary><strong>.github — 1</strong></summary>
+<summary><strong>.github — 3</strong></summary>
 
 <table width="100%">
 <thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead>
 <tbody>
 <tr><td><a href="../.github/workflows/checks.yml"><code>.github/workflows/checks.yml</code></a></td><td>Проверки PHP, JavaScript, документации и полного импорта MySQL</td></tr>
+<tr><td><a href="../.github/workflows/publication.yml"><code>.github/workflows/publication.yml</code></a></td><td>Проверка всей доступной истории и публикуемых файлов на секреты.</td></tr>
+
 </tbody></table>
 
 </details>
@@ -191,7 +193,7 @@
 </details>
 
 <details>
-<summary><strong>tools — 5</strong></summary>
+<summary><strong>tools — 8</strong></summary>
 
 <table width="100%">
 <thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead>
@@ -199,7 +201,10 @@
 <tr><td><a href="../tools/check-configuration.php"><code>tools/check-configuration.php</code></a></td><td>Изолированные проверки допустимой конфигурации</td></tr>
 <tr><td><a href="../tools/check-docs.py"><code>tools/check-docs.py</code></a></td><td>Проверка ссылок, каталогов, схем и контрольных сумм</td></tr>
 <tr><td><a href="../tools/check.php"><code>tools/check.php</code></a></td><td>Проверка установки и полной восстановленной базы без записи в неё</td></tr>
+<tr><td><a href="../tools/check_publication.py"><code>tools/check_publication.py</code></a></td><td>Проверка Gitleaks с подтверждением публичных хешей вместо исключения каталогов.</td></tr>
+
 <tr><td><a href="../tools/inventory.py"><code>tools/inventory.py</code></a></td><td>Полный каталог файлов, каталогов и контрольные суммы</td></tr>
+<tr><td><a href="../tools/security_public_values.json"><code>tools/security_public_values.json</code></a></td><td>Проверенные открытые отпечатки и идентификаторы; данные авторизации отсутствуют.</td></tr>
 <tr><td><a href="../tools/smoke.py"><code>tools/smoke.py</code></a></td><td>Проверка публичных страниц, ролей и HTTP-ограничений</td></tr>
 </tbody></table>
 
@@ -322,14 +327,15 @@
 </details>
 
 <details>
-<summary><strong>Корень — 10</strong></summary>
+<summary><strong>Корень — 11</strong></summary>
 
 <table width="100%">
 <thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead>
 <tbody>
-<tr><td><a href="../.editorconfig"><code>.editorconfig</code></a></td><td>Единое форматирование текстовых файлов</td></tr>
+<tr><td><a href="../.editorconfig"><code>.editorconfig</code></a></td><td>Единые кодировка, окончания строк и пробелы.</td></tr>
 <tr><td><a href="../.gitattributes"><code>.gitattributes</code></a></td><td>LF для текста и бинарные типы Git</td></tr>
 <tr><td><a href="../.gitignore"><code>.gitignore</code></a></td><td>Исключения локальной конфигурации и данных выполнения</td></tr>
+
 <tr><td><a href="../CHANGELOG.md"><code>CHANGELOG.md</code></a></td><td>Подтверждённая история версий</td></tr>
 <tr><td><a href="../LICENSE"><code>LICENSE</code></a></td><td>Условия использования и обязательная атрибуция WDSR.RU</td></tr>
 <tr><td><a href="../NOTICE"><code>NOTICE</code></a></td><td>Сведения правообладателя</td></tr>

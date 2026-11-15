@@ -3,7 +3,7 @@
   "files": [
     {
       "path": ".editorconfig",
-      "description": "Единое форматирование текстовых файлов"
+      "description": "Единые кодировка, окончания строк и пробелы."
     },
     {
       "path": ".gitattributes",
@@ -12,6 +12,10 @@
     {
       "path": ".github/workflows/checks.yml",
       "description": "Проверки PHP, JavaScript, документации и полного импорта MySQL"
+    },
+    {
+      "path": ".github/workflows/publication.yml",
+      "description": "Проверка всей доступной истории и публикуемых файлов на секреты."
     },
     {
       "path": ".gitignore",
@@ -606,8 +610,16 @@
       "description": "Проверка установки и полной восстановленной базы без записи в неё"
     },
     {
+      "path": "tools/check_publication.py",
+      "description": "Проверка Gitleaks с подтверждением публичных хешей вместо исключения каталогов."
+    },
+    {
       "path": "tools/inventory.py",
       "description": "Полный каталог файлов, каталогов и контрольные суммы"
+    },
+    {
+      "path": "tools/security_public_values.json",
+      "description": "Проверенные открытые отпечатки и идентификаторы; данные авторизации отсутствуют."
     },
     {
       "path": "tools/smoke.py",

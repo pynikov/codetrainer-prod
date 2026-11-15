@@ -10,6 +10,8 @@ def files():
     out = subprocess.check_output(['git','ls-files','--cached','--others','--exclude-standard','-z'],cwd=ROOT)
     return sorted(set(p.decode('utf-8') for p in out.split(b'\0') if p and (ROOT/p.decode('utf-8')).is_file()))
 def purpose(p):
+    additional={'.editorconfig': 'Единые кодировка, окончания строк и пробелы.', '.github/workflows/publication.yml': 'Проверка всей доступной истории и публикуемых файлов на секреты.', 'tools/check_publication.py': 'Проверка Gitleaks с подтверждением публичных хешей вместо исключения каталогов.', 'tools/security_public_values.json': 'Проверенные открытые отпечатки и идентификаторы; данные авторизации отсутствуют.'}
+    if p in additional:return additional[p]
     exact = {
       'README.md':'Обзор приложения, меню разделов и основные экраны', 'LICENSE':'Условия использования и обязательная атрибуция WDSR.RU',
       'NOTICE':'Сведения правообладателя', 'VERSION':'Номер исходной поставки', 'CHANGELOG.md':'Подтверждённая история версий',

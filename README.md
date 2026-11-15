@@ -189,7 +189,7 @@
 
 <!-- repository-inventory:start -->
 
-**259 файлов · 31 каталогов · 106 файла приложения · 73 снимка.**
+**265 файлов · 31 каталогов · 106 файла приложения · 73 снимка.**
 
 Состав исходной поставки 1.0.0, ветка `main`. Корень показан отдельно; локальные настройки и данные выполнения находятся вне Git.
 
@@ -201,9 +201,9 @@
 <table width="100%">
 <thead><tr><th align="left" width="650">Каталог</th><th align="left" width="175">Файлов напрямую</th><th align="left" width="175">Подкаталогов напрямую</th></tr></thead>
 <tbody>
-<tr><td><code>.</code></td><td>10</td><td>7</td></tr>
+<tr><td><code>.</code></td><td>11</td><td>7</td></tr>
 <tr><td><code>.github</code></td><td>0</td><td>1</td></tr>
-<tr><td><code>.github/workflows</code></td><td>1</td><td>0</td></tr>
+<tr><td><code>.github/workflows</code></td><td>3</td><td>0</td></tr>
 <tr><td><code>database</code></td><td>3</td><td>0</td></tr>
 <tr><td><code>deploy</code></td><td>4</td><td>1</td></tr>
 <tr><td><code>deploy/errors</code></td><td>8</td><td>0</td></tr>
@@ -217,7 +217,7 @@
 <tr><td><code>screenshots/1.0.0/admin</code></td><td>7</td><td>0</td></tr>
 <tr><td><code>screenshots/1.0.0/public</code></td><td>60</td><td>0</td></tr>
 <tr><td><code>screenshots/1.0.0/student</code></td><td>6</td><td>0</td></tr>
-<tr><td><code>tools</code></td><td>5</td><td>0</td></tr>
+<tr><td><code>tools</code></td><td>8</td><td>0</td></tr>
 <tr><td><code>web</code></td><td>16</td><td>4</td></tr>
 <tr><td><code>web/admin</code></td><td>5</td><td>0</td></tr>
 <tr><td><code>web/assets</code></td><td>0</td><td>6</td></tr>
