@@ -189,14 +189,14 @@
 
 <!-- repository-inventory:start -->
 
-**265 файлов · 31 каталогов · 106 файла приложения · 73 снимка.**
+**277 файлов · 32 каталогов · 106 файла приложения · 73 снимка.**
 
 Состав исходной поставки 1.0.0, ветка `main`. Корень показан отдельно; локальные настройки и данные выполнения находятся вне Git.
 
 <p align="center"><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Полный состав поставки CodeTrainer"></a></p>
 
 <details>
-<summary><strong>📂 Все каталоги и корень · 32 строка</strong></summary>
+<summary><strong>📂 Все каталоги и корень · 33 строка</strong></summary>
 
 <table width="100%">
 <thead><tr><th align="left" width="650">Каталог</th><th align="left" width="175">Файлов напрямую</th><th align="left" width="175">Подкаталогов напрямую</th></tr></thead>
@@ -208,7 +208,8 @@
 <tr><td><code>deploy</code></td><td>4</td><td>1</td></tr>
 <tr><td><code>deploy/errors</code></td><td>8</td><td>0</td></tr>
 <tr><td><code>docs</code></td><td>19</td><td>2</td></tr>
-<tr><td><code>docs/assets</code></td><td>5</td><td>2</td></tr>
+<tr><td><code>docs/assets</code></td><td>5</td><td>3</td></tr>
+<tr><td><code>docs/assets/menu</code></td><td>12</td><td>0</td></tr>
 <tr><td><code>docs/assets/technology-logos</code></td><td>12</td><td>0</td></tr>
 <tr><td><code>docs/assets/wdsr</code></td><td>9</td><td>0</td></tr>
 <tr><td><code>docs/licenses</code></td><td>4</td><td>0</td></tr>

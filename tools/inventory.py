@@ -10,6 +10,7 @@ def files():
     out = subprocess.check_output(['git','ls-files','--cached','--others','--exclude-standard','-z'],cwd=ROOT)
     return sorted(set(p.decode('utf-8') for p in out.split(b'\0') if p and (ROOT/p.decode('utf-8')).is_file()))
 def purpose(p):
+    if p.startswith('docs/assets/menu/'):return 'Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.'
     additional={'.editorconfig': 'Единые кодировка, окончания строк и пробелы.', '.github/workflows/publication.yml': 'Проверка всей доступной истории и публикуемых файлов на секреты.', 'tools/check_publication.py': 'Проверка Gitleaks с подтверждением публичных хешей вместо исключения каталогов.', 'tools/security_public_values.json': 'Проверенные открытые отпечатки и идентификаторы; данные авторизации отсутствуют.'}
     if p in additional:return additional[p]
     exact = {
@@ -55,6 +56,7 @@ def purpose(p):
     if p.startswith('web/') and p.endswith('.php'):return pages.get(Path(p).stem,Path(p).stem)
     raise ValueError('Unclassified file: '+p)
 def directory_purpose(d):
+    if d=='docs/assets/menu':return 'Локальные кнопки единого меню разделов README.'
     exact={'.':'Корень поставки','.github':'Настройки GitHub','.github/workflows':'Автоматические проверки','web':'Публичный корень приложения','web/admin':'Пять разделов администратора','web/includes':'Внутренние обработчики, материалы и конфигурация','web/templates':'Совместимые шаблоны','web/assets':'Локальные ресурсы интерфейса','web/assets/css':'Стили приложения','web/assets/js':'Интерактивные компоненты','web/assets/fonts':'Шрифты исходного оформления','web/assets/img':'Логотип приложения','web/assets/original':'Исходные логотипы и иллюстрации','web/assets/vendor':'Локальные сторонние компоненты','web/assets/vendor/fonts':'Локальные шрифты и подключение','web/assets/vendor/fontawesome':'Иконки и лицензия Font Awesome','web/assets/vendor/fontawesome/css':'Стили иконок','web/assets/vendor/fontawesome/webfonts':'Шрифты иконок','database':'Полный учебный дамп, структура и каталог','deploy':'Образцы развёртывания','deploy/errors':'Оформленные серверные ошибки','tools':'Проверка установки и состава поставки','docs':'Документация и полные каталоги','docs/assets':'Пять схем приложения','docs/assets/technology-logos':'Оригинальные логотипы Devicon','docs/licenses':'Тексты лицензий','screenshots':'Снимки приложения','screenshots/1.0.0':'Каталог версии 1.0.0','screenshots/1.0.0/public':'Публичные экраны','screenshots/1.0.0/student':'Кабинет ученика','screenshots/1.0.0/admin':'Административные экраны'}
     if d=='docs/assets/wdsr':return 'Значки социальных ссылок и их лицензия'
     if d not in exact:raise ValueError('Unclassified directory: '+d)
