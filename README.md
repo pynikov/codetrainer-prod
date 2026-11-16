@@ -530,8 +530,10 @@
 <details>
 <summary><strong>🧩 Внутренние компоненты · 12 групп</strong></summary>
 
+Пути указаны относительно каталога <code>web/</code>.
+
 <table width="100%">
-<thead><tr><th width="330" align="left">Компонент в web/</th><th width="670" align="left">Назначение</th></tr></thead>
+<thead><tr><th width="330" align="left">Путь</th><th width="670" align="left">Назначение</th></tr></thead>
 <tbody>
 <tr><td align="left" valign="top"><code>includes/security.php</code></td><td align="left" valign="top">HTTP-заголовки, сессия, роли, CSRF, Origin и MySQL.</td></tr>
 <tr><td align="left" valign="top"><code>includes/environment.php</code></td><td align="left" valign="top">Проверка конфигурации и адреса установки.</td></tr>
@@ -552,13 +554,15 @@
 <details>
 <summary><strong>🌐 Все браузерные скрипты · 6 файлов</strong></summary>
 
+Пути указаны относительно каталога <code>web/</code>.
+
 <table width="100%">
-<thead><tr><th width="330" align="left">Файл в web/</th><th width="670" align="left">Назначение</th></tr></thead>
+<thead><tr><th width="330" align="left">Путь</th><th width="670" align="left">Назначение</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top"><code>assets\js\cabinet-ui.js</code></td><td align="left" valign="top">Мобильное меню.</td></tr>
-<tr><td align="left" valign="top"><code>assets\js\demo-rail.js</code></td><td align="left" valign="top">Компактный выбор кабинетов.</td></tr>
-<tr><td align="left" valign="top"><code>assets\js\practice-bank.js</code></td><td align="left" valign="top">Клиентский учебный банк.</td></tr>
-<tr><td align="left" valign="top"><code>assets\js\practice.js</code></td><td align="left" valign="top">Проверка ответа, навигация и localStorage.</td></tr>
+<tr><td align="left" valign="top"><code>assets/js/cabinet-ui.js</code></td><td align="left" valign="top">Мобильное меню.</td></tr>
+<tr><td align="left" valign="top"><code>assets/js/demo-rail.js</code></td><td align="left" valign="top">Компактный выбор кабинетов.</td></tr>
+<tr><td align="left" valign="top"><code>assets/js/practice-bank.js</code></td><td align="left" valign="top">Клиентский учебный банк.</td></tr>
+<tr><td align="left" valign="top"><code>assets/js/practice.js</code></td><td align="left" valign="top">Проверка ответа, навигация и localStorage.</td></tr>
 <tr><td align="left" valign="top"><code>assets/vendor/bootstrap.bundle.min.js</code></td><td align="left" valign="top">Компоненты публичных страниц.</td></tr>
 <tr><td align="left" valign="top"><a href="web/assets/js/demo-presentation.js"><code>demo-presentation.js</code></a></td><td align="left" valign="top">Уведомление о раннем прототипе на главной странице.</td></tr>
 </tbody>
