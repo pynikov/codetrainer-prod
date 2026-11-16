@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "date": "2026-11-08",
-  "file_count": 292,
+  "file_count": 294,
   "directory_count": 32,
   "web_files": 106,
   "screenshots": 73,
   "directories": [
     {
       "path": ".",
-      "files": 292,
+      "files": 294,
       "direct_files": 10,
       "direct_directories": 7,
       "description": "Корень поставки"
@@ -50,15 +50,15 @@
     },
     {
       "path": "docs",
-      "files": 79,
+      "files": 81,
       "direct_files": 21,
       "direct_directories": 2,
       "description": "Документация и полные каталоги"
     },
     {
       "path": "docs/assets",
-      "files": 54,
-      "direct_files": 5,
+      "files": 56,
+      "direct_files": 7,
       "direct_directories": 3,
       "description": "Пять схем приложения"
     },

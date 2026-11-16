@@ -326,6 +326,14 @@
       "description": "Оригинальные логотипы технологий"
     },
     {
+      "path": "docs/assets/technologies-mobile.svg",
+      "description": "Документ technologies-mobile.svg"
+    },
+    {
+      "path": "docs/assets/technologies.svg",
+      "description": "Документ technologies.svg"
+    },
+    {
       "path": "docs/assets/technology-logos/LICENSE",
       "description": "Лицензия Devicon"
     },

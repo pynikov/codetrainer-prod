@@ -32,15 +32,15 @@ SOURCE database/demo.sql;
 ## Настройки
 
 <table width="100%">
-<thead><tr><th align="left" width="250">Переменная</th><th align="left" width="450">Пример / значение</th><th align="left" width="300">Назначение</th></tr></thead>
+<thead><tr><th width="250" align="left">Переменная</th><th width="250" align="left">Пример / значение</th><th width="500" align="left">Назначение</th></tr></thead>
 <tbody>
-<tr><td>CODETRAINER_DB_HOST</td><td>127.0.0.1</td><td>Адрес MySQL.</td></tr>
-<tr><td>CODETRAINER_DB_PORT</td><td>3306</td><td>Порт MySQL.</td></tr>
-<tr><td>CODETRAINER_DB_NAME</td><td>codetrainer_demo</td><td>Имя отдельной учебной базы.</td></tr>
-<tr><td>CODETRAINER_DB_USER</td><td>codetrainer_viewer</td><td>Пользователь с правом SELECT.</td></tr>
-<tr><td>CODETRAINER_DB_PASSWORD</td><td>Задаётся владельцем</td><td>Пароль пользователя базы.</td></tr>
-<tr><td>CODETRAINER_BASE_URL</td><td>http://127.0.0.1:8080</td><td>Точный адрес без подпапки.</td></tr>
-<tr><td>CODETRAINER_PRIVATE_CONFIG</td><td>private/config.php</td><td>Необязательный абсолютный путь к настройкам.</td></tr>
+<tr><td align="left" valign="top">CODETRAINER_DB_HOST</td><td align="right" valign="top">127.0.0.1</td><td align="left" valign="top">Адрес MySQL.</td></tr>
+<tr><td align="left" valign="top">CODETRAINER_DB_PORT</td><td align="right" valign="top">3306</td><td align="left" valign="top">Порт MySQL.</td></tr>
+<tr><td align="left" valign="top">CODETRAINER_DB_NAME</td><td align="left" valign="top">codetrainer_demo</td><td align="left" valign="top">Имя отдельной учебной базы.</td></tr>
+<tr><td align="left" valign="top">CODETRAINER_DB_USER</td><td align="left" valign="top">codetrainer_viewer</td><td align="left" valign="top">Пользователь с правом SELECT.</td></tr>
+<tr><td align="left" valign="top">CODETRAINER_DB_PASSWORD</td><td align="left" valign="top">Задаётся владельцем</td><td align="left" valign="top">Пароль пользователя базы.</td></tr>
+<tr><td align="left" valign="top">CODETRAINER_BASE_URL</td><td align="left" valign="top">http://127.0.0.1:8080</td><td align="left" valign="top">Точный адрес без подпапки.</td></tr>
+<tr><td align="left" valign="top">CODETRAINER_PRIVATE_CONFIG</td><td align="left" valign="top">private/config.php</td><td align="left" valign="top">Необязательный абсолютный путь к настройкам.</td></tr>
 </tbody>
 </table>
 

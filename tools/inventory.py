@@ -77,7 +77,30 @@ def generated(paths):
     rows=[{'path':p,'description':purpose(p)} for p in paths]
     result={}
     result['docs/FILE_CATALOG.json']=dump({'version':'1.0.0','files':rows})
-    def table(rows,head,widths=None):widths=widths or ([330,670] if len(head)==2 else [250,450,300] if len(head)==3 else [1000//len(head)]*len(head));return '<table width="100%">\n<thead><tr>'+''.join('<th align="left"'+(' width="'+str(widths[i])+'"' if widths else '')+'>'+html.escape(h)+'</th>' for i,h in enumerate(head))+'</tr></thead>\n<tbody>\n'+'\n'.join('<tr>'+''.join('<td>'+c+'</td>' for c in r)+'</tr>' for r in rows)+'\n</tbody></table>\n'
+    def table(rows,headers,widths=None):
+        import html
+        if len(headers)==2:
+            widths=[330,670]
+        elif len(headers)==3:
+            widths=[250,250,500]
+        else:
+            widths=widths or [None]*len(headers)
+        if headers in (['Файл','Назначение'],['Каталог','Назначение']):
+            headers=['Путь','Назначение']
+        cells=[]
+        for label,width in zip(headers,widths):
+            size=f' width="{width}"' if width else ''
+            cells.append(f'<th{size} align="left">{html.escape(label)}</th>')
+        lines=['<table width="100%"><thead><tr>'+''.join(cells)+'</tr></thead><tbody>']
+        for row in rows:
+            cells=[]
+            for value in row:
+                alignment='right' if value.strip().isdecimal() else 'left'
+                cells.append(f'<td align="{alignment}" valign="top">{value}</td>')
+            lines.append('<tr>'+''.join(cells)+'</tr>')
+        lines.append('</tbody></table>')
+        return '\n'.join(lines)+'\n'
+
     cat='# Полный каталог файлов CodeTrainer 1.0.0\n\n'+f'В поставке **{len(paths)} файлов**. Локальные настройки, сессии и пользовательские вложения в каталог не входят.\n\n'
     for section in sorted(set(p.split('/')[0] if '/' in p else 'Корень' for p in paths)):
       selection=[r for r in rows if (r['path'].split('/')[0] if '/' in r['path'] else 'Корень')==section]
@@ -107,7 +130,7 @@ def generated(paths):
         shot_rows.append([html.escape(s['name']),html.escape(role_names[s['role']])+f'<br>{image_width} × {image_height} px',observed,'<code>'+html.escape(s['route'])+'</code>','<a href="../'+html.escape(s['file'])+'">Открыть снимок</a>'])
     shot_label=count_label(len(shots),'снимок','снимка','снимков')
     index=(ROOT/'docs/INDEX.md').read_text(encoding='utf-8')
-    result['docs/INDEX.md']=re.sub(r'(<td>Скриншоты</td><td>)(?:Все|Всего) \d+ изображени[а-я]+',lambda m:m[1]+'Всего '+count_label(len(shots),'изображение','изображения','изображений'),index)
+    result['docs/INDEX.md']=re.sub(r'(<td\b[^>]*>Скриншоты</td><td\b[^>]*>)(?:Все|Всего) \d+ изображени[а-я]+',lambda m:m[1]+'Всего '+count_label(len(shots),'изображение','изображения','изображений'),index)
     result['docs/SCREENSHOTS.md']='# Каталог экранов CodeTrainer\n\n'+f'**{shot_label} версии 1.0.0.** Учебные данные вымышлены. Основной набор снят с публичной демонстрации; изолированные проверки отмечены отдельно. Дата и способ получения новых кадров указаны в машинном каталоге. Ссылки открывают оригиналы; в таблице приведены фактические размеры PNG.\n\n'+table(shot_rows,['Экран','Роль / размер снимка','Наблюдаемое состояние','Адрес','Изображение'],[200,140,300,220,140])+'\n[Карта интерфейса](UI_MAP.md) · [Машинный каталог](SCREENSHOT_CATALOG.json)\n'
     compact=table([['<code>'+html.escape(d['path'])+'</code>',str(d['direct_files']),str(d['direct_directories'])] for d in drows],['Каталог','Файлов напрямую','Подкаталогов напрямую'],[650,175,175])
     content=f'**{len(paths)} файлов · {len(dirs)-1} каталогов · '+str(sum(p.startswith('web/') for p in paths))+' файла приложения · '+shot_label+'.**\n\nСостав исходной поставки 1.0.0, ветка `main`. Корень показан отдельно; локальные настройки и данные выполнения находятся вне Git.\n\n<p align="center"><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Полный состав поставки CodeTrainer"></a></p>\n\n<details>\n<summary><strong>📂 Все каталоги и корень · '+str(len(dirs))+' строка</strong></summary>\n\n'+compact+'\n</details>\n\n[Полное дерево](docs/STRUCTURE.md) · [Все файлы и назначение](docs/FILE_CATALOG.md) · [Машиночитаемый состав](docs/REPO_INVENTORY.json) · [SHA-256](docs/SHA256SUMS.txt)\n'
