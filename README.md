@@ -6,16 +6,31 @@
 
 <p align="center"><strong>Версия 1.0.0</strong> · Учебное веб-приложение</p>
 
-<p align="center"><a href="https://codetrainer.wdsr.ru/"><strong>🚀 Открыть приложение</strong></a> · <a href="docs/DEMO.md"><strong>🔑 Демонстрация и доступ</strong></a> · <a href="docs/INSTALL.md"><strong>🛠️ Установка</strong></a></p>
+<p align="center"><a href="https://codetrainer.wdsr.ru/"><strong>🚀 Открыть приложение</strong></a> · <a href="docs/DEMO.md"><strong>🔑 Демонстрация и доступ</strong></a> · <a href="docs/INSTALL.md"><strong>🛠️ Установка</strong></a> · <a href="docs/INDEX.md"><strong>📚 Документация</strong></a></p>
 
 <a id="sections"></a>
 
 ### Разделы
 
 <table align="center" width="100%">
-<tr><td align="center" width="250"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Обзор"></picture></a></td><td align="center" width="250"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="💻 Экраны"></picture></a></td><td align="center" width="250"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🧭 Архитектура"></picture></a></td><td align="center" width="250"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="📂 Структура"></picture></a></td></tr>
-<tr><td align="center" width="250"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🌐 Публичная часть"></picture></a></td><td align="center" width="250"><a href="#workspaces"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="👥 Кабинеты"></picture></a></td><td align="center" width="250"><a href="#administration"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🔐 Администрирование"></picture></a></td><td align="center" width="250"><a href="#backend"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="🔧 Серверная часть"></picture></a></td></tr>
-<tr><td align="center" width="250"><a href="#technologies"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🧰 Технологии"></picture></a></td><td align="center" width="250"><a href="#database"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="💾 База данных"></picture></a></td><td align="center" width="250"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🕘 История"></picture></a></td><td align="center" width="250"><a href="docs/INDEX.md"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="📚 Документация"></picture></a></td></tr>
+<tr>
+<td align="center" width="250"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Описание приложения"></picture></a></td>
+<td align="center" width="250"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="💻 Основные экраны"></picture></a></td>
+<td align="center" width="250"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🧭 Архитектура"></picture></a></td>
+<td align="center" width="250"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="📂 Структура проекта"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="250"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🌐 Публичная часть"></picture></a></td>
+<td align="center" width="250"><a href="#workspaces"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="👥 Рабочие разделы"></picture></a></td>
+<td align="center" width="250"><a href="#administration"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🔐 Администрирование"></picture></a></td>
+<td align="center" width="250"><a href="#backend"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="🔧 Серверная часть"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="250"><a href="#technologies"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🧰 Технологии"></picture></a></td>
+<td align="center" width="250"><a href="#database"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="💾 Данные и связи"></picture></a></td>
+<td align="center" width="250"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🕘 История изменений"></picture></a></td>
+<td align="center" width="250"><a href="docs/INDEX.md"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="📚 Документация"></picture></a></td>
+</tr>
 </table>
 
 ---
@@ -189,7 +204,7 @@
 
 <!-- repository-inventory:start -->
 
-**289 файлов · 32 каталогов · 106 файла приложения · 73 снимка.**
+**287 файлов · 32 каталогов · 106 файла приложения · 73 снимка.**
 
 Состав исходной поставки 1.0.0, ветка `main`. Корень показан отдельно; локальные настройки и данные выполнения находятся вне Git.
 
@@ -201,13 +216,13 @@
 <table width="100%">
 <thead><tr><th align="left" width="650">Каталог</th><th align="left" width="175">Файлов напрямую</th><th align="left" width="175">Подкаталогов напрямую</th></tr></thead>
 <tbody>
-<tr><td><code>.</code></td><td>11</td><td>7</td></tr>
+<tr><td><code>.</code></td><td>10</td><td>7</td></tr>
 <tr><td><code>.github</code></td><td>0</td><td>1</td></tr>
-<tr><td><code>.github/workflows</code></td><td>3</td><td>0</td></tr>
+<tr><td><code>.github/workflows</code></td><td>2</td><td>0</td></tr>
 <tr><td><code>database</code></td><td>3</td><td>0</td></tr>
 <tr><td><code>deploy</code></td><td>4</td><td>1</td></tr>
 <tr><td><code>deploy/errors</code></td><td>8</td><td>0</td></tr>
-<tr><td><code>docs</code></td><td>19</td><td>2</td></tr>
+<tr><td><code>docs</code></td><td>20</td><td>2</td></tr>
 <tr><td><code>docs/assets</code></td><td>5</td><td>3</td></tr>
 <tr><td><code>docs/assets/menu</code></td><td>24</td><td>0</td></tr>
 <tr><td><code>docs/assets/technology-logos</code></td><td>12</td><td>0</td></tr>
@@ -218,7 +233,7 @@
 <tr><td><code>screenshots/1.0.0/admin</code></td><td>7</td><td>0</td></tr>
 <tr><td><code>screenshots/1.0.0/public</code></td><td>60</td><td>0</td></tr>
 <tr><td><code>screenshots/1.0.0/student</code></td><td>6</td><td>0</td></tr>
-<tr><td><code>tools</code></td><td>8</td><td>0</td></tr>
+<tr><td><code>tools</code></td><td>7</td><td>0</td></tr>
 <tr><td><code>web</code></td><td>16</td><td>4</td></tr>
 <tr><td><code>web/admin</code></td><td>5</td><td>0</td></tr>
 <tr><td><code>web/assets</code></td><td>0</td><td>6</td></tr>

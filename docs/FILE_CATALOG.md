@@ -1,16 +1,15 @@
 # Полный каталог файлов CodeTrainer 1.0.0
 
-В поставке **289 файлов**. Локальные настройки, сессии и пользовательские вложения в каталог не входят.
+В поставке **287 файлов**. Локальные настройки, сессии и пользовательские вложения в каталог не входят.
 
 <details>
-<summary><strong>.github — 3</strong></summary>
+<summary><strong>.github — 2</strong></summary>
 
 <table width="100%">
-<thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead>
+<thead><tr><th align="left" width="330">Файл</th><th align="left" width="670">Назначение</th></tr></thead>
 <tbody>
 <tr><td><a href="../.github/workflows/checks.yml"><code>.github/workflows/checks.yml</code></a></td><td>Проверки PHP, JavaScript, документации и полного импорта MySQL</td></tr>
 <tr><td><a href="../.github/workflows/publication.yml"><code>.github/workflows/publication.yml</code></a></td><td>Проверка всей доступной истории и публикуемых файлов на секреты.</td></tr>
-
 </tbody></table>
 
 </details>
@@ -19,7 +18,7 @@
 <summary><strong>database — 3</strong></summary>
 
 <table width="100%">
-<thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead>
+<thead><tr><th align="left" width="330">Файл</th><th align="left" width="670">Назначение</th></tr></thead>
 <tbody>
 <tr><td><a href="../database/catalog.json"><code>database/catalog.json</code></a></td><td>Все 48 столбцов и шесть внешних ключей</td></tr>
 <tr><td><a href="../database/demo.sql"><code>database/demo.sql</code></a></td><td>Полная структура и 4 211 учебных записей шести таблиц</td></tr>
@@ -32,7 +31,7 @@
 <summary><strong>deploy — 12</strong></summary>
 
 <table width="100%">
-<thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead>
+<thead><tr><th align="left" width="330">Файл</th><th align="left" width="670">Назначение</th></tr></thead>
 <tbody>
 <tr><td><a href="../deploy/errors/400.html"><code>deploy/errors/400.html</code></a></td><td>Статическая страница ошибки HTTP 400 с атрибуцией</td></tr>
 <tr><td><a href="../deploy/errors/403.html"><code>deploy/errors/403.html</code></a></td><td>Статическая страница ошибки HTTP 403 с атрибуцией</td></tr>
@@ -51,10 +50,10 @@
 </details>
 
 <details>
-<summary><strong>docs — 73</strong></summary>
+<summary><strong>docs — 74</strong></summary>
 
 <table width="100%">
-<thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead>
+<thead><tr><th align="left" width="330">Файл</th><th align="left" width="670">Назначение</th></tr></thead>
 <tbody>
 <tr><td><a href="../docs/ASSET_SOURCES.json"><code>docs/ASSET_SOURCES.json</code></a></td><td>Исходные фотографии и метаданные шрифтов</td></tr>
 <tr><td><a href="../docs/ATTRIBUTION.md"><code>docs/ATTRIBUTION.md</code></a></td><td>Сведения разработчика</td></tr>
@@ -73,32 +72,33 @@
 <tr><td><a href="../docs/SHA256SUMS.txt"><code>docs/SHA256SUMS.txt</code></a></td><td>Контрольные суммы файлов поставки</td></tr>
 <tr><td><a href="../docs/STRUCTURE.md"><code>docs/STRUCTURE.md</code></a></td><td>Все каталоги и полный древовидный состав</td></tr>
 <tr><td><a href="../docs/TECHNOLOGIES.md"><code>docs/TECHNOLOGIES.md</code></a></td><td>Версии и применение технологий</td></tr>
+<tr><td><a href="../docs/UI_MAP.json"><code>docs/UI_MAP.json</code></a></td><td>Карта интерфейса</td></tr>
 <tr><td><a href="../docs/UI_MAP.md"><code>docs/UI_MAP.md</code></a></td><td>Карта интерфейса</td></tr>
 <tr><td><a href="../docs/WORKFLOWS.md"><code>docs/WORKFLOWS.md</code></a></td><td>Сценарии занятий</td></tr>
-<tr><td><a href="../docs/assets/menu/01-mobile.svg"><code>docs/assets/menu/01-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/01.svg"><code>docs/assets/menu/01.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/02-mobile.svg"><code>docs/assets/menu/02-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/02.svg"><code>docs/assets/menu/02.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/03-mobile.svg"><code>docs/assets/menu/03-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/03.svg"><code>docs/assets/menu/03.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/04-mobile.svg"><code>docs/assets/menu/04-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/04.svg"><code>docs/assets/menu/04.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/05-mobile.svg"><code>docs/assets/menu/05-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/05.svg"><code>docs/assets/menu/05.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/06-mobile.svg"><code>docs/assets/menu/06-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/06.svg"><code>docs/assets/menu/06.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/07-mobile.svg"><code>docs/assets/menu/07-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/07.svg"><code>docs/assets/menu/07.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/08-mobile.svg"><code>docs/assets/menu/08-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/08.svg"><code>docs/assets/menu/08.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/09-mobile.svg"><code>docs/assets/menu/09-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/09.svg"><code>docs/assets/menu/09.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/10-mobile.svg"><code>docs/assets/menu/10-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/10.svg"><code>docs/assets/menu/10.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/11-mobile.svg"><code>docs/assets/menu/11-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/11.svg"><code>docs/assets/menu/11.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/12-mobile.svg"><code>docs/assets/menu/12-mobile.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
-<tr><td><a href="../docs/assets/menu/12.svg"><code>docs/assets/menu/12.svg</code></a></td><td>Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.</td></tr>
+<tr><td><a href="../docs/assets/menu/01-mobile.svg"><code>docs/assets/menu/01-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 📌 Описание приложения</td></tr>
+<tr><td><a href="../docs/assets/menu/01.svg"><code>docs/assets/menu/01.svg</code></a></td><td>Графическая кнопка: 📌 Описание приложения</td></tr>
+<tr><td><a href="../docs/assets/menu/02-mobile.svg"><code>docs/assets/menu/02-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 💻 Основные экраны</td></tr>
+<tr><td><a href="../docs/assets/menu/02.svg"><code>docs/assets/menu/02.svg</code></a></td><td>Графическая кнопка: 💻 Основные экраны</td></tr>
+<tr><td><a href="../docs/assets/menu/03-mobile.svg"><code>docs/assets/menu/03-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 🧭 Архитектура</td></tr>
+<tr><td><a href="../docs/assets/menu/03.svg"><code>docs/assets/menu/03.svg</code></a></td><td>Графическая кнопка: 🧭 Архитектура</td></tr>
+<tr><td><a href="../docs/assets/menu/04-mobile.svg"><code>docs/assets/menu/04-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 📂 Структура проекта</td></tr>
+<tr><td><a href="../docs/assets/menu/04.svg"><code>docs/assets/menu/04.svg</code></a></td><td>Графическая кнопка: 📂 Структура проекта</td></tr>
+<tr><td><a href="../docs/assets/menu/05-mobile.svg"><code>docs/assets/menu/05-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 🌐 Публичная часть</td></tr>
+<tr><td><a href="../docs/assets/menu/05.svg"><code>docs/assets/menu/05.svg</code></a></td><td>Графическая кнопка: 🌐 Публичная часть</td></tr>
+<tr><td><a href="../docs/assets/menu/06-mobile.svg"><code>docs/assets/menu/06-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 👥 Рабочие разделы</td></tr>
+<tr><td><a href="../docs/assets/menu/06.svg"><code>docs/assets/menu/06.svg</code></a></td><td>Графическая кнопка: 👥 Рабочие разделы</td></tr>
+<tr><td><a href="../docs/assets/menu/07-mobile.svg"><code>docs/assets/menu/07-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 🔐 Администрирование</td></tr>
+<tr><td><a href="../docs/assets/menu/07.svg"><code>docs/assets/menu/07.svg</code></a></td><td>Графическая кнопка: 🔐 Администрирование</td></tr>
+<tr><td><a href="../docs/assets/menu/08-mobile.svg"><code>docs/assets/menu/08-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 🔧 Серверная часть</td></tr>
+<tr><td><a href="../docs/assets/menu/08.svg"><code>docs/assets/menu/08.svg</code></a></td><td>Графическая кнопка: 🔧 Серверная часть</td></tr>
+<tr><td><a href="../docs/assets/menu/09-mobile.svg"><code>docs/assets/menu/09-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 🧰 Технологии</td></tr>
+<tr><td><a href="../docs/assets/menu/09.svg"><code>docs/assets/menu/09.svg</code></a></td><td>Графическая кнопка: 🧰 Технологии</td></tr>
+<tr><td><a href="../docs/assets/menu/10-mobile.svg"><code>docs/assets/menu/10-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 💾 Данные и связи</td></tr>
+<tr><td><a href="../docs/assets/menu/10.svg"><code>docs/assets/menu/10.svg</code></a></td><td>Графическая кнопка: 💾 Данные и связи</td></tr>
+<tr><td><a href="../docs/assets/menu/11-mobile.svg"><code>docs/assets/menu/11-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 🕘 История изменений</td></tr>
+<tr><td><a href="../docs/assets/menu/11.svg"><code>docs/assets/menu/11.svg</code></a></td><td>Графическая кнопка: 🕘 История изменений</td></tr>
+<tr><td><a href="../docs/assets/menu/12-mobile.svg"><code>docs/assets/menu/12-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 📚 Документация</td></tr>
+<tr><td><a href="../docs/assets/menu/12.svg"><code>docs/assets/menu/12.svg</code></a></td><td>Графическая кнопка: 📚 Документация</td></tr>
 <tr><td><a href="../docs/assets/readme-er.svg"><code>docs/assets/readme-er.svg</code></a></td><td>Схема физических связей базы</td></tr>
 <tr><td><a href="../docs/assets/readme-platform-architecture.svg"><code>docs/assets/readme-platform-architecture.svg</code></a></td><td>Схема устройства приложения</td></tr>
 <tr><td><a href="../docs/assets/readme-server-architecture.svg"><code>docs/assets/readme-server-architecture.svg</code></a></td><td>Схема серверного размещения</td></tr>
@@ -137,7 +137,7 @@
 <summary><strong>screenshots — 73</strong></summary>
 
 <table width="100%">
-<thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead>
+<thead><tr><th align="left" width="330">Файл</th><th align="left" width="670">Назначение</th></tr></thead>
 <tbody>
 <tr><td><a href="../screenshots/1.0.0/admin/01-overview-1440.png"><code>screenshots/1.0.0/admin/01-overview-1440.png</code></a></td><td>Снимок администратора: 01-overview-1440</td></tr>
 <tr><td><a href="../screenshots/1.0.0/admin/01-overview-390.png"><code>screenshots/1.0.0/admin/01-overview-390.png</code></a></td><td>Снимок администратора: 01-overview-390</td></tr>
@@ -217,16 +217,15 @@
 </details>
 
 <details>
-<summary><strong>tools — 8</strong></summary>
+<summary><strong>tools — 7</strong></summary>
 
 <table width="100%">
-<thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead>
+<thead><tr><th align="left" width="330">Файл</th><th align="left" width="670">Назначение</th></tr></thead>
 <tbody>
 <tr><td><a href="../tools/check-configuration.php"><code>tools/check-configuration.php</code></a></td><td>Изолированные проверки допустимой конфигурации</td></tr>
 <tr><td><a href="../tools/check-docs.py"><code>tools/check-docs.py</code></a></td><td>Проверка ссылок, каталогов, схем и контрольных сумм</td></tr>
 <tr><td><a href="../tools/check.php"><code>tools/check.php</code></a></td><td>Проверка установки и полной восстановленной базы без записи в неё</td></tr>
 <tr><td><a href="../tools/check_publication.py"><code>tools/check_publication.py</code></a></td><td>Проверка Gitleaks с подтверждением публичных хешей вместо исключения каталогов.</td></tr>
-
 <tr><td><a href="../tools/inventory.py"><code>tools/inventory.py</code></a></td><td>Полный каталог файлов, каталогов и контрольные суммы</td></tr>
 <tr><td><a href="../tools/security_public_values.json"><code>tools/security_public_values.json</code></a></td><td>Проверенные открытые отпечатки и идентификаторы; данные авторизации отсутствуют.</td></tr>
 <tr><td><a href="../tools/smoke.py"><code>tools/smoke.py</code></a></td><td>Проверка публичных страниц, ролей и HTTP-ограничений</td></tr>
@@ -238,7 +237,7 @@
 <summary><strong>web — 106</strong></summary>
 
 <table width="100%">
-<thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead>
+<thead><tr><th align="left" width="330">Файл</th><th align="left" width="670">Назначение</th></tr></thead>
 <tbody>
 <tr><td><a href="../web/.htaccess"><code>web/.htaccess</code></a></td><td>Сохранённые ограничения Apache; основной пример развёртывания — Nginx</td></tr>
 <tr><td><a href="../web/about.php"><code>web/about.php</code></a></td><td>Описание приложения</td></tr>
@@ -351,15 +350,14 @@
 </details>
 
 <details>
-<summary><strong>Корень — 11</strong></summary>
+<summary><strong>Корень — 10</strong></summary>
 
 <table width="100%">
-<thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead>
+<thead><tr><th align="left" width="330">Файл</th><th align="left" width="670">Назначение</th></tr></thead>
 <tbody>
 <tr><td><a href="../.editorconfig"><code>.editorconfig</code></a></td><td>Единые кодировка, окончания строк и пробелы.</td></tr>
 <tr><td><a href="../.gitattributes"><code>.gitattributes</code></a></td><td>LF для текста и бинарные типы Git</td></tr>
 <tr><td><a href="../.gitignore"><code>.gitignore</code></a></td><td>Исключения локальной конфигурации и данных выполнения</td></tr>
-
 <tr><td><a href="../CHANGELOG.md"><code>CHANGELOG.md</code></a></td><td>Подтверждённая история версий</td></tr>
 <tr><td><a href="../LICENSE"><code>LICENSE</code></a></td><td>Условия использования и обязательная атрибуция WDSR.RU</td></tr>
 <tr><td><a href="../NOTICE"><code>NOTICE</code></a></td><td>Сведения правообладателя</td></tr>

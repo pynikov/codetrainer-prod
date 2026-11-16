@@ -10,11 +10,13 @@
       "route": "/",
       "file": "screenshots/1.0.0/public/01-home-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 6208,
       "fullPage": true,
       "state": "Направления обучения, материалы и учебные форматы",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "02-login",
@@ -27,7 +29,9 @@
       "fullPage": true,
       "state": "Ученик и администратор, вход без пароля",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "03-about",
@@ -36,11 +40,13 @@
       "route": "/about.php",
       "file": "screenshots/1.0.0/public/03-about-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1069,
       "fullPage": true,
       "state": "Описание обучения, браузерной практики и учебных кабинетов.",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "04-categories",
@@ -49,11 +55,13 @@
       "route": "/categories.php",
       "file": "screenshots/1.0.0/public/04-categories-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 4008,
       "fullPage": true,
       "state": "Каталог направлений без фильтра уровня; карточки тем и количество вопросов.",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "05-questions",
@@ -66,7 +74,9 @@
       "fullPage": false,
       "state": "Первая страница вопросов без поискового запроса и фильтров.",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "06-questions-search",
@@ -79,7 +89,9 @@
       "fullPage": false,
       "state": "Поисковый запрос Python и соответствующий список вопросов.",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "07-materials",
@@ -92,7 +104,9 @@
       "fullPage": false,
       "state": "Общий каталог учебных материалов; все направления, пустой поиск.",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-01",
@@ -101,11 +115,13 @@
       "route": "/materials.php?language=python&lesson=variables",
       "file": "screenshots/1.0.0/public/lesson-01-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1452,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-02",
@@ -114,11 +130,13 @@
       "route": "/materials.php?language=python&lesson=conditions",
       "file": "screenshots/1.0.0/public/lesson-02-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1506,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-03",
@@ -127,11 +145,13 @@
       "route": "/materials.php?language=python&lesson=collections",
       "file": "screenshots/1.0.0/public/lesson-03-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1401,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-04",
@@ -140,11 +160,13 @@
       "route": "/materials.php?language=python&lesson=functions",
       "file": "screenshots/1.0.0/public/lesson-04-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1422,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-05",
@@ -153,11 +175,13 @@
       "route": "/materials.php?language=javascript&lesson=bindings",
       "file": "screenshots/1.0.0/public/lesson-05-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1473,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-06",
@@ -166,11 +190,13 @@
       "route": "/materials.php?language=javascript&lesson=arrays",
       "file": "screenshots/1.0.0/public/lesson-06-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1473,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-07",
@@ -179,11 +205,13 @@
       "route": "/materials.php?language=javascript&lesson=objects",
       "file": "screenshots/1.0.0/public/lesson-07-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1431,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-08",
@@ -192,11 +220,13 @@
       "route": "/materials.php?language=javascript&lesson=async",
       "file": "screenshots/1.0.0/public/lesson-08-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1527,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-09",
@@ -205,11 +235,13 @@
       "route": "/materials.php?language=php&lesson=types",
       "file": "screenshots/1.0.0/public/lesson-09-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1464,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-10",
@@ -218,11 +250,13 @@
       "route": "/materials.php?language=php&lesson=arrays",
       "file": "screenshots/1.0.0/public/lesson-10-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1473,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-11",
@@ -231,11 +265,13 @@
       "route": "/materials.php?language=php&lesson=output",
       "file": "screenshots/1.0.0/public/lesson-11-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1452,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-12",
@@ -244,11 +280,13 @@
       "route": "/materials.php?language=php&lesson=pdo",
       "file": "screenshots/1.0.0/public/lesson-12-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1422,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-13",
@@ -257,11 +295,13 @@
       "route": "/materials.php?language=sql&lesson=select",
       "file": "screenshots/1.0.0/public/lesson-13-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1422,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-14",
@@ -270,11 +310,13 @@
       "route": "/materials.php?language=sql&lesson=joins",
       "file": "screenshots/1.0.0/public/lesson-14-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1422,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-15",
@@ -283,11 +325,13 @@
       "route": "/materials.php?language=sql&lesson=grouping",
       "file": "screenshots/1.0.0/public/lesson-15-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1473,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-16",
@@ -296,11 +340,13 @@
       "route": "/materials.php?language=sql&lesson=transactions",
       "file": "screenshots/1.0.0/public/lesson-16-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1452,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-17",
@@ -309,11 +355,13 @@
       "route": "/materials.php?language=typescript&lesson=types",
       "file": "screenshots/1.0.0/public/lesson-17-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1494,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-18",
@@ -322,11 +370,13 @@
       "route": "/materials.php?language=typescript&lesson=unions",
       "file": "screenshots/1.0.0/public/lesson-18-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1464,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-19",
@@ -335,11 +385,13 @@
       "route": "/materials.php?language=typescript&lesson=generics",
       "file": "screenshots/1.0.0/public/lesson-19-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1443,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-20",
@@ -348,11 +400,13 @@
       "route": "/materials.php?language=typescript&lesson=unknown",
       "file": "screenshots/1.0.0/public/lesson-20-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1452,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-21",
@@ -361,11 +415,13 @@
       "route": "/materials.php?language=java&lesson=collections",
       "file": "screenshots/1.0.0/public/lesson-21-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1494,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-22",
@@ -374,11 +430,13 @@
       "route": "/materials.php?language=csharp&lesson=collections",
       "file": "screenshots/1.0.0/public/lesson-22-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1494,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-23",
@@ -387,11 +445,13 @@
       "route": "/materials.php?language=cpp&lesson=vector",
       "file": "screenshots/1.0.0/public/lesson-23-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1557,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-24",
@@ -400,11 +460,13 @@
       "route": "/materials.php?language=html&lesson=semantics",
       "file": "screenshots/1.0.0/public/lesson-24-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1536,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-25",
@@ -413,11 +475,13 @@
       "route": "/materials.php?language=css&lesson=grid",
       "file": "screenshots/1.0.0/public/lesson-25-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1536,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-26",
@@ -426,11 +490,13 @@
       "route": "/materials.php?language=ruby&lesson=arrays",
       "file": "screenshots/1.0.0/public/lesson-26-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1452,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-27",
@@ -439,11 +505,13 @@
       "route": "/materials.php?language=swift&lesson=optionals",
       "file": "screenshots/1.0.0/public/lesson-27-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1494,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-28",
@@ -452,11 +520,13 @@
       "route": "/materials.php?language=rust&lesson=borrowing",
       "file": "screenshots/1.0.0/public/lesson-28-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1494,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-29",
@@ -465,11 +535,13 @@
       "route": "/materials.php?language=bash&lesson=quoting",
       "file": "screenshots/1.0.0/public/lesson-29-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1452,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-30",
@@ -478,11 +550,13 @@
       "route": "/materials.php?language=go&lesson=slices",
       "file": "screenshots/1.0.0/public/lesson-30-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1527,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-31",
@@ -491,11 +565,13 @@
       "route": "/materials.php?language=kotlin&lesson=nullability",
       "file": "screenshots/1.0.0/public/lesson-31-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1443,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-32",
@@ -504,11 +580,13 @@
       "route": "/materials.php?language=dart&lesson=collections",
       "file": "screenshots/1.0.0/public/lesson-32-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1443,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-33",
@@ -517,11 +595,13 @@
       "route": "/materials.php?language=scala&lesson=collections",
       "file": "screenshots/1.0.0/public/lesson-33-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1473,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-34",
@@ -530,11 +610,13 @@
       "route": "/materials.php?language=delphi&lesson=basics",
       "file": "screenshots/1.0.0/public/lesson-34-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1578,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "lesson-35",
@@ -543,11 +625,13 @@
       "route": "/materials.php?language=linux&lesson=files",
       "file": "screenshots/1.0.0/public/lesson-35-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 1452,
       "fullPage": true,
       "state": "Конспект, пример кода и самостоятельное задание",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "practice-python",
@@ -556,7 +640,7 @@
       "route": "/practice.php?language=python&question=1",
       "file": "screenshots/1.0.0/public/practice-python-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 2000,
       "fullPage": true,
       "state": "Первое задание Python, варианты ответа и навигация. Обычное сохранение в браузере.",
       "version": "1.0.0",
@@ -565,7 +649,9 @@
       "imageWidth": 1440,
       "imageHeight": 2000,
       "captureMethod": "Автоматический снимок Edge в отдельном временном профиле; не CUA.",
-      "captureSource": "Изолированная копия приложения, обычная браузерная практика."
+      "captureSource": "Изолированная копия приложения, обычная браузерная практика.",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "practice-javascript",
@@ -574,11 +660,13 @@
       "route": "/practice.php?language=javascript",
       "file": "screenshots/1.0.0/public/practice-javascript-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 2000,
       "fullPage": true,
       "state": "Первое задание, выбор ответа и навигация направления",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "practice-typescript",
@@ -587,11 +675,13 @@
       "route": "/practice.php?language=typescript",
       "file": "screenshots/1.0.0/public/practice-typescript-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 2017,
       "fullPage": true,
       "state": "Первое задание, выбор ответа и навигация направления",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "practice-php",
@@ -600,11 +690,13 @@
       "route": "/practice.php?language=php",
       "file": "screenshots/1.0.0/public/practice-php-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 2017,
       "fullPage": true,
       "state": "Первое задание, выбор ответа и навигация направления",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "practice-java",
@@ -613,11 +705,13 @@
       "route": "/practice.php?language=java",
       "file": "screenshots/1.0.0/public/practice-java-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 2000,
       "fullPage": true,
       "state": "Первое задание, выбор ответа и навигация направления",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "practice-csharp",
@@ -626,11 +720,13 @@
       "route": "/practice.php?language=csharp",
       "file": "screenshots/1.0.0/public/practice-csharp-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 2000,
       "fullPage": true,
       "state": "Первое задание, выбор ответа и навигация направления",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "practice-go",
@@ -639,11 +735,13 @@
       "route": "/practice.php?language=go",
       "file": "screenshots/1.0.0/public/practice-go-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 2000,
       "fullPage": true,
       "state": "Первое задание, выбор ответа и навигация направления",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "practice-rust",
@@ -652,11 +750,13 @@
       "route": "/practice.php?language=rust",
       "file": "screenshots/1.0.0/public/practice-rust-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 2017,
       "fullPage": true,
       "state": "Первое задание, выбор ответа и навигация направления",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "practice-cpp",
@@ -665,11 +765,13 @@
       "route": "/practice.php?language=cpp",
       "file": "screenshots/1.0.0/public/practice-cpp-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 2000,
       "fullPage": true,
       "state": "Первое задание, выбор ответа и навигация направления",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "practice-sql",
@@ -678,11 +780,13 @@
       "route": "/practice.php?language=sql",
       "file": "screenshots/1.0.0/public/practice-sql-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 2000,
       "fullPage": true,
       "state": "Первое задание, выбор ответа и навигация направления",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "practice-html",
@@ -691,11 +795,13 @@
       "route": "/practice.php?language=html",
       "file": "screenshots/1.0.0/public/practice-html-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 2000,
       "fullPage": true,
       "state": "Первое задание, выбор ответа и навигация направления",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "practice-css",
@@ -704,11 +810,13 @@
       "route": "/practice.php?language=css",
       "file": "screenshots/1.0.0/public/practice-css-1440.png",
       "width": 1440,
-      "height": 1000,
+      "height": 2000,
       "fullPage": true,
       "state": "Первое задание, выбор ответа и навигация направления",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "08-practice-feedback",
@@ -726,7 +834,9 @@
       "imageWidth": 1440,
       "imageHeight": 1000,
       "captureMethod": "Автоматический снимок Edge в отдельном временном профиле; не CUA.",
-      "captureSource": "Изолированная копия приложения, обычная браузерная практика."
+      "captureSource": "Изолированная копия приложения, обычная браузерная практика.",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "01-home",
@@ -735,11 +845,13 @@
       "route": "/",
       "file": "screenshots/1.0.0/public/01-home-390.png",
       "width": 390,
-      "height": 1000,
+      "height": 12974,
       "fullPage": true,
       "state": "Главная страница в мобильном виде: направления обучения и форматы занятий.",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 390,
+      "viewportHeight": 1000
     },
     {
       "id": "02-login",
@@ -748,11 +860,13 @@
       "route": "/login.php",
       "file": "screenshots/1.0.0/public/02-login-390.png",
       "width": 390,
-      "height": 1000,
+      "height": 1272,
       "fullPage": true,
       "state": "Выбор ученика или администратора; вход без пароля, мобильный вид.",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 390,
+      "viewportHeight": 1000
     },
     {
       "id": "practice-python",
@@ -761,7 +875,7 @@
       "route": "/practice.php?language=python&question=1",
       "file": "screenshots/1.0.0/public/practice-python-390.png",
       "width": 390,
-      "height": 1000,
+      "height": 3394,
       "fullPage": true,
       "state": "Первое задание Python, варианты ответа и навигация; мобильный вид.",
       "version": "1.0.0",
@@ -770,7 +884,9 @@
       "imageWidth": 390,
       "imageHeight": 3394,
       "captureMethod": "Автоматический снимок Edge в отдельном временном профиле; не CUA.",
-      "captureSource": "Изолированная копия приложения, обычная браузерная практика."
+      "captureSource": "Изолированная копия приложения, обычная браузерная практика.",
+      "viewportWidth": 390,
+      "viewportHeight": 1000
     },
     {
       "id": "01-profile",
@@ -783,7 +899,9 @@
       "fullPage": false,
       "state": "Подготовленная история учебного аккаунта",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "02-knowledge",
@@ -796,7 +914,9 @@
       "fullPage": false,
       "state": "Подготовленная история учебного аккаунта",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "03-knowledge-filter",
@@ -809,7 +929,9 @@
       "fullPage": false,
       "state": "Подготовленная история учебного аккаунта",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "04-knowledge-page2",
@@ -822,7 +944,9 @@
       "fullPage": false,
       "state": "Подготовленная история учебного аккаунта",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "01-profile",
@@ -831,11 +955,13 @@
       "route": "/profile.php",
       "file": "screenshots/1.0.0/student/01-profile-390.png",
       "width": 390,
-      "height": 1000,
+      "height": 1474,
       "fullPage": true,
       "state": "Учебный профиль ученика и показатели подготовленной истории; мобильный вид.",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 390,
+      "viewportHeight": 1000
     },
     {
       "id": "02-knowledge",
@@ -848,7 +974,9 @@
       "fullPage": false,
       "state": "Первая страница истории ученика, выбраны все состояния; мобильный вид.",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 390,
+      "viewportHeight": 1000
     },
     {
       "id": "01-overview",
@@ -861,7 +989,9 @@
       "fullPage": false,
       "state": "Просмотр учебных данных",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "02-categories",
@@ -874,7 +1004,9 @@
       "fullPage": false,
       "state": "Просмотр учебных данных",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "03-questions",
@@ -887,7 +1019,9 @@
       "fullPage": false,
       "state": "Просмотр учебных данных",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "04-users",
@@ -900,7 +1034,9 @@
       "fullPage": false,
       "state": "Просмотр учебных данных",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "05-settings",
@@ -913,7 +1049,9 @@
       "fullPage": false,
       "state": "Просмотр учебных данных",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "01-overview",
@@ -922,11 +1060,13 @@
       "route": "/admin/",
       "file": "screenshots/1.0.0/admin/01-overview-390.png",
       "width": 390,
-      "height": 1000,
+      "height": 1883,
       "fullPage": true,
       "state": "Обзор администратора и показатели учебного набора; мобильный вид.",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 390,
+      "viewportHeight": 1000
     },
     {
       "id": "05-settings",
@@ -935,11 +1075,13 @@
       "route": "/admin/settings.php",
       "file": "screenshots/1.0.0/admin/05-settings-390.png",
       "width": 390,
-      "height": 1000,
+      "height": 1266,
       "fullPage": true,
       "state": "Настройки демонстрации, направления и хранение прогресса; мобильный вид.",
       "version": "1.0.0",
-      "capturedAt": "2026-11-08"
+      "capturedAt": "2026-11-08",
+      "viewportWidth": 390,
+      "viewportHeight": 1000
     },
     {
       "id": "practice-storage-warning",
@@ -957,7 +1099,9 @@
       "imageWidth": 1440,
       "imageHeight": 1000,
       "captureMethod": "Автоматический снимок Edge в отдельном временном профиле; не CUA.",
-      "captureSource": "Изолированная копия приложения: контролируемый отказ записи localStorage. Не обычное production-состояние."
+      "captureSource": "Изолированная копия приложения: контролируемый отказ записи localStorage. Не обычное production-состояние.",
+      "viewportWidth": 1440,
+      "viewportHeight": 1000
     },
     {
       "id": "practice-storage-warning",
@@ -975,7 +1119,9 @@
       "imageWidth": 390,
       "imageHeight": 1000,
       "captureMethod": "Автоматический снимок Edge в отдельном временном профиле; не CUA.",
-      "captureSource": "Изолированная копия приложения: контролируемый отказ записи localStorage. Не обычное production-состояние."
+      "captureSource": "Изолированная копия приложения: контролируемый отказ записи localStorage. Не обычное production-состояние.",
+      "viewportWidth": 390,
+      "viewportHeight": 1000
     }
   ],
   "sourceNote": "Адрес source обозначает продукт. Если кадр получен в изолированной копии или при контролируемом отказе, это явно указано в captureSource и captureMethod соответствующей записи."

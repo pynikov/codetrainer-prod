@@ -1,0 +1,1008 @@
+{
+  "product": "CodeTrainer",
+  "version": "1.0.0",
+  "modulesAndRoutes": {
+    "version": "1.0.0",
+    "routes": [
+      {
+        "path": "/",
+        "name": "Главная",
+        "role": "Гость",
+        "source": "web/index.php",
+        "description": "Знакомство с направлениями, материалами и форматами занятий.",
+        "parameters": "",
+        "methods": "GET, HEAD",
+        "status": "200"
+      },
+      {
+        "path": "/index.php",
+        "name": "Главная: прямой адрес",
+        "role": "Гость",
+        "source": "web/index.php",
+        "description": "Тот же публичный обзор приложения.",
+        "parameters": "",
+        "methods": "GET, HEAD",
+        "status": "200"
+      },
+      {
+        "path": "/about.php",
+        "name": "О проекте",
+        "role": "Гость",
+        "source": "web/about.php",
+        "description": "Назначение учебной платформы и способы изучения материалов.",
+        "parameters": "",
+        "methods": "GET, HEAD",
+        "status": "200"
+      },
+      {
+        "path": "/categories.php",
+        "name": "Каталог направлений",
+        "role": "Гость",
+        "source": "web/categories.php",
+        "description": "Категории с числом вопросов и уровнями подготовки.",
+        "parameters": "",
+        "methods": "GET, HEAD",
+        "status": "200"
+      },
+      {
+        "path": "/questions.php",
+        "name": "Каталог вопросов",
+        "role": "Гость",
+        "source": "web/questions.php",
+        "description": "Поиск и фильтры по каталогу; 24 вопроса на странице.",
+        "parameters": "category_id, type, search, demo, page",
+        "methods": "GET, HEAD",
+        "status": "200"
+      },
+      {
+        "path": "/question.php",
+        "name": "Переход к упражнению",
+        "role": "Гость",
+        "source": "web/question.php",
+        "description": "Открытие выбранного вопроса в соответствующем тренажёре.",
+        "parameters": "id",
+        "methods": "GET, HEAD",
+        "status": "302"
+      },
+      {
+        "path": "/materials.php",
+        "name": "Учебные материалы",
+        "role": "Гость",
+        "source": "web/materials.php",
+        "description": "Каталог и отдельная тема: объяснение, пример кода и самостоятельное задание.",
+        "parameters": "language, lesson, q",
+        "methods": "GET, HEAD",
+        "status": "200"
+      },
+      {
+        "path": "/practice.php",
+        "name": "Тренажёр",
+        "role": "Гость",
+        "source": "web/practice.php",
+        "description": "Выбор направления, проверка ответа, разбор и прогресс в браузере.",
+        "parameters": "language, question",
+        "methods": "GET, HEAD",
+        "status": "200"
+      },
+      {
+        "path": "/login.php",
+        "name": "Выбор кабинета",
+        "role": "Гость",
+        "source": "web/login.php",
+        "description": "Выбор учебной роли и создание браузерной сессии.",
+        "parameters": "role, csrf_token",
+        "methods": "GET, HEAD, POST",
+        "status": "200 / 303"
+      },
+      {
+        "path": "/register.php",
+        "name": "Вход без регистрации",
+        "role": "Гость",
+        "source": "web/register.php",
+        "description": "Объяснение входа через готовый учебный кабинет.",
+        "parameters": "",
+        "methods": "GET, HEAD",
+        "status": "200"
+      },
+      {
+        "path": "/profile.php",
+        "name": "Профиль ученика",
+        "role": "Ученик",
+        "source": "web/profile.php",
+        "description": "Учебный аккаунт, показатели истории, переходы к занятиям.",
+        "parameters": "",
+        "methods": "GET, HEAD",
+        "status": "200"
+      },
+      {
+        "path": "/knowledge_base.php",
+        "name": "История занятий",
+        "role": "Ученик",
+        "source": "web/knowledge_base.php",
+        "description": "Своя история, статусы, сохранённые ответы и разборы; 12 записей на странице.",
+        "parameters": "status, id, page",
+        "methods": "GET, HEAD",
+        "status": "200"
+      },
+      {
+        "path": "/logout.php",
+        "name": "Выход из кабинета",
+        "role": "Ученик",
+        "source": "web/logout.php",
+        "description": "Завершение текущей сессии после проверки формы.",
+        "parameters": "csrf_token",
+        "methods": "POST",
+        "status": "303"
+      },
+      {
+        "path": "/logout",
+        "name": "Совместимый адрес выхода",
+        "role": "Ученик",
+        "source": "web/logout.php",
+        "description": "Точный адрес с теми же правилами выхода.",
+        "parameters": "csrf_token",
+        "methods": "POST",
+        "status": "303"
+      },
+      {
+        "path": "/admin/",
+        "name": "Панель администратора",
+        "role": "Администратор",
+        "source": "web/admin/index.php",
+        "description": "Обзор категорий, вопросов, аккаунтов и учебных результатов.",
+        "parameters": "",
+        "methods": "GET, HEAD",
+        "status": "200"
+      },
+      {
+        "path": "/admin/index.php",
+        "name": "Обзор: прямой адрес",
+        "role": "Администратор",
+        "source": "web/admin/index.php",
+        "description": "Тот же обзор учебных данных.",
+        "parameters": "",
+        "methods": "GET, HEAD",
+        "status": "200"
+      },
+      {
+        "path": "/admin/categories.php",
+        "name": "Категории",
+        "role": "Администратор",
+        "source": "web/admin/categories.php",
+        "description": "Каталог направлений и уровней учебной программы.",
+        "parameters": "",
+        "methods": "GET, HEAD",
+        "status": "200"
+      },
+      {
+        "path": "/admin/questions.php",
+        "name": "Вопросы",
+        "role": "Администратор",
+        "source": "web/admin/questions.php",
+        "description": "Поиск и постраничный просмотр учебных вопросов.",
+        "parameters": "category_id, type, search, demo, page",
+        "methods": "GET, HEAD",
+        "status": "200"
+      },
+      {
+        "path": "/admin/users.php",
+        "name": "Учебные аккаунты",
+        "role": "Администратор",
+        "source": "web/admin/users.php",
+        "description": "Профили, роли и количество записей истории без показа паролей.",
+        "parameters": "",
+        "methods": "GET, HEAD",
+        "status": "200"
+      },
+      {
+        "path": "/admin/settings.php",
+        "name": "Настройки демонстрации",
+        "role": "Администратор",
+        "source": "web/admin/settings.php",
+        "description": "Сведения о доступе, учебных направлениях и хранении личного прогресса.",
+        "parameters": "",
+        "methods": "GET, HEAD",
+        "status": "200"
+      },
+      {
+        "path": "/robots.txt",
+        "name": "Правила обхода",
+        "role": "Гость",
+        "source": "web/robots.txt",
+        "description": "Указания поисковым системам.",
+        "parameters": "",
+        "methods": "GET, HEAD",
+        "status": "200"
+      },
+      {
+        "path": "/sitemap.xml",
+        "name": "Карта сайта",
+        "role": "Гость",
+        "source": "web/sitemap.xml",
+        "description": "Адреса публичных страниц приложения.",
+        "parameters": "",
+        "methods": "GET, HEAD",
+        "status": "200"
+      }
+    ],
+    "forms": [
+      {
+        "name": "Поиск вопросов",
+        "source": "web/includes/app.php",
+        "route": "/questions.php",
+        "method": "GET",
+        "fields": "search, type, category_id, demo, page",
+        "result": "Отфильтрованный каталог с сохранением выбранных параметров."
+      },
+      {
+        "name": "Поиск материалов",
+        "source": "web/materials.php",
+        "route": "/materials.php",
+        "method": "GET",
+        "fields": "q, language",
+        "result": "Темы, соответствующие направлению и тексту запроса."
+      },
+      {
+        "name": "Вход ученика",
+        "source": "web/includes/app.php",
+        "route": "/login.php",
+        "method": "POST",
+        "fields": "role=student, csrf_token",
+        "result": "Сессия учебного аккаунта ученика."
+      },
+      {
+        "name": "Вход администратора",
+        "source": "web/includes/app.php",
+        "route": "/login.php",
+        "method": "POST",
+        "fields": "role=admin, csrf_token",
+        "result": "Сессия администратора демонстрации."
+      },
+      {
+        "name": "Выход",
+        "source": "web/includes/app.php",
+        "route": "/logout.php",
+        "method": "POST",
+        "fields": "csrf_token",
+        "result": "Завершение сессии, переход на главную."
+      },
+      {
+        "name": "Проверка ответа",
+        "source": "web/practice.php",
+        "route": "/practice.php",
+        "method": "JavaScript",
+        "fields": "answer",
+        "result": "Результат и объяснение; личный прогресс в localStorage."
+      },
+      {
+        "name": "Фильтр истории",
+        "source": "web/includes/app.php",
+        "route": "/knowledge_base.php",
+        "method": "GET",
+        "fields": "status",
+        "result": "Записи текущего учебного аккаунта с выбранным статусом."
+      }
+    ]
+  },
+  "formsFromSource": [
+    {
+      "source": "web/materials.php",
+      "form": 1,
+      "method": "GET",
+      "action": null,
+      "fields": [
+        "language",
+        "q"
+      ]
+    },
+    {
+      "source": "web/practice.php",
+      "form": 1,
+      "method": "GET",
+      "action": null,
+      "fields": []
+    },
+    {
+      "source": "web/includes/app.php",
+      "form": 1,
+      "method": "POST",
+      "action": "",
+      "fields": [
+        "csrf_token"
+      ]
+    },
+    {
+      "source": "web/includes/app.php",
+      "form": 2,
+      "method": "POST",
+      "action": "",
+      "fields": [
+        "csrf_token",
+        "role"
+      ]
+    },
+    {
+      "source": "web/includes/app.php",
+      "form": 3,
+      "method": "GET",
+      "action": null,
+      "fields": [
+        "level"
+      ]
+    },
+    {
+      "source": "web/includes/app.php",
+      "form": 4,
+      "method": "GET",
+      "action": null,
+      "fields": [
+        "category_id",
+        "demo",
+        "search",
+        "type"
+      ]
+    },
+    {
+      "source": "web/includes/app.php",
+      "form": 5,
+      "method": "GET",
+      "action": null,
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "source": "web/includes/demo_access.php",
+      "form": 1,
+      "method": "POST",
+      "action": "/login.php",
+      "fields": [
+        "csrf_token",
+        "role"
+      ]
+    },
+    {
+      "source": "web/includes/demo_access.php",
+      "form": 2,
+      "method": "POST",
+      "action": "/login.php",
+      "fields": [
+        "csrf_token",
+        "role"
+      ]
+    },
+    {
+      "source": "web/includes/original_header.php",
+      "form": 1,
+      "method": "POST",
+      "action": "/logout.php",
+      "fields": [
+        "csrf_token"
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "role": "public",
+      "screen": "Главная страница",
+      "state": "Направления обучения, материалы и учебные форматы",
+      "route": "/",
+      "source": "web/index.php",
+      "image": "screenshots/1.0.0/public/01-home-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Выбор кабинета",
+      "state": "Ученик и администратор, вход без пароля",
+      "route": "/login.php",
+      "source": "web/login.php",
+      "image": "screenshots/1.0.0/public/02-login-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "О проекте",
+      "state": "Описание обучения, браузерной практики и учебных кабинетов.",
+      "route": "/about.php",
+      "source": "web/about.php",
+      "image": "screenshots/1.0.0/public/03-about-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Каталог направлений",
+      "state": "Каталог направлений без фильтра уровня; карточки тем и количество вопросов.",
+      "route": "/categories.php",
+      "source": "web/categories.php",
+      "image": "screenshots/1.0.0/public/04-categories-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Каталог вопросов",
+      "state": "Первая страница вопросов без поискового запроса и фильтров.",
+      "route": "/questions.php",
+      "source": "web/questions.php",
+      "image": "screenshots/1.0.0/public/05-questions-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Поиск по вопросам",
+      "state": "Поисковый запрос Python и соответствующий список вопросов.",
+      "route": "/questions.php?search=Python",
+      "source": "web/questions.php",
+      "image": "screenshots/1.0.0/public/06-questions-search-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Каталог материалов",
+      "state": "Общий каталог учебных материалов; все направления, пустой поиск.",
+      "route": "/materials.php",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/07-materials-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Переменные и типы",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=python&lesson=variables",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-01-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Условия и границы диапазона",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=python&lesson=conditions",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-02-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Списки и преобразование данных",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=python&lesson=collections",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-03-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Функции и возвращаемое значение",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=python&lesson=functions",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-04-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: const, let и строгие сравнения",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=javascript&lesson=bindings",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-05-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: map и filter",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=javascript&lesson=arrays",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-06-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Объекты и деструктуризация",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=javascript&lesson=objects",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-07-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Promise и async/await",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=javascript&lesson=async",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-08-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Переменные и типы",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=php&lesson=types",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-09-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Массивы и foreach",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=php&lesson=arrays",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-10-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Безопасный вывод HTML",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=php&lesson=output",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-11-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Параметризованный запрос PDO",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=php&lesson=pdo",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-12-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: SELECT, WHERE и ORDER BY",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=sql&lesson=select",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-13-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: INNER JOIN и LEFT JOIN",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=sql&lesson=joins",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-14-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: GROUP BY и HAVING",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=sql&lesson=grouping",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-15-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Транзакции и целостность",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=sql&lesson=transactions",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-16-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Типы и интерфейсы",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=typescript&lesson=types",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-17-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Объединения и сужение типа",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=typescript&lesson=unions",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-18-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Обобщённые функции",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=typescript&lesson=generics",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-19-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: unknown вместо any",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=typescript&lesson=unknown",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-20-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Типы и цикл for",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=java&lesson=collections",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-21-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Массив и foreach",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=csharp&lesson=collections",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-22-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: std::vector и перебор",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=cpp&lesson=vector",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-23-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Семантическая разметка",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=html&lesson=semantics",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-24-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Адаптивная сетка Grid",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=css&lesson=grid",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-25-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Массивы и блоки",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=ruby&lesson=arrays",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-26-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Необязательные значения",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=swift&lesson=optionals",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-27-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Владение и заимствование",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=rust&lesson=borrowing",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-28-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Переменные и кавычки",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=bash&lesson=quoting",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-29-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Срезы и range",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=go&lesson=slices",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-30-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Nullable-типы",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=kotlin&lesson=nullability",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-31-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Коллекции и преобразования",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=dart&lesson=collections",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-32-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Неизменяемые коллекции",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=scala&lesson=collections",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-33-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Переменные и блок begin/end",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=delphi&lesson=basics",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-34-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Материал: Просмотр файлов и каталогов",
+      "state": "Конспект, пример кода и самостоятельное задание",
+      "route": "/materials.php?language=linux&lesson=files",
+      "source": "web/materials.php",
+      "image": "screenshots/1.0.0/public/lesson-35-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Тренажёр Python",
+      "state": "Первое задание Python, варианты ответа и навигация. Обычное сохранение в браузере.",
+      "route": "/practice.php?language=python&question=1",
+      "source": "web/practice.php",
+      "image": "screenshots/1.0.0/public/practice-python-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Тренажёр JavaScript",
+      "state": "Первое задание, выбор ответа и навигация направления",
+      "route": "/practice.php?language=javascript",
+      "source": "web/practice.php",
+      "image": "screenshots/1.0.0/public/practice-javascript-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Тренажёр TypeScript",
+      "state": "Первое задание, выбор ответа и навигация направления",
+      "route": "/practice.php?language=typescript",
+      "source": "web/practice.php",
+      "image": "screenshots/1.0.0/public/practice-typescript-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Тренажёр PHP",
+      "state": "Первое задание, выбор ответа и навигация направления",
+      "route": "/practice.php?language=php",
+      "source": "web/practice.php",
+      "image": "screenshots/1.0.0/public/practice-php-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Тренажёр Java",
+      "state": "Первое задание, выбор ответа и навигация направления",
+      "route": "/practice.php?language=java",
+      "source": "web/practice.php",
+      "image": "screenshots/1.0.0/public/practice-java-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Тренажёр C#",
+      "state": "Первое задание, выбор ответа и навигация направления",
+      "route": "/practice.php?language=csharp",
+      "source": "web/practice.php",
+      "image": "screenshots/1.0.0/public/practice-csharp-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Тренажёр Go",
+      "state": "Первое задание, выбор ответа и навигация направления",
+      "route": "/practice.php?language=go",
+      "source": "web/practice.php",
+      "image": "screenshots/1.0.0/public/practice-go-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Тренажёр Rust",
+      "state": "Первое задание, выбор ответа и навигация направления",
+      "route": "/practice.php?language=rust",
+      "source": "web/practice.php",
+      "image": "screenshots/1.0.0/public/practice-rust-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Тренажёр C++",
+      "state": "Первое задание, выбор ответа и навигация направления",
+      "route": "/practice.php?language=cpp",
+      "source": "web/practice.php",
+      "image": "screenshots/1.0.0/public/practice-cpp-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Тренажёр SQL",
+      "state": "Первое задание, выбор ответа и навигация направления",
+      "route": "/practice.php?language=sql",
+      "source": "web/practice.php",
+      "image": "screenshots/1.0.0/public/practice-sql-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Тренажёр HTML",
+      "state": "Первое задание, выбор ответа и навигация направления",
+      "route": "/practice.php?language=html",
+      "source": "web/practice.php",
+      "image": "screenshots/1.0.0/public/practice-html-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Тренажёр CSS",
+      "state": "Первое задание, выбор ответа и навигация направления",
+      "route": "/practice.php?language=css",
+      "source": "web/practice.php",
+      "image": "screenshots/1.0.0/public/practice-css-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Разбор ответа, фрагмент страницы",
+      "state": "Выбран верный ответ, показаны результат, объяснение и подтверждение сохранения в браузере. Фрагмент страницы.",
+      "route": "/practice.php?language=python&question=1",
+      "source": "web/practice.php",
+      "image": "screenshots/1.0.0/public/08-practice-feedback-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Главная на телефоне",
+      "state": "Главная страница в мобильном виде: направления обучения и форматы занятий.",
+      "route": "/",
+      "source": "web/index.php",
+      "image": "screenshots/1.0.0/public/01-home-390.png"
+    },
+    {
+      "role": "public",
+      "screen": "Выбор кабинета на телефоне",
+      "state": "Выбор ученика или администратора; вход без пароля, мобильный вид.",
+      "route": "/login.php",
+      "source": "web/login.php",
+      "image": "screenshots/1.0.0/public/02-login-390.png"
+    },
+    {
+      "role": "public",
+      "screen": "Тренажёр Python на телефоне",
+      "state": "Первое задание Python, варианты ответа и навигация; мобильный вид.",
+      "route": "/practice.php?language=python&question=1",
+      "source": "web/practice.php",
+      "image": "screenshots/1.0.0/public/practice-python-390.png"
+    },
+    {
+      "role": "student",
+      "screen": "Профиль ученика",
+      "state": "Подготовленная история учебного аккаунта",
+      "route": "/profile.php",
+      "source": "web/profile.php",
+      "image": "screenshots/1.0.0/student/01-profile-1440.png"
+    },
+    {
+      "role": "student",
+      "screen": "История занятий",
+      "state": "Подготовленная история учебного аккаунта",
+      "route": "/knowledge_base.php",
+      "source": "web/knowledge_base.php",
+      "image": "screenshots/1.0.0/student/02-knowledge-1440.png"
+    },
+    {
+      "role": "student",
+      "screen": "История: нужна практика",
+      "state": "Подготовленная история учебного аккаунта",
+      "route": "/knowledge_base.php?status=failed",
+      "source": "web/knowledge_base.php",
+      "image": "screenshots/1.0.0/student/03-knowledge-filter-1440.png"
+    },
+    {
+      "role": "student",
+      "screen": "Следующая страница истории",
+      "state": "Подготовленная история учебного аккаунта",
+      "route": "/knowledge_base.php?page=2",
+      "source": "web/knowledge_base.php",
+      "image": "screenshots/1.0.0/student/04-knowledge-page2-1440.png"
+    },
+    {
+      "role": "student",
+      "screen": "Профиль ученика на телефоне",
+      "state": "Учебный профиль ученика и показатели подготовленной истории; мобильный вид.",
+      "route": "/profile.php",
+      "source": "web/profile.php",
+      "image": "screenshots/1.0.0/student/01-profile-390.png"
+    },
+    {
+      "role": "student",
+      "screen": "История на телефоне",
+      "state": "Первая страница истории ученика, выбраны все состояния; мобильный вид.",
+      "route": "/knowledge_base.php",
+      "source": "web/knowledge_base.php",
+      "image": "screenshots/1.0.0/student/02-knowledge-390.png"
+    },
+    {
+      "role": "admin",
+      "screen": "Обзор администратора",
+      "state": "Просмотр учебных данных",
+      "route": "/admin/",
+      "source": "web/admin/index.php",
+      "image": "screenshots/1.0.0/admin/01-overview-1440.png"
+    },
+    {
+      "role": "admin",
+      "screen": "Категории администратора",
+      "state": "Просмотр учебных данных",
+      "route": "/admin/categories.php",
+      "source": "web/admin/categories.php",
+      "image": "screenshots/1.0.0/admin/02-categories-1440.png"
+    },
+    {
+      "role": "admin",
+      "screen": "Вопросы администратора",
+      "state": "Просмотр учебных данных",
+      "route": "/admin/questions.php",
+      "source": "web/admin/questions.php",
+      "image": "screenshots/1.0.0/admin/03-questions-1440.png"
+    },
+    {
+      "role": "admin",
+      "screen": "Учебные аккаунты",
+      "state": "Просмотр учебных данных",
+      "route": "/admin/users.php",
+      "source": "web/admin/users.php",
+      "image": "screenshots/1.0.0/admin/04-users-1440.png"
+    },
+    {
+      "role": "admin",
+      "screen": "Настройки демонстрации",
+      "state": "Просмотр учебных данных",
+      "route": "/admin/settings.php",
+      "source": "web/admin/settings.php",
+      "image": "screenshots/1.0.0/admin/05-settings-1440.png"
+    },
+    {
+      "role": "admin",
+      "screen": "Администратор на телефоне",
+      "state": "Обзор администратора и показатели учебного набора; мобильный вид.",
+      "route": "/admin/",
+      "source": "web/admin/index.php",
+      "image": "screenshots/1.0.0/admin/01-overview-390.png"
+    },
+    {
+      "role": "admin",
+      "screen": "Настройки на телефоне",
+      "state": "Настройки демонстрации, направления и хранение прогресса; мобильный вид.",
+      "route": "/admin/settings.php",
+      "source": "web/admin/settings.php",
+      "image": "screenshots/1.0.0/admin/05-settings-390.png"
+    },
+    {
+      "role": "public",
+      "screen": "Отказ сохранения прогресса",
+      "state": "Проверка отказа localStorage: ответ проверен, новые результаты остаются только в памяти страницы; показано предупреждение. Фрагмент страницы.",
+      "route": "/practice.php?language=python&question=1",
+      "source": "web/practice.php",
+      "image": "screenshots/1.0.0/public/practice-storage-warning-1440.png"
+    },
+    {
+      "role": "public",
+      "screen": "Отказ сохранения прогресса на телефоне",
+      "state": "Проверка отказа localStorage: предупреждение о несохранённых результатах; мобильный фрагмент страницы.",
+      "route": "/practice.php?language=python&question=1",
+      "source": "web/practice.php",
+      "image": "screenshots/1.0.0/public/practice-storage-warning-390.png"
+    }
+  ],
+  "sourceFilesSha256": {
+    "web/about.php": "887786eeb34172717d5d488e156dbbf10089bf71281255c006eae0a672f37b30",
+    "web/categories.php": "887786eeb34172717d5d488e156dbbf10089bf71281255c006eae0a672f37b30",
+    "web/index.php": "b74c46015546d64c5f0ac47ceeb797f3436746c8df37753a20819c95bf893b75",
+    "web/knowledge_base.php": "887786eeb34172717d5d488e156dbbf10089bf71281255c006eae0a672f37b30",
+    "web/login.php": "887786eeb34172717d5d488e156dbbf10089bf71281255c006eae0a672f37b30",
+    "web/logout.php": "887786eeb34172717d5d488e156dbbf10089bf71281255c006eae0a672f37b30",
+    "web/materials.php": "1eaf30f6c011be631ac74cc0ddfa0078ca9790aa16a9370d2bcd3603d9550713",
+    "web/practice.php": "c3f86952328fc0d7e1a4e97039be44582a03361c0536e66c90563b11a7c2bc4e",
+    "web/profile.php": "887786eeb34172717d5d488e156dbbf10089bf71281255c006eae0a672f37b30",
+    "web/question.php": "887786eeb34172717d5d488e156dbbf10089bf71281255c006eae0a672f37b30",
+    "web/questions.php": "887786eeb34172717d5d488e156dbbf10089bf71281255c006eae0a672f37b30",
+    "web/register.php": "887786eeb34172717d5d488e156dbbf10089bf71281255c006eae0a672f37b30",
+    "web/router.php": "c6fa00ad070b2e6738d30ece2895cb04cab3d41e01c374d8c0b47a11211006a7",
+    "web/admin/categories.php": "6dd427f7b4117d46c44e1fee5a61aa10c3d1ab8aa24103c054b7d8b1f5b5a0a5",
+    "web/admin/index.php": "6dd427f7b4117d46c44e1fee5a61aa10c3d1ab8aa24103c054b7d8b1f5b5a0a5",
+    "web/admin/questions.php": "6dd427f7b4117d46c44e1fee5a61aa10c3d1ab8aa24103c054b7d8b1f5b5a0a5",
+    "web/admin/settings.php": "6dd427f7b4117d46c44e1fee5a61aa10c3d1ab8aa24103c054b7d8b1f5b5a0a5",
+    "web/admin/users.php": "6dd427f7b4117d46c44e1fee5a61aa10c3d1ab8aa24103c054b7d8b1f5b5a0a5",
+    "web/includes/app.php": "c1f19c3629dd9a6615a97b074f280eaad597f2702efffde67a66b3abd32085b6",
+    "web/includes/auth.php": "5baafc07bd1252edbf200f0bef2de0a4937a561bf44ea6e7e4a3426688c1f90a",
+    "web/includes/common_footer.php": "00aba3928cd622ad67c0f81ecd5aa8699e07f8f4908c045fe34f6a2dc0067b37",
+    "web/includes/common_header.php": "7443e2e51ece9a857011a9dae5ac6e9802f7a2c3a5b51102aa3972e4805d2fbf",
+    "web/includes/config.php": "7197464378d55c8531e1b96c81026b9cebb8804b29c1ca90c810746578e6d281",
+    "web/includes/demo_access.php": "8686b9f494ddf4a92cebe417fc03dc57ef9284b7e554ab6421a184cb0e691335",
+    "web/includes/environment.php": "40d2291d0598ec11976761b570881bf13368d9b6e35e8d51d1b25536e3284931",
+    "web/includes/materials-extra.php": "ad35b5b4fb4c34755bd652b00937083cc644f349b947a9efa14de94a81e8e38b",
+    "web/includes/materials.php": "aaa847b5b2c62d6cf48e6d7df73acc4585eca6103c3347ba7a6204e4050b011b",
+    "web/includes/openai.php": "8c016eba66e0e131be65b697fb7e582ef8594005c0b627655e6f16528a8dcd00",
+    "web/includes/original_footer.php": "964b1152bd7fc465a2289fe07fe847654c48a8dcb0562ec4dcc6445b2d616355",
+    "web/includes/original_header.php": "796f80807bb316a8353d373f782716069fd59805819990fd4b0771e2db0d4225",
+    "web/includes/public-error.php": "4b2f7a11745b3fa6cb2288b92bd55790a3f54a4423af888580b6d571fa9f3417",
+    "web/includes/questions.php": "ee9abf30a85749a728fa7209b8e61e756b1dc5bf8c09b72b77e07f90ea5a04a7",
+    "web/includes/security.php": "9893dc26519a46dfb7396048112edd17fc962174533f5fd12d146cecb6a76f1a",
+    "web/includes/wdsr-attribution.php": "7df3ab485452bfc99dafdf56b1f1d27c4795f36a9dd5dde9ab955211d57e28bf",
+    "web/templates/footer.php": "00aba3928cd622ad67c0f81ecd5aa8699e07f8f4908c045fe34f6a2dc0067b37",
+    "web/templates/header.php": "56e5a17bee9bdc5860c852c93a5a752cb0c2674ba7a95623e7b8615995d92744"
+  }
+}

@@ -10,6 +10,10 @@ def files():
     out = subprocess.check_output(['git','ls-files','--cached','--others','--exclude-standard','-z'],cwd=ROOT)
     return sorted(set(p.decode('utf-8') for p in out.split(b'\0') if p and (ROOT/p.decode('utf-8')).is_file()))
 def purpose(p):
+    if '/menu/' in str(p).replace('\\','/') and str(p).endswith('.svg'):
+        import xml.etree.ElementTree as ET
+        _menu_title = ET.fromstring((ROOT/str(p)).read_bytes()).find('{http://www.w3.org/2000/svg}title')
+        return ('Мобильная графическая кнопка: ' if str(p).endswith('-mobile.svg') else 'Графическая кнопка: ') + (_menu_title.text or '')
     if p.startswith('docs/assets/menu/'):return 'Локальная навигационная SVG-кнопка: иконка раздела, русская подпись и равная ширина.'
     additional={'.editorconfig': 'Единые кодировка, окончания строк и пробелы.', '.github/workflows/publication.yml': 'Проверка всей доступной истории и публикуемых файлов на секреты.', 'tools/check_publication.py': 'Проверка Gitleaks с подтверждением публичных хешей вместо исключения каталогов.', 'tools/security_public_values.json': 'Проверенные открытые отпечатки и идентификаторы; данные авторизации отсутствуют.'}
     if p in additional:return additional[p]
@@ -73,7 +77,7 @@ def generated(paths):
     rows=[{'path':p,'description':purpose(p)} for p in paths]
     result={}
     result['docs/FILE_CATALOG.json']=dump({'version':'1.0.0','files':rows})
-    def table(rows,head,widths=None):return '<table width="100%">\n<thead><tr>'+''.join('<th align="left"'+(' width="'+str(widths[i])+'"' if widths else '')+'>'+html.escape(h)+'</th>' for i,h in enumerate(head))+'</tr></thead>\n<tbody>\n'+'\n'.join('<tr>'+''.join('<td>'+c+'</td>' for c in r)+'</tr>' for r in rows)+'\n</tbody></table>\n'
+    def table(rows,head,widths=None):widths=widths or ([330,670] if len(head)==2 else [250,450,300] if len(head)==3 else [1000//len(head)]*len(head));return '<table width="100%">\n<thead><tr>'+''.join('<th align="left"'+(' width="'+str(widths[i])+'"' if widths else '')+'>'+html.escape(h)+'</th>' for i,h in enumerate(head))+'</tr></thead>\n<tbody>\n'+'\n'.join('<tr>'+''.join('<td>'+c+'</td>' for c in r)+'</tr>' for r in rows)+'\n</tbody></table>\n'
     cat='# Полный каталог файлов CodeTrainer 1.0.0\n\n'+f'В поставке **{len(paths)} файлов**. Локальные настройки, сессии и пользовательские вложения в каталог не входят.\n\n'
     for section in sorted(set(p.split('/')[0] if '/' in p else 'Корень' for p in paths)):
       selection=[r for r in rows if (r['path'].split('/')[0] if '/' in r['path'] else 'Корень')==section]
