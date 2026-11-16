@@ -32,15 +32,15 @@ SOURCE database/demo.sql;
 ## Настройки
 
 <table width="100%">
-<thead><tr><th width="250" align="left">Переменная</th><th width="250" align="left">Пример / значение</th><th width="500" align="left">Назначение</th></tr></thead>
+<thead><tr><th width="250" align="left">Пере<wbr>менная</th><th width="250" align="left">Пример / зна<wbr>чение</th><th width="500" align="left">Назна<wbr>чение</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top">CODETRAINER_DB_HOST</td><td align="right" valign="top">127.0.0.1</td><td align="left" valign="top">Адрес MySQL.</td></tr>
-<tr><td align="left" valign="top">CODETRAINER_DB_PORT</td><td align="right" valign="top">3306</td><td align="left" valign="top">Порт MySQL.</td></tr>
-<tr><td align="left" valign="top">CODETRAINER_DB_NAME</td><td align="left" valign="top">codetrainer_demo</td><td align="left" valign="top">Имя отдельной учебной базы.</td></tr>
-<tr><td align="left" valign="top">CODETRAINER_DB_USER</td><td align="left" valign="top">codetrainer_viewer</td><td align="left" valign="top">Пользователь с правом SELECT.</td></tr>
-<tr><td align="left" valign="top">CODETRAINER_DB_PASSWORD</td><td align="left" valign="top">Задаётся владельцем</td><td align="left" valign="top">Пароль пользователя базы.</td></tr>
-<tr><td align="left" valign="top">CODETRAINER_BASE_URL</td><td align="left" valign="top">http://127.0.0.1:8080</td><td align="left" valign="top">Точный адрес без подпапки.</td></tr>
-<tr><td align="left" valign="top">CODETRAINER_PRIVATE_CONFIG</td><td align="left" valign="top">private/config.php</td><td align="left" valign="top">Необязательный абсолютный путь к настройкам.</td></tr>
+<tr><td align="left" valign="top" width="25%">CODET<wbr>RAINE<wbr>R_<wbr>DB_<wbr>HOST</td><td align="right" valign="top" width="25%">127.<wbr>0.<wbr>0.<wbr>1</td><td align="left" valign="top" width="50%">Адрес MySQL.</td></tr>
+<tr><td align="left" valign="top" width="25%">CODET<wbr>RAINE<wbr>R_<wbr>DB_<wbr>PORT</td><td align="right" valign="top" width="25%">3306</td><td align="left" valign="top" width="50%">Порт MySQL.</td></tr>
+<tr><td align="left" valign="top" width="25%">CODET<wbr>RAINE<wbr>R_<wbr>DB_<wbr>NAME</td><td align="left" valign="top" width="25%">codet<wbr>raine<wbr>r_<wbr>demo</td><td align="left" valign="top" width="50%">Имя отде<wbr>льной учебной базы.</td></tr>
+<tr><td align="left" valign="top" width="25%">CODET<wbr>RAINE<wbr>R_<wbr>DB_<wbr>USER</td><td align="left" valign="top" width="25%">codet<wbr>raine<wbr>r_<wbr>viewer</td><td align="left" valign="top" width="50%">Поль<wbr>зова<wbr>тель с правом SELECT.</td></tr>
+<tr><td align="left" valign="top" width="25%">CODET<wbr>RAINE<wbr>R_<wbr>DB_<wbr>PASSW<wbr>ORD</td><td align="left" valign="top" width="25%">Зада<wbr>ётся вла<wbr>дельцем</td><td align="left" valign="top" width="50%">Пароль поль<wbr>зова<wbr>теля базы.</td></tr>
+<tr><td align="left" valign="top" width="25%">CODET<wbr>RAINE<wbr>R_<wbr>BASE_<wbr>URL</td><td align="left" valign="top" width="25%">http:<wbr>/<wbr>/<wbr>127.<wbr>0.<wbr>0.<wbr>1:<wbr>8080</td><td align="left" valign="top" width="50%">Точный адрес без подпа<wbr>пки.</td></tr>
+<tr><td align="left" valign="top" width="25%">CODET<wbr>RAINE<wbr>R_<wbr>PRIVA<wbr>TE_<wbr>CONFIG</td><td align="left" valign="top" width="25%">priva<wbr>te/<wbr>config.<wbr>php</td><td align="left" valign="top" width="50%">Нео<wbr>бяза<wbr>тельный абсо<wbr>лютный путь к наст<wbr>ройкам.</td></tr>
 </tbody>
 </table>
 

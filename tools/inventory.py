@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Generate complete release catalogues and LF-stable checksums."""
+from table_layout import responsive_tables
 from pathlib import Path
 import argparse, collections, hashlib, html, json, re, subprocess, sys
 
@@ -10,6 +11,7 @@ def files():
     out = subprocess.check_output(['git','ls-files','--cached','--others','--exclude-standard','-z'],cwd=ROOT)
     return sorted(set(p.decode('utf-8') for p in out.split(b'\0') if p and (ROOT/p.decode('utf-8')).is_file()))
 def purpose(p):
+    if p=='tools/table_layout.py':return 'Ширина столбцов и перенос идентификаторов в справочных таблицах.'
     if '/menu/' in str(p).replace('\\','/') and str(p).endswith('.svg'):
         import xml.etree.ElementTree as ET
         _menu_title = ET.fromstring((ROOT/str(p)).read_bytes()).find('{http://www.w3.org/2000/svg}title')
@@ -129,7 +131,7 @@ def generated(paths):
         if s.get('captureMethod'):observed+='<br><small>Получение: '+html.escape(s['captureMethod'])+'</small>'
         shot_rows.append([html.escape(s['name']),html.escape(role_names[s['role']])+f'<br>{image_width} × {image_height} px',observed,'<code>'+html.escape(s['route'])+'</code>','<a href="../'+html.escape(s['file'])+'">Открыть снимок</a>'])
     shot_label=count_label(len(shots),'снимок','снимка','снимков')
-    index=(ROOT/'docs/INDEX.md').read_text(encoding='utf-8')
+    index=(ROOT/'docs/INDEX.md').read_text(encoding='utf-8').replace('<wbr>', '')
     result['docs/INDEX.md']=re.sub(r'(<td\b[^>]*>Скриншоты</td><td\b[^>]*>)(?:Все|Всего) \d+ изображени[а-я]+',lambda m:m[1]+'Всего '+count_label(len(shots),'изображение','изображения','изображений'),index)
     result['docs/SCREENSHOTS.md']='# Каталог экранов CodeTrainer\n\n'+f'**{shot_label} версии 1.0.0.** Учебные данные вымышлены. Основной набор снят с публичной демонстрации; изолированные проверки отмечены отдельно. Дата и способ получения новых кадров указаны в машинном каталоге. Ссылки открывают оригиналы; в таблице приведены фактические размеры PNG.\n\n'+table(shot_rows,['Экран','Роль / размер снимка','Наблюдаемое состояние','Адрес','Изображение'],[200,140,300,220,140])+'\n[Карта интерфейса](UI_MAP.md) · [Машинный каталог](SCREENSHOT_CATALOG.json)\n'
     compact=table([['<code>'+html.escape(d['path'])+'</code>',str(d['direct_files']),str(d['direct_directories'])] for d in drows],['Каталог','Файлов напрямую','Подкаталогов напрямую'],[650,175,175])
@@ -143,7 +145,7 @@ def generated(paths):
       x=35+(i%2)*585;y=120+(i//2)*155;count=sum(p.startswith(prefix+'/') for p in paths)
       body+=f'<rect x="{x}" y="{y}" width="550" height="130" rx="12" fill="white" stroke="#0B6C8C" stroke-width="2"/><text x="{x+20}" y="{y+35}" font-size="24" font-weight="700" fill="#073365">{html.escape(title)} · {count}</text><text x="{x+20}" y="{y+73}" font-size="20" fill="#087B83">{prefix}/</text><text x="{x+20}" y="{y+107}" font-size="18" fill="#073365">{html.escape(desc)}</text>'
     result['docs/assets/readme-structure.svg']=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc"><title id="title">Структура CodeTrainer</title><desc id="desc">Все {len(paths)} файлов и {len(dirs)-1} каталогов исходной поставки</desc><rect width="1200" height="660" rx="16" fill="#F4F8FC"/><g font-family="Segoe UI, Arial, sans-serif"><text x="35" y="48" font-size="30" font-weight="700" fill="#073365">Полный состав CodeTrainer</text><text x="35" y="82" font-size="20" fill="#073365">{len(paths)} файлов · {len(dirs)-1} каталогов · версия 1.0.0</text>{body}<text x="35" y="625" font-size="18" fill="#073365">Корневые файлы и .github/ включены в полный каталог docs/FILE_CATALOG.md.</text></g></svg>\n'
-    return result
+    return {path:responsive_tables(value) if path.endswith('.md') else value for path,value in result.items()}
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--write',action='store_true');ap.add_argument('--check',action='store_true');args=ap.parse_args()
     if args.write:

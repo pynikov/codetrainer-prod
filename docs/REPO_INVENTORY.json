@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "date": "2026-11-08",
-  "file_count": 294,
+  "file_count": 295,
   "directory_count": 32,
   "web_files": 106,
   "screenshots": 73,
   "directories": [
     {
       "path": ".",
-      "files": 294,
+      "files": 295,
       "direct_files": 10,
       "direct_directories": 7,
       "description": "Корень поставки"
@@ -127,8 +127,8 @@
     },
     {
       "path": "tools",
-      "files": 7,
-      "direct_files": 7,
+      "files": 8,
+      "direct_files": 8,
       "direct_directories": 0,
       "description": "Проверка установки и состава поставки"
     },

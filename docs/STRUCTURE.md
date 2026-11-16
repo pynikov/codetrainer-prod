@@ -1,9 +1,9 @@
 # Полная структура CodeTrainer 1.0.0
 
-**294 файлов · 32 каталогов** (без корня и служебного `.git`).
+**295 файлов · 32 каталогов** (без корня и служебного `.git`).
 
 <table width="100%"><thead><tr><th align="left">Каталог</th><th align="left">Файлов напрямую</th><th align="left">Подкаталогов напрямую</th><th align="left">Файлов рекурсивно</th><th align="left">Назначение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>.</code></td><td align="right" valign="top">10</td><td align="right" valign="top">7</td><td align="right" valign="top">294</td><td align="left" valign="top">Корень поставки</td></tr>
+<tr><td align="left" valign="top"><code>.</code></td><td align="right" valign="top">10</td><td align="right" valign="top">7</td><td align="right" valign="top">295</td><td align="left" valign="top">Корень поставки</td></tr>
 <tr><td align="left" valign="top"><code>.github</code></td><td align="right" valign="top">0</td><td align="right" valign="top">1</td><td align="right" valign="top">2</td><td align="left" valign="top">Настройки GitHub</td></tr>
 <tr><td align="left" valign="top"><code>.github/workflows</code></td><td align="right" valign="top">2</td><td align="right" valign="top">0</td><td align="right" valign="top">2</td><td align="left" valign="top">Автоматические проверки</td></tr>
 <tr><td align="left" valign="top"><code>database</code></td><td align="right" valign="top">3</td><td align="right" valign="top">0</td><td align="right" valign="top">3</td><td align="left" valign="top">Полный учебный дамп, структура и каталог</td></tr>
@@ -20,7 +20,7 @@
 <tr><td align="left" valign="top"><code>screenshots/1.0.0/admin</code></td><td align="right" valign="top">7</td><td align="right" valign="top">0</td><td align="right" valign="top">7</td><td align="left" valign="top">Административные экраны</td></tr>
 <tr><td align="left" valign="top"><code>screenshots/1.0.0/public</code></td><td align="right" valign="top">60</td><td align="right" valign="top">0</td><td align="right" valign="top">60</td><td align="left" valign="top">Публичные экраны</td></tr>
 <tr><td align="left" valign="top"><code>screenshots/1.0.0/student</code></td><td align="right" valign="top">6</td><td align="right" valign="top">0</td><td align="right" valign="top">6</td><td align="left" valign="top">Кабинет ученика</td></tr>
-<tr><td align="left" valign="top"><code>tools</code></td><td align="right" valign="top">7</td><td align="right" valign="top">0</td><td align="right" valign="top">7</td><td align="left" valign="top">Проверка установки и состава поставки</td></tr>
+<tr><td align="left" valign="top"><code>tools</code></td><td align="right" valign="top">8</td><td align="right" valign="top">0</td><td align="right" valign="top">8</td><td align="left" valign="top">Проверка установки и состава поставки</td></tr>
 <tr><td align="left" valign="top"><code>web</code></td><td align="right" valign="top">16</td><td align="right" valign="top">4</td><td align="right" valign="top">106</td><td align="left" valign="top">Публичный корень приложения</td></tr>
 <tr><td align="left" valign="top"><code>web/admin</code></td><td align="right" valign="top">5</td><td align="right" valign="top">0</td><td align="right" valign="top">5</td><td align="left" valign="top">Пять разделов администратора</td></tr>
 <tr><td align="left" valign="top"><code>web/assets</code></td><td align="right" valign="top">0</td><td align="right" valign="top">6</td><td align="right" valign="top">64</td><td align="left" valign="top">Локальные ресурсы интерфейса</td></tr>
@@ -248,6 +248,7 @@ codetrainer-prod/
     inventory.py
     security_public_values.json
     smoke.py
+    table_layout.py
   web/
     .htaccess
     about.php

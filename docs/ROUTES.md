@@ -31,15 +31,15 @@
 ## Формы
 
 <table width="100%">
-<thead><tr><th width="250" align="left">Форма</th><th width="250" align="left">Действие и поля</th><th width="500" align="left">Результат</th></tr></thead>
+<thead><tr><th width="250" align="left">Форма</th><th width="250" align="left">Дей<wbr>ствие и поля</th><th width="500" align="left">Резу<wbr>льтат</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top">Поиск вопросов</td><td align="left" valign="top"><code>GET</code> <code>/questions.php</code><br><code>search, type, category_id, demo, page</code></td><td align="left" valign="top">Отфильтрованный каталог с сохранением выбранных параметров.</td></tr>
-<tr><td align="left" valign="top">Поиск материалов</td><td align="left" valign="top"><code>GET</code> <code>/materials.php</code><br><code>q, language</code></td><td align="left" valign="top">Темы, соответствующие направлению и тексту запроса.</td></tr>
-<tr><td align="left" valign="top">Вход ученика</td><td align="left" valign="top"><code>POST</code> <code>/login.php</code><br><code>role=student, csrf_token</code></td><td align="left" valign="top">Сессия учебного аккаунта ученика.</td></tr>
-<tr><td align="left" valign="top">Вход администратора</td><td align="left" valign="top"><code>POST</code> <code>/login.php</code><br><code>role=admin, csrf_token</code></td><td align="left" valign="top">Сессия администратора демонстрации.</td></tr>
-<tr><td align="left" valign="top">Выход</td><td align="left" valign="top"><code>POST</code> <code>/logout.php</code><br><code>csrf_token</code></td><td align="left" valign="top">Завершение сессии, переход на главную.</td></tr>
-<tr><td align="left" valign="top">Проверка ответа</td><td align="left" valign="top"><code>JavaScript</code> <code>/practice.php</code><br><code>answer</code></td><td align="left" valign="top">Результат и объяснение; личный прогресс в localStorage.</td></tr>
-<tr><td align="left" valign="top">Фильтр истории</td><td align="left" valign="top"><code>GET</code> <code>/knowledge_base.php</code><br><code>status</code></td><td align="left" valign="top">Записи текущего учебного аккаунта с выбранным статусом.</td></tr>
+<tr><td align="left" valign="top" width="25%">Поиск вопро<wbr>сов</td><td align="left" valign="top" width="25%"><code>GET</code> <code>/quest<wbr>ions.<wbr>php</code><br><code>search,<wbr> type,<wbr> categ<wbr>ory_<wbr>id,<wbr> demo,<wbr> page</code></td><td align="left" valign="top" width="50%">Отфи<wbr>льтро<wbr>ванный каталог с сохра<wbr>нением выбра<wbr>нных пара<wbr>метров.</td></tr>
+<tr><td align="left" valign="top" width="25%">Поиск мате<wbr>риалов</td><td align="left" valign="top" width="25%"><code>GET</code> <code>/mater<wbr>ials.<wbr>php</code><br><code>q,<wbr> langu<wbr>age</code></td><td align="left" valign="top" width="50%">Темы,<wbr> соо<wbr>тве<wbr>тству<wbr>ющие напра<wbr>влению и тексту запроса.</td></tr>
+<tr><td align="left" valign="top" width="25%">Вход ученика</td><td align="left" valign="top" width="25%"><code>POST</code> <code>/login.<wbr>php</code><br><code>role=<wbr>student,<wbr> csrf_<wbr>token</code></td><td align="left" valign="top" width="50%">Сессия уче<wbr>бного акка<wbr>унта ученика.</td></tr>
+<tr><td align="left" valign="top" width="25%">Вход адми<wbr>нистра<wbr>тора</td><td align="left" valign="top" width="25%"><code>POST</code> <code>/login.<wbr>php</code><br><code>role=<wbr>admin,<wbr> csrf_<wbr>token</code></td><td align="left" valign="top" width="50%">Сессия адми<wbr>нистра<wbr>тора демо<wbr>нстра<wbr>ции.</td></tr>
+<tr><td align="left" valign="top" width="25%">Выход</td><td align="left" valign="top" width="25%"><code>POST</code> <code>/logout.<wbr>php</code><br><code>csrf_<wbr>token</code></td><td align="left" valign="top" width="50%">Заве<wbr>ршение сессии,<wbr> переход на главную.</td></tr>
+<tr><td align="left" valign="top" width="25%">Про<wbr>верка ответа</td><td align="left" valign="top" width="25%"><code>Java<wbr>Script</code> <code>/pract<wbr>ice.<wbr>php</code><br><code>answer</code></td><td align="left" valign="top" width="50%">Резу<wbr>льтат и объя<wbr>снение; личный про<wbr>гресс в local<wbr>Stora<wbr>ge.</td></tr>
+<tr><td align="left" valign="top" width="25%">Фильтр истории</td><td align="left" valign="top" width="25%"><code>GET</code> <code>/knowl<wbr>edge_<wbr>base.<wbr>php</code><br><code>status</code></td><td align="left" valign="top" width="50%">Записи теку<wbr>щего уче<wbr>бного акка<wbr>унта с выбра<wbr>нным ста<wbr>тусом.</td></tr>
 </tbody>
 </table>
 

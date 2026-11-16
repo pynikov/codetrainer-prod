@@ -19,10 +19,10 @@
 Обзор, категории, вопросы, учебные аккаунты и настройки объединены вкладками.
 
 <table width="100%">
-<thead><tr><th width="250" align="left">Кабинет</th><th width="250" align="left">Доступные разделы</th><th width="500" align="left">Работа с данными</th></tr></thead>
+<thead><tr><th width="250" align="left">Кабинет</th><th width="250" align="left">Досту<wbr>пные разделы</th><th width="500" align="left">Работа с данными</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top">Гость</td><td align="left" valign="top">Главная, каталог, материалы и тренажёры.</td><td align="left" valign="top">Проверка ответов и личный прогресс в этом браузере.</td></tr>
-<tr><td align="left" valign="top">Ученик</td><td align="left" valign="top">Публичные разделы, профиль и история учебного аккаунта.</td><td align="left" valign="top">Практика — в браузере; общая история — просмотр.</td></tr>
-<tr><td align="left" valign="top">Администратор</td><td align="left" valign="top">Публичные разделы, профиль и пять разделов управления.</td><td align="left" valign="top">Практика — в браузере; общие данные и настройки — просмотр.</td></tr>
+<tr><td align="left" valign="top" width="25%">Гость</td><td align="left" valign="top" width="25%">Главная,<wbr> каталог,<wbr> мате<wbr>риалы и тре<wbr>нажёры.</td><td align="left" valign="top" width="50%">Про<wbr>верка ответов и личный про<wbr>гресс в этом брау<wbr>зере.</td></tr>
+<tr><td align="left" valign="top" width="25%">Ученик</td><td align="left" valign="top" width="25%">Публи<wbr>чные разделы,<wbr> профиль и история уче<wbr>бного акка<wbr>унта.</td><td align="left" valign="top" width="50%">Пра<wbr>ктика — в брау<wbr>зере; общая история — про<wbr>смотр.</td></tr>
+<tr><td align="left" valign="top" width="25%">Адми<wbr>нистра<wbr>тор</td><td align="left" valign="top" width="25%">Публи<wbr>чные разделы,<wbr> профиль и пять разде<wbr>лов упра<wbr>вления.</td><td align="left" valign="top" width="50%">Пра<wbr>ктика — в брау<wbr>зере; общие данные и наст<wbr>ройки — про<wbr>смотр.</td></tr>
 </tbody>
 </table>
