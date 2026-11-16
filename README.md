@@ -49,13 +49,13 @@
 **Рабочий путь:** Выберите направление → прочитайте вопрос или фрагмент кода → отметьте ответ → откройте разбор → продолжите с сохранённого места.
 
 <table width="100%">
-<thead><tr><th width="330" align="left">Напра<wbr>вление</th><th width="670" align="left">Что делает поль<wbr>зова<wbr>тель</th></tr></thead>
+<thead><tr><th width="330" align="left">Напра&shy;вление</th><th width="670" align="left">Что делает поль&shy;зова&shy;тель</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top" width="33%">Пра<wbr>ктика</td><td align="left" valign="top" width="67%">Решает 300 заданий в 12 напра<wbr>влениях,<wbr> про<wbr>веряет ответ и читает объя<wbr>снение.</td></tr>
-<tr><td align="left" valign="top" width="33%">Мате<wbr>риалы</td><td align="left" valign="top" width="67%">Изучает 35 конспе<wbr>ктов по 20 напра<wbr>влениям,<wbr> примеры и само<wbr>стоя<wbr>тельные задачи.</td></tr>
-<tr><td align="left" valign="top" width="33%">Каталог</td><td align="left" valign="top" width="67%">Выби<wbr>рает кате<wbr>горию,<wbr> уровень и тип вопроса; ищет тему и откры<wbr>вает упра<wbr>жнение.</td></tr>
-<tr><td align="left" valign="top" width="33%">Учебный кабинет</td><td align="left" valign="top" width="67%">Смотрит профиль и подго<wbr>товле<wbr>нную историю с филь<wbr>тром статуса.</td></tr>
-<tr><td align="left" valign="top" width="33%">Упра<wbr>вление</td><td align="left" valign="top" width="67%">Изучает кате<wbr>гории,<wbr> вопросы,<wbr> учебные акка<wbr>унты и пара<wbr>метры демо<wbr>нстра<wbr>ции.</td></tr>
+<tr><td align="left" valign="top" width="33%">Пра&shy;ктика</td><td align="left" valign="top" width="67%">Решает 300 заданий в 12 напра&shy;влениях, про&shy;веряет ответ и читает объя&shy;снение.</td></tr>
+<tr><td align="left" valign="top" width="33%">Мате&shy;риалы</td><td align="left" valign="top" width="67%">Изучает 35 конспе&shy;ктов по 20 напра&shy;влениям, примеры и само&shy;стоя&shy;тельные задачи.</td></tr>
+<tr><td align="left" valign="top" width="33%">Каталог</td><td align="left" valign="top" width="67%">Выби&shy;рает кате&shy;горию, уровень и тип вопроса; ищет тему и откры&shy;вает упра&shy;жнение.</td></tr>
+<tr><td align="left" valign="top" width="33%">Учебный кабинет</td><td align="left" valign="top" width="67%">Смотрит профиль и подго&shy;товле&shy;нную историю с филь&shy;тром статуса.</td></tr>
+<tr><td align="left" valign="top" width="33%">Упра&shy;вление</td><td align="left" valign="top" width="67%">Изучает кате&shy;гории, вопросы, учебные акка&shy;унты и пара&shy;метры демо&shy;нстра&shy;ции.</td></tr>
 </tbody>
 </table>
 
@@ -74,11 +74,11 @@
 <summary><strong>👥 Роли и доступ · 3 роли</strong></summary>
 
 <table width="100%">
-<thead><tr><th width="250" align="left">Кабинет</th><th width="250" align="left">Досту<wbr>пные разделы</th><th width="500" align="left">Работа с данными</th></tr></thead>
+<thead><tr><th width="250" align="left">Кабинет</th><th width="250" align="left">Досту&shy;пные разделы</th><th width="500" align="left">Работа с данными</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top" width="25%">Гость</td><td align="left" valign="top" width="25%">Главная,<wbr> каталог,<wbr> мате<wbr>риалы и тре<wbr>нажёры.</td><td align="left" valign="top" width="50%">Про<wbr>верка ответов и личный про<wbr>гресс в этом брау<wbr>зере.</td></tr>
-<tr><td align="left" valign="top" width="25%">Ученик</td><td align="left" valign="top" width="25%">Публи<wbr>чные разделы,<wbr> профиль и история уче<wbr>бного акка<wbr>унта.</td><td align="left" valign="top" width="50%">Пра<wbr>ктика — в брау<wbr>зере; общая история — про<wbr>смотр.</td></tr>
-<tr><td align="left" valign="top" width="25%">Адми<wbr>нистра<wbr>тор</td><td align="left" valign="top" width="25%">Публи<wbr>чные разделы,<wbr> профиль и пять разде<wbr>лов упра<wbr>вления.</td><td align="left" valign="top" width="50%">Пра<wbr>ктика — в брау<wbr>зере; общие данные и наст<wbr>ройки — про<wbr>смотр.</td></tr>
+<tr><td align="left" valign="top" width="25%">Гость</td><td align="left" valign="top" width="25%">Главная, каталог, мате&shy;риалы и тре&shy;нажёры.</td><td align="left" valign="top" width="50%">Про&shy;верка ответов и личный про&shy;гресс в этом брау&shy;зере.</td></tr>
+<tr><td align="left" valign="top" width="25%">Ученик</td><td align="left" valign="top" width="25%">Публи&shy;чные разделы, профиль и история уче&shy;бного акка&shy;унта.</td><td align="left" valign="top" width="50%">Пра&shy;ктика — в брау&shy;зере; общая история — про&shy;смотр.</td></tr>
+<tr><td align="left" valign="top" width="25%">Адми&shy;нистра&shy;тор</td><td align="left" valign="top" width="25%">Публи&shy;чные разделы, профиль и пять разде&shy;лов упра&shy;вления.</td><td align="left" valign="top" width="50%">Пра&shy;ктика — в брау&shy;зере; общие данные и наст&shy;ройки — про&shy;смотр.</td></tr>
 </tbody>
 </table>
 
@@ -200,12 +200,12 @@
 <table width="100%">
 <thead><tr><th width="330" align="left">Компонент</th><th width="670" align="left">Назначение</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top" width="33%">Публи<wbr>чные стра<wbr>ницы</td><td align="left" valign="top" width="67%">Главная,<wbr> напра<wbr>вления,<wbr> каталог вопро<wbr>сов и мате<wbr>риалы.</td></tr>
-<tr><td align="left" valign="top" width="33%">Брау<wbr>зерная пра<wbr>ктика</td><td align="left" valign="top" width="67%">Вопрос,<wbr> вари<wbr>анты,<wbr> объя<wbr>снение и нави<wbr>гация по 25 зада<wbr>ниям напра<wbr>вления.</td></tr>
-<tr><td align="left" valign="top" width="33%">Личный про<wbr>гресс</td><td align="left" valign="top" width="67%">local<wbr>Storage брау<wbr>зера и про<wbr>долже<wbr>ние с нере<wbr>шённого задания.</td></tr>
-<tr><td align="left" valign="top" width="33%">Учебные каби<wbr>неты</td><td align="left" valign="top" width="67%">Профиль,<wbr> история и адми<wbr>нистра<wbr>тивные обзоры.</td></tr>
-<tr><td align="left" valign="top" width="33%">PHP и доступ</td><td align="left" valign="top" width="67%">Конфи<wbr>гурация,<wbr> сессия,<wbr> роли,<wbr> безо<wbr>пасный вывод и формы.</td></tr>
-<tr><td align="left" valign="top" width="33%">MySQL</td><td align="left" valign="top" width="67%">Кате<wbr>гории,<wbr> вопросы,<wbr> подго<wbr>товле<wbr>нная история,<wbr> пока<wbr>затели и акка<wbr>унты.</td></tr>
+<tr><td align="left" valign="top" width="33%">Публи&shy;чные стра&shy;ницы</td><td align="left" valign="top" width="67%">Главная, напра&shy;вления, каталог вопро&shy;сов и мате&shy;риалы.</td></tr>
+<tr><td align="left" valign="top" width="33%">Брау&shy;зерная пра&shy;ктика</td><td align="left" valign="top" width="67%">Вопрос, вари&shy;анты, объя&shy;снение и нави&shy;гация по 25 зада&shy;ниям напра&shy;вления.</td></tr>
+<tr><td align="left" valign="top" width="33%">Личный про&shy;гресс</td><td align="left" valign="top" width="67%">localStorage брау&shy;зера и про&shy;долже&shy;ние с нере&shy;шённого задания.</td></tr>
+<tr><td align="left" valign="top" width="33%">Учебные каби&shy;неты</td><td align="left" valign="top" width="67%">Профиль, история и адми&shy;нистра&shy;тивные обзоры.</td></tr>
+<tr><td align="left" valign="top" width="33%">PHP и доступ</td><td align="left" valign="top" width="67%">Конфи&shy;гурация, сессия, роли, безо&shy;пасный вывод и формы.</td></tr>
+<tr><td align="left" valign="top" width="33%">MySQL</td><td align="left" valign="top" width="67%">Кате&shy;гории, вопросы, подго&shy;товле&shy;нная история, пока&shy;затели и акка&shy;унты.</td></tr>
 </tbody>
 </table>
 
@@ -215,14 +215,14 @@
 <summary><strong>🔧 Потоки серверной части · 6 потоков</strong></summary>
 
 <table width="100%">
-<thead><tr><th width="330" align="left">Поток</th><th width="670" align="left">Резу<wbr>льтат</th></tr></thead>
+<thead><tr><th width="330" align="left">Поток</th><th width="670" align="left">Резу&shy;льтат</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top" width="33%">Браузер → Nginx</td><td align="left" valign="top" width="67%">HTTPS и публи<wbr>чные ресурсы.</td></tr>
-<tr><td align="left" valign="top" width="33%">Nginx → PHP-<wbr>FPM</td><td align="left" valign="top" width="67%">Запуск разре<wbr>шённых PHP-страниц.</td></tr>
-<tr><td align="left" valign="top" width="33%">PHP → наст<wbr>ройки и сессия</td><td align="left" valign="top" width="67%">Закры<wbr>тая конфи<wbr>гурация,<wbr> роль и текущая сессия.</td></tr>
-<tr><td align="left" valign="top" width="33%">PHP → MySQL</td><td align="left" valign="top" width="67%">SELECT уче<wbr>бного ката<wbr>лога и истории.</td></tr>
-<tr><td align="left" valign="top" width="33%">Тре<wbr>нажёр → браузер</td><td align="left" valign="top" width="67%">Про<wbr>верка ответа по уче<wbr>бному банку.</td></tr>
-<tr><td align="left" valign="top" width="33%">Браузер → local<wbr>Storage</td><td align="left" valign="top" width="67%">Личный про<wbr>гресс без изме<wbr>нения общей базы.</td></tr>
+<tr><td align="left" valign="top" width="33%">Браузер → Nginx</td><td align="left" valign="top" width="67%">HTTPS и публи&shy;чные ресурсы.</td></tr>
+<tr><td align="left" valign="top" width="33%">Nginx → PHP-FPM</td><td align="left" valign="top" width="67%">Запуск разре&shy;шённых PHP-страниц.</td></tr>
+<tr><td align="left" valign="top" width="33%">PHP → наст&shy;ройки и сессия</td><td align="left" valign="top" width="67%">Закры&shy;тая конфи&shy;гурация, роль и текущая сессия.</td></tr>
+<tr><td align="left" valign="top" width="33%">PHP → MySQL</td><td align="left" valign="top" width="67%">SELECT уче&shy;бного ката&shy;лога и истории.</td></tr>
+<tr><td align="left" valign="top" width="33%">Тре&shy;нажёр → браузер</td><td align="left" valign="top" width="67%">Про&shy;верка ответа по уче&shy;бному банку.</td></tr>
+<tr><td align="left" valign="top" width="33%">Браузер → localStorage</td><td align="left" valign="top" width="67%">Личный про&shy;гресс без изме&shy;нения общей базы.</td></tr>
 </tbody>
 </table>
 
@@ -250,40 +250,40 @@
 <details>
 <summary><strong>📂 Все каталоги и корень · 33 строка</strong></summary>
 
-<table width="100%"><thead><tr><th width="250" align="left">Каталог</th><th width="250" align="left">Файлов напря<wbr>мую</th><th width="500" align="left">Подка<wbr>талогов напря<wbr>мую</th></tr></thead><tbody>
+<table width="100%"><thead><tr><th width="250" align="left">Каталог</th><th width="250" align="left">Файлов напря&shy;мую</th><th width="500" align="left">Подка&shy;талогов напря&shy;мую</th></tr></thead><tbody>
 <tr><td align="left" valign="top" width="25%"><code>.</code></td><td align="right" valign="top" width="25%">10</td><td align="right" valign="top" width="50%">7</td></tr>
 <tr><td align="left" valign="top" width="25%"><code>.github</code></td><td align="right" valign="top" width="25%">0</td><td align="right" valign="top" width="50%">1</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>.github/<wbr>workf<wbr>lows</code></td><td align="right" valign="top" width="25%">2</td><td align="right" valign="top" width="50%">0</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>datab<wbr>ase</code></td><td align="right" valign="top" width="25%">3</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href=".github/workflows" title=".github/workflows">workflows</a></td><td align="right" valign="top" width="25%">2</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>database</code></td><td align="right" valign="top" width="25%">3</td><td align="right" valign="top" width="50%">0</td></tr>
 <tr><td align="left" valign="top" width="25%"><code>deploy</code></td><td align="right" valign="top" width="25%">4</td><td align="right" valign="top" width="50%">1</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>deploy/<wbr>errors</code></td><td align="right" valign="top" width="25%">8</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="deploy/errors" title="deploy/errors">errors</a></td><td align="right" valign="top" width="25%">8</td><td align="right" valign="top" width="50%">0</td></tr>
 <tr><td align="left" valign="top" width="25%"><code>docs</code></td><td align="right" valign="top" width="25%">21</td><td align="right" valign="top" width="50%">2</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>docs/<wbr>assets</code></td><td align="right" valign="top" width="25%">7</td><td align="right" valign="top" width="50%">3</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>docs/<wbr>assets/<wbr>menu</code></td><td align="right" valign="top" width="25%">28</td><td align="right" valign="top" width="50%">0</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>docs/<wbr>assets/<wbr>techn<wbr>ology<wbr>-<wbr>logos</code></td><td align="right" valign="top" width="25%">12</td><td align="right" valign="top" width="50%">0</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>docs/<wbr>assets/<wbr>wdsr</code></td><td align="right" valign="top" width="25%">9</td><td align="right" valign="top" width="50%">0</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>docs/<wbr>licen<wbr>ses</code></td><td align="right" valign="top" width="25%">4</td><td align="right" valign="top" width="50%">0</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>scree<wbr>nshot<wbr>s</code></td><td align="right" valign="top" width="25%">0</td><td align="right" valign="top" width="50%">1</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>scree<wbr>nshot<wbr>s/<wbr>1.<wbr>0.<wbr>0</code></td><td align="right" valign="top" width="25%">0</td><td align="right" valign="top" width="50%">3</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>scree<wbr>nshot<wbr>s/<wbr>1.<wbr>0.<wbr>0/<wbr>admin</code></td><td align="right" valign="top" width="25%">7</td><td align="right" valign="top" width="50%">0</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>scree<wbr>nshot<wbr>s/<wbr>1.<wbr>0.<wbr>0/<wbr>public</code></td><td align="right" valign="top" width="25%">60</td><td align="right" valign="top" width="50%">0</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>scree<wbr>nshot<wbr>s/<wbr>1.<wbr>0.<wbr>0/<wbr>student</code></td><td align="right" valign="top" width="25%">6</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>docs/assets</code></td><td align="right" valign="top" width="25%">7</td><td align="right" valign="top" width="50%">3</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="docs/assets/menu" title="docs/assets/menu">menu</a></td><td align="right" valign="top" width="25%">28</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="docs/assets/technology-logos" title="docs/assets/technology-logos">techn…os</a></td><td align="right" valign="top" width="25%">12</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="docs/assets/wdsr" title="docs/assets/wdsr">wdsr</a></td><td align="right" valign="top" width="25%">9</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="docs/licenses" title="docs/licenses">licenses</a></td><td align="right" valign="top" width="25%">4</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>screenshots</code></td><td align="right" valign="top" width="25%">0</td><td align="right" valign="top" width="50%">1</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="screenshots/1.0.0" title="screenshots/1.0.0">1.0</a></td><td align="right" valign="top" width="25%">0</td><td align="right" valign="top" width="50%">3</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="screenshots/1.0.0/admin" title="screenshots/1.0.0/admin">admin</a></td><td align="right" valign="top" width="25%">7</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="screenshots/1.0.0/public" title="screenshots/1.0.0/public">public</a></td><td align="right" valign="top" width="25%">60</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="screenshots/1.0.0/student" title="screenshots/1.0.0/student">student</a></td><td align="right" valign="top" width="25%">6</td><td align="right" valign="top" width="50%">0</td></tr>
 <tr><td align="left" valign="top" width="25%"><code>tools</code></td><td align="right" valign="top" width="25%">8</td><td align="right" valign="top" width="50%">0</td></tr>
 <tr><td align="left" valign="top" width="25%"><code>web</code></td><td align="right" valign="top" width="25%">16</td><td align="right" valign="top" width="50%">4</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>web/<wbr>admin</code></td><td align="right" valign="top" width="25%">5</td><td align="right" valign="top" width="50%">0</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>web/<wbr>assets</code></td><td align="right" valign="top" width="25%">0</td><td align="right" valign="top" width="50%">6</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>web/<wbr>assets/<wbr>css</code></td><td align="right" valign="top" width="25%">9</td><td align="right" valign="top" width="50%">0</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>web/<wbr>assets/<wbr>fonts</code></td><td align="right" valign="top" width="25%">7</td><td align="right" valign="top" width="50%">0</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>web/<wbr>assets/<wbr>img</code></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>web/<wbr>assets/<wbr>js</code></td><td align="right" valign="top" width="25%">5</td><td align="right" valign="top" width="50%">0</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>web/<wbr>assets/<wbr>origi<wbr>nal</code></td><td align="right" valign="top" width="25%">23</td><td align="right" valign="top" width="50%">0</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>web/<wbr>assets/<wbr>vendor</code></td><td align="right" valign="top" width="25%">3</td><td align="right" valign="top" width="50%">2</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>web/<wbr>assets/<wbr>vendor/<wbr>fonta<wbr>wesom<wbr>e</code></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">2</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>web/<wbr>assets/<wbr>vendor/<wbr>fonta<wbr>wesom<wbr>e/<wbr>css</code></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>web/<wbr>assets/<wbr>vendor/<wbr>fonta<wbr>wesom<wbr>e/<wbr>webfo<wbr>nts</code></td><td align="right" valign="top" width="25%">4</td><td align="right" valign="top" width="50%">0</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>web/<wbr>assets/<wbr>vendor/<wbr>fonts</code></td><td align="right" valign="top" width="25%">10</td><td align="right" valign="top" width="50%">0</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>web/<wbr>inclu<wbr>des</code></td><td align="right" valign="top" width="25%">18</td><td align="right" valign="top" width="50%">0</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>web/<wbr>templ<wbr>ates</code></td><td align="right" valign="top" width="25%">3</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>web/admin</code></td><td align="right" valign="top" width="25%">5</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>web/assets</code></td><td align="right" valign="top" width="25%">0</td><td align="right" valign="top" width="50%">6</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/assets/css" title="web/assets/css">css</a></td><td align="right" valign="top" width="25%">9</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/assets/fonts" title="web/assets/fonts">fonts</a></td><td align="right" valign="top" width="25%">7</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/assets/img" title="web/assets/img">img</a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/assets/js" title="web/assets/js">js</a></td><td align="right" valign="top" width="25%">5</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/assets/original" title="web/assets/original">original</a></td><td align="right" valign="top" width="25%">23</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/assets/vendor" title="web/assets/vendor">vendor</a></td><td align="right" valign="top" width="25%">3</td><td align="right" valign="top" width="50%">2</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/assets/vendor/fontawesome" title="web/assets/vendor/fontawesome">fonta…me</a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">2</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/assets/vendor/fontawesome/css" title="web/assets/vendor/fontawesome/css">css</a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/assets/vendor/fontawesome/webfonts" title="web/assets/vendor/fontawesome/webfonts">webfonts</a></td><td align="right" valign="top" width="25%">4</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/assets/vendor/fonts" title="web/assets/vendor/fonts">fonts</a></td><td align="right" valign="top" width="25%">10</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/includes" title="web/includes">includes</a></td><td align="right" valign="top" width="25%">18</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/templates" title="web/templates">templates</a></td><td align="right" valign="top" width="25%">3</td><td align="right" valign="top" width="50%">0</td></tr>
 </tbody></table>
 
 </details>
@@ -307,20 +307,20 @@
 <summary><strong>🌐 Публичные страницы и ресурсы · 12 адресов</strong></summary>
 
 <table width="100%">
-<thead><tr><th width="250" align="left">Адрес</th><th width="250" align="left">Назна<wbr>чение</th><th width="500" align="left">Исхо<wbr>дник</th></tr></thead>
+<thead><tr><th width="250" align="left">Адрес</th><th width="250" align="left">Назна&shy;чение</th><th width="500" align="left">Исхо&shy;дник</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top" width="25%"><code>/</code></td><td align="left" valign="top" width="25%">Зна<wbr>комство с напра<wbr>вле<wbr>ниями,<wbr> мате<wbr>риалами и форма<wbr>тами занятий.</td><td align="left" valign="top" width="50%"><a href="web/index.php">web/<wbr>index.<wbr>php</a></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>/index.<wbr>php</code></td><td align="left" valign="top" width="25%">Тот же публи<wbr>чный обзор при<wbr>ложения.</td><td align="left" valign="top" width="50%"><a href="web/index.php">web/<wbr>index.<wbr>php</a></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>/about.<wbr>php</code></td><td align="left" valign="top" width="25%">Назна<wbr>чение учебной пла<wbr>тформы и способы изу<wbr>чения мате<wbr>риалов.</td><td align="left" valign="top" width="50%"><a href="web/about.php">web/<wbr>about.<wbr>php</a></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>/categ<wbr>ories<wbr>.<wbr>php</code></td><td align="left" valign="top" width="25%">Кате<wbr>гории с числом вопро<wbr>сов и уро<wbr>внями подго<wbr>товки.</td><td align="left" valign="top" width="50%"><a href="web/categories.php">web/<wbr>categ<wbr>ories<wbr>.<wbr>php</a></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>/quest<wbr>ions.<wbr>php</code></td><td align="left" valign="top" width="25%">Поиск и фильтры по ката<wbr>логу; 24 вопроса на стра<wbr>нице.</td><td align="left" valign="top" width="50%"><a href="web/questions.php">web/<wbr>quest<wbr>ions.<wbr>php</a></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>/quest<wbr>ion.<wbr>php</code></td><td align="left" valign="top" width="25%">Откры<wbr>тие выбра<wbr>нного вопроса в соо<wbr>тве<wbr>тству<wbr>ющем тре<wbr>нажёре.</td><td align="left" valign="top" width="50%"><a href="web/question.php">web/<wbr>quest<wbr>ion.<wbr>php</a></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>/mater<wbr>ials.<wbr>php</code></td><td align="left" valign="top" width="25%">Каталог и отде<wbr>льная тема: объя<wbr>снение,<wbr> пример кода и само<wbr>стоя<wbr>тельное задание.</td><td align="left" valign="top" width="50%"><a href="web/materials.php">web/<wbr>mater<wbr>ials.<wbr>php</a></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>/pract<wbr>ice.<wbr>php</code></td><td align="left" valign="top" width="25%">Выбор напра<wbr>вления,<wbr> про<wbr>верка ответа,<wbr> разбор и про<wbr>гресс в брау<wbr>зере.</td><td align="left" valign="top" width="50%"><a href="web/practice.php">web/<wbr>pract<wbr>ice.<wbr>php</a></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>/login.<wbr>php</code></td><td align="left" valign="top" width="25%">Выбор учебной роли и созда<wbr>ние брау<wbr>зерной сессии.</td><td align="left" valign="top" width="50%"><a href="web/login.php">web/<wbr>login.<wbr>php</a></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>/regis<wbr>ter.<wbr>php</code></td><td align="left" valign="top" width="25%">Объя<wbr>снение входа через готовый учебный кабинет.</td><td align="left" valign="top" width="50%"><a href="web/register.php">web/<wbr>regis<wbr>ter.<wbr>php</a></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>/robots.<wbr>txt</code></td><td align="left" valign="top" width="25%">Ука<wbr>зания пои<wbr>сковым систе<wbr>мам.</td><td align="left" valign="top" width="50%"><a href="web/robots.txt">web/<wbr>robots.<wbr>txt</a></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>/sitem<wbr>ap.<wbr>xml</code></td><td align="left" valign="top" width="25%">Адреса публи<wbr>чных страниц при<wbr>ложения.</td><td align="left" valign="top" width="50%"><a href="web/sitemap.xml">web/<wbr>sitem<wbr>ap.<wbr>xml</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/</code></td><td align="left" valign="top" width="25%">Зна&shy;комство с напра&shy;вле&shy;ниями, мате&shy;риалами и форма&shy;тами занятий.</td><td align="left" valign="top" width="50%"><a href="web/index.php" title="web/index.php">index</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/index.php</code></td><td align="left" valign="top" width="25%">Тот же публи&shy;чный обзор при&shy;ложения.</td><td align="left" valign="top" width="50%"><a href="web/index.php" title="web/index.php">index</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/about.php</code></td><td align="left" valign="top" width="25%">Назна&shy;чение учебной пла&shy;тформы и способы изу&shy;чения мате&shy;риалов.</td><td align="left" valign="top" width="50%"><a href="web/about.php" title="web/about.php">about</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/categories.php" title="/categories.php">categ…es</a></td><td align="left" valign="top" width="25%">Кате&shy;гории с числом вопро&shy;сов и уро&shy;внями подго&shy;товки.</td><td align="left" valign="top" width="50%"><a href="web/categories.php" title="web/categories.php">categ…es</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/questions.php" title="/questions.php">questions</a></td><td align="left" valign="top" width="25%">Поиск и фильтры по ката&shy;логу; 24 вопроса на стра&shy;нице.</td><td align="left" valign="top" width="50%"><a href="web/questions.php" title="web/questions.php">questions</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/question.php" title="/question.php">question</a></td><td align="left" valign="top" width="25%">Откры&shy;тие выбра&shy;нного вопроса в соо&shy;тве&shy;тству&shy;ющем тре&shy;нажёре.</td><td align="left" valign="top" width="50%"><a href="web/question.php" title="web/question.php">question</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/materials.php" title="/materials.php">materials</a></td><td align="left" valign="top" width="25%">Каталог и отде&shy;льная тема: объя&shy;снение, пример кода и само&shy;стоя&shy;тельное задание.</td><td align="left" valign="top" width="50%"><a href="web/materials.php" title="web/materials.php">materials</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/practice.php" title="/practice.php">practice</a></td><td align="left" valign="top" width="25%">Выбор напра&shy;вления, про&shy;верка ответа, разбор и про&shy;гресс в брау&shy;зере.</td><td align="left" valign="top" width="50%"><a href="web/practice.php" title="web/practice.php">practice</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/login.php</code></td><td align="left" valign="top" width="25%">Выбор учебной роли и созда&shy;ние брау&shy;зерной сессии.</td><td align="left" valign="top" width="50%"><a href="web/login.php" title="web/login.php">login</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/register.php" title="/register.php">register</a></td><td align="left" valign="top" width="25%">Объя&shy;снение входа через готовый учебный кабинет.</td><td align="left" valign="top" width="50%"><a href="web/register.php" title="web/register.php">register</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/robots.txt</code></td><td align="left" valign="top" width="25%">Ука&shy;зания пои&shy;сковым систе&shy;мам.</td><td align="left" valign="top" width="50%"><a href="web/robots.txt" title="web/robots.txt">robots</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/sitemap.xml" title="/sitemap.xml">sitemap</a></td><td align="left" valign="top" width="25%">Адреса публи&shy;чных страниц при&shy;ложения.</td><td align="left" valign="top" width="50%"><a href="web/sitemap.xml" title="web/sitemap.xml">sitemap</a></td></tr>
 </tbody>
 </table>
 
@@ -329,43 +329,43 @@
 <summary><strong>📚 Учебные материалы · 35 тем</strong></summary>
 
 <table width="100%">
-<thead><tr><th width="250" align="left">Напра<wbr>вление</th><th width="250" align="left">Тема</th><th width="500" align="left">Адрес</th></tr></thead>
+<thead><tr><th width="250" align="left">Напра&shy;вление</th><th width="250" align="left">Тема</th><th width="500" align="left">Адрес</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top" width="25%">Python</td><td align="left" valign="top" width="25%">Пере<wbr>менные и типы</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>python&amp;<wbr>lesson=<wbr>varia<wbr>bles</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Python</td><td align="left" valign="top" width="25%">Условия и границы диа<wbr>пазона</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>python&amp;<wbr>lesson=<wbr>condi<wbr>tions</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Python</td><td align="left" valign="top" width="25%">Списки и прео<wbr>бра<wbr>зование данных</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>python&amp;<wbr>lesson=<wbr>colle<wbr>ction<wbr>s</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Python</td><td align="left" valign="top" width="25%">Функции и возвра<wbr>щаемое зна<wbr>чение</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>python&amp;<wbr>lesson=<wbr>funct<wbr>ions</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Java<wbr>Script</td><td align="left" valign="top" width="25%">const,<wbr> let и строгие сра<wbr>внения</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>javas<wbr>cript&amp;<wbr>lesson=<wbr>bindi<wbr>ngs</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Java<wbr>Script</td><td align="left" valign="top" width="25%">map и filter</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>javas<wbr>cript&amp;<wbr>lesson=<wbr>arrays</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Java<wbr>Script</td><td align="left" valign="top" width="25%">Объекты и дестру<wbr>кту<wbr>ризация</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>javas<wbr>cript&amp;<wbr>lesson=<wbr>objects</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Java<wbr>Script</td><td align="left" valign="top" width="25%">Promise и async/<wbr>await</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>javas<wbr>cript&amp;<wbr>lesson=<wbr>async</code></td></tr>
-<tr><td align="left" valign="top" width="25%">PHP</td><td align="left" valign="top" width="25%">Пере<wbr>менные и типы</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>php&amp;<wbr>lesson=<wbr>types</code></td></tr>
-<tr><td align="left" valign="top" width="25%">PHP</td><td align="left" valign="top" width="25%">Массивы и foreach</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>php&amp;<wbr>lesson=<wbr>arrays</code></td></tr>
-<tr><td align="left" valign="top" width="25%">PHP</td><td align="left" valign="top" width="25%">Безо<wbr>пасный вывод HTML</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>php&amp;<wbr>lesson=<wbr>output</code></td></tr>
-<tr><td align="left" valign="top" width="25%">PHP</td><td align="left" valign="top" width="25%">Пара<wbr>метри<wbr>зова<wbr>нный запрос PDO</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>php&amp;<wbr>lesson=<wbr>pdo</code></td></tr>
-<tr><td align="left" valign="top" width="25%">SQL</td><td align="left" valign="top" width="25%">SELECT,<wbr> WHERE и ORDER BY</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>sql&amp;<wbr>lesson=<wbr>select</code></td></tr>
-<tr><td align="left" valign="top" width="25%">SQL</td><td align="left" valign="top" width="25%">INNER JOIN и LEFT JOIN</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>sql&amp;<wbr>lesson=<wbr>joins</code></td></tr>
-<tr><td align="left" valign="top" width="25%">SQL</td><td align="left" valign="top" width="25%">GROUP BY и HAVING</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>sql&amp;<wbr>lesson=<wbr>group<wbr>ing</code></td></tr>
-<tr><td align="left" valign="top" width="25%">SQL</td><td align="left" valign="top" width="25%">Тра<wbr>нзакции и цело<wbr>стность</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>sql&amp;<wbr>lesson=<wbr>trans<wbr>actio<wbr>ns</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Type<wbr>Script</td><td align="left" valign="top" width="25%">Типы и инте<wbr>рфейсы</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>types<wbr>cript&amp;<wbr>lesson=<wbr>types</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Type<wbr>Script</td><td align="left" valign="top" width="25%">Объе<wbr>динения и сужение типа</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>types<wbr>cript&amp;<wbr>lesson=<wbr>unions</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Type<wbr>Script</td><td align="left" valign="top" width="25%">Обо<wbr>бщённые функции</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>types<wbr>cript&amp;<wbr>lesson=<wbr>gener<wbr>ics</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Type<wbr>Script</td><td align="left" valign="top" width="25%">unknown вместо any</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>types<wbr>cript&amp;<wbr>lesson=<wbr>unknown</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Java</td><td align="left" valign="top" width="25%">Типы и цикл for</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>java&amp;<wbr>lesson=<wbr>colle<wbr>ction<wbr>s</code></td></tr>
-<tr><td align="left" valign="top" width="25%">C#</td><td align="left" valign="top" width="25%">Массив и foreach</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>csharp&amp;<wbr>lesson=<wbr>colle<wbr>ction<wbr>s</code></td></tr>
-<tr><td align="left" valign="top" width="25%">C+<wbr>+<wbr></td><td align="left" valign="top" width="25%">std:<wbr>:<wbr>vector и перебор</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>cpp&amp;<wbr>lesson=<wbr>vector</code></td></tr>
-<tr><td align="left" valign="top" width="25%">HTML</td><td align="left" valign="top" width="25%">Сема<wbr>нти<wbr>ческая разме<wbr>тка</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>html&amp;<wbr>lesson=<wbr>seman<wbr>tics</code></td></tr>
-<tr><td align="left" valign="top" width="25%">CSS</td><td align="left" valign="top" width="25%">Ада<wbr>птивная сетка Grid</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>css&amp;<wbr>lesson=<wbr>grid</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Ruby</td><td align="left" valign="top" width="25%">Массивы и блоки</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>ruby&amp;<wbr>lesson=<wbr>arrays</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Swift</td><td align="left" valign="top" width="25%">Нео<wbr>бяза<wbr>тельные зна<wbr>чения</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>swift&amp;<wbr>lesson=<wbr>optio<wbr>nals</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Rust</td><td align="left" valign="top" width="25%">Вла<wbr>дение и заи<wbr>мство<wbr>вание</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>rust&amp;<wbr>lesson=<wbr>borro<wbr>wing</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Bash</td><td align="left" valign="top" width="25%">Пере<wbr>менные и кавычки</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>bash&amp;<wbr>lesson=<wbr>quoting</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Go</td><td align="left" valign="top" width="25%">Срезы и range</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>go&amp;<wbr>lesson=<wbr>slices</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Kotlin</td><td align="left" valign="top" width="25%">Nulla<wbr>ble-типы</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>kotlin&amp;<wbr>lesson=<wbr>nulla<wbr>bilit<wbr>y</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Dart</td><td align="left" valign="top" width="25%">Колле<wbr>кции и прео<wbr>бра<wbr>зования</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>dart&amp;<wbr>lesson=<wbr>colle<wbr>ction<wbr>s</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Scala</td><td align="left" valign="top" width="25%">Неи<wbr>зме<wbr>няемые колле<wbr>кции</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>scala&amp;<wbr>lesson=<wbr>colle<wbr>ction<wbr>s</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Delphi</td><td align="left" valign="top" width="25%">Пере<wbr>менные и блок begin/<wbr>end</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>delphi&amp;<wbr>lesson=<wbr>basics</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Linux</td><td align="left" valign="top" width="25%">Про<wbr>смотр файлов и ката<wbr>логов</td><td align="left" valign="top" width="50%"><code>/mater<wbr>ials.<wbr>php?<wbr>langu<wbr>age=<wbr>linux&amp;<wbr>lesson=<wbr>files</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Python</td><td align="left" valign="top" width="25%">Пере&shy;менные и типы</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=python&amp;lesson=variables" title="/materials.php?language=python&amp;lesson=variables">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">Python</td><td align="left" valign="top" width="25%">Условия и границы диа&shy;пазона</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=python&amp;lesson=conditions" title="/materials.php?language=python&amp;lesson=conditions">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">Python</td><td align="left" valign="top" width="25%">Списки и прео&shy;бра&shy;зование данных</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=python&amp;lesson=collections" title="/materials.php?language=python&amp;lesson=collections">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">Python</td><td align="left" valign="top" width="25%">Функции и возвра&shy;щаемое зна&shy;чение</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=python&amp;lesson=functions" title="/materials.php?language=python&amp;lesson=functions">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">JavaScript</td><td align="left" valign="top" width="25%">const, let и строгие сра&shy;внения</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=javascript&amp;lesson=bindings" title="/materials.php?language=javascript&amp;lesson=bindings">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">JavaScript</td><td align="left" valign="top" width="25%">map и filter</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=javascript&amp;lesson=arrays" title="/materials.php?language=javascript&amp;lesson=arrays">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">JavaScript</td><td align="left" valign="top" width="25%">Объекты и дестру&shy;кту&shy;ризация</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=javascript&amp;lesson=objects" title="/materials.php?language=javascript&amp;lesson=objects">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">JavaScript</td><td align="left" valign="top" width="25%">Promise и async/await</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=javascript&amp;lesson=async" title="/materials.php?language=javascript&amp;lesson=async">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">PHP</td><td align="left" valign="top" width="25%">Пере&shy;менные и типы</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=php&amp;lesson=types" title="/materials.php?language=php&amp;lesson=types">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">PHP</td><td align="left" valign="top" width="25%">Массивы и foreach</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=php&amp;lesson=arrays" title="/materials.php?language=php&amp;lesson=arrays">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">PHP</td><td align="left" valign="top" width="25%">Безо&shy;пасный вывод HTML</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=php&amp;lesson=output" title="/materials.php?language=php&amp;lesson=output">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">PHP</td><td align="left" valign="top" width="25%">Пара&shy;метри&shy;зова&shy;нный запрос PDO</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=php&amp;lesson=pdo" title="/materials.php?language=php&amp;lesson=pdo">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">SQL</td><td align="left" valign="top" width="25%">SELECT, WHERE и ORDER BY</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=sql&amp;lesson=select" title="/materials.php?language=sql&amp;lesson=select">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">SQL</td><td align="left" valign="top" width="25%">INNER JOIN и LEFT JOIN</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=sql&amp;lesson=joins" title="/materials.php?language=sql&amp;lesson=joins">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">SQL</td><td align="left" valign="top" width="25%">GROUP BY и HAVING</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=sql&amp;lesson=grouping" title="/materials.php?language=sql&amp;lesson=grouping">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">SQL</td><td align="left" valign="top" width="25%">Тра&shy;нзакции и цело&shy;стность</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=sql&amp;lesson=transactions" title="/materials.php?language=sql&amp;lesson=transactions">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">TypeScript</td><td align="left" valign="top" width="25%">Типы и инте&shy;рфейсы</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=typescript&amp;lesson=types" title="/materials.php?language=typescript&amp;lesson=types">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">TypeScript</td><td align="left" valign="top" width="25%">Объе&shy;динения и сужение типа</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=typescript&amp;lesson=unions" title="/materials.php?language=typescript&amp;lesson=unions">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">TypeScript</td><td align="left" valign="top" width="25%">Обо&shy;бщённые функции</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=typescript&amp;lesson=generics" title="/materials.php?language=typescript&amp;lesson=generics">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">TypeScript</td><td align="left" valign="top" width="25%">unknown вместо any</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=typescript&amp;lesson=unknown" title="/materials.php?language=typescript&amp;lesson=unknown">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">Java</td><td align="left" valign="top" width="25%">Типы и цикл for</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=java&amp;lesson=collections" title="/materials.php?language=java&amp;lesson=collections">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">C#</td><td align="left" valign="top" width="25%">Массив и foreach</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=csharp&amp;lesson=collections" title="/materials.php?language=csharp&amp;lesson=collections">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">C++</td><td align="left" valign="top" width="25%">std::vector и перебор</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=cpp&amp;lesson=vector" title="/materials.php?language=cpp&amp;lesson=vector">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">HTML</td><td align="left" valign="top" width="25%">Сема&shy;нти&shy;ческая разме&shy;тка</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=html&amp;lesson=semantics" title="/materials.php?language=html&amp;lesson=semantics">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">CSS</td><td align="left" valign="top" width="25%">Ада&shy;птивная сетка Grid</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=css&amp;lesson=grid" title="/materials.php?language=css&amp;lesson=grid">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">Ruby</td><td align="left" valign="top" width="25%">Массивы и блоки</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=ruby&amp;lesson=arrays" title="/materials.php?language=ruby&amp;lesson=arrays">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">Swift</td><td align="left" valign="top" width="25%">Нео&shy;бяза&shy;тельные зна&shy;чения</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=swift&amp;lesson=optionals" title="/materials.php?language=swift&amp;lesson=optionals">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">Rust</td><td align="left" valign="top" width="25%">Вла&shy;дение и заи&shy;мство&shy;вание</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=rust&amp;lesson=borrowing" title="/materials.php?language=rust&amp;lesson=borrowing">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">Bash</td><td align="left" valign="top" width="25%">Пере&shy;менные и кавычки</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=bash&amp;lesson=quoting" title="/materials.php?language=bash&amp;lesson=quoting">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">Go</td><td align="left" valign="top" width="25%">Срезы и range</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=go&amp;lesson=slices" title="/materials.php?language=go&amp;lesson=slices">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">Kotlin</td><td align="left" valign="top" width="25%">Nullable-типы</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=kotlin&amp;lesson=nullability" title="/materials.php?language=kotlin&amp;lesson=nullability">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">Dart</td><td align="left" valign="top" width="25%">Колле&shy;кции и прео&shy;бра&shy;зования</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=dart&amp;lesson=collections" title="/materials.php?language=dart&amp;lesson=collections">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">Scala</td><td align="left" valign="top" width="25%">Неи&shy;зме&shy;няемые колле&shy;кции</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=scala&amp;lesson=collections" title="/materials.php?language=scala&amp;lesson=collections">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">Delphi</td><td align="left" valign="top" width="25%">Пере&shy;менные и блок begin/end</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=delphi&amp;lesson=basics" title="/materials.php?language=delphi&amp;lesson=basics">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="25%">Linux</td><td align="left" valign="top" width="25%">Про&shy;смотр файлов и ката&shy;логов</td><td align="left" valign="top" width="50%"><a href="https://codetrainer.wdsr.ru/materials.php?language=linux&amp;lesson=files" title="/materials.php?language=linux&amp;lesson=files">Открыть</a></td></tr>
 </tbody>
 </table>
 
@@ -374,20 +374,20 @@
 <summary><strong>💻 Направления практики · 12 направлений</strong></summary>
 
 <table width="100%">
-<thead><tr><th width="250" align="left">Напра<wbr>вление</th><th width="250" align="left">Заданий</th><th width="500" align="left">Соде<wbr>ржание</th></tr></thead>
+<thead><tr><th width="250" align="left">Напра&shy;вление</th><th width="250" align="left">Заданий</th><th width="500" align="left">Соде&shy;ржание</th></tr></thead>
 <tbody>
 <tr><td align="left" valign="top" width="25%">Python</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">Python 3</td></tr>
-<tr><td align="left" valign="top" width="25%">Java<wbr>Script</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">ECMAS<wbr>cript 2022+<wbr></td></tr>
-<tr><td align="left" valign="top" width="25%">Type<wbr>Script</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">Type<wbr>Script · strict</td></tr>
-<tr><td align="left" valign="top" width="25%">PHP</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">PHP 8.3+<wbr></td></tr>
-<tr><td align="left" valign="top" width="25%">Java</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">Java 17+<wbr></td></tr>
-<tr><td align="left" valign="top" width="25%">C#</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">C# 12+<wbr></td></tr>
-<tr><td align="left" valign="top" width="25%">Go</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">Go 1.22+<wbr></td></tr>
+<tr><td align="left" valign="top" width="25%">JavaScript</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">ECMAScript 2022+</td></tr>
+<tr><td align="left" valign="top" width="25%">TypeScript</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">TypeScript · strict</td></tr>
+<tr><td align="left" valign="top" width="25%">PHP</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">PHP 8.3+</td></tr>
+<tr><td align="left" valign="top" width="25%">Java</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">Java 17+</td></tr>
+<tr><td align="left" valign="top" width="25%">C#</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">C# 12+</td></tr>
+<tr><td align="left" valign="top" width="25%">Go</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">Go 1.22+</td></tr>
 <tr><td align="left" valign="top" width="25%">Rust</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">Rust · edition 2021</td></tr>
-<tr><td align="left" valign="top" width="25%">C+<wbr>+<wbr></td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">C+<wbr>+<wbr>17</td></tr>
+<tr><td align="left" valign="top" width="25%">C++</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">C++17</td></tr>
 <tr><td align="left" valign="top" width="25%">SQL</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">MySQL 8</td></tr>
-<tr><td align="left" valign="top" width="25%">HTML</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">HTML Living Stand<wbr>ard</td></tr>
-<tr><td align="left" valign="top" width="25%">CSS</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">Совре<wbr>менный CSS</td></tr>
+<tr><td align="left" valign="top" width="25%">HTML</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">HTML Living Standard</td></tr>
+<tr><td align="left" valign="top" width="25%">CSS</td><td align="right" valign="top" width="25%">25</td><td align="left" valign="top" width="50%">Совре&shy;менный CSS</td></tr>
 </tbody>
 </table>
 
@@ -408,29 +408,26 @@
 <details>
 <summary><strong>👤 Профиль и история · 4 функции</strong></summary>
 
-<table width="100%">
-<thead><tr><th width="250" align="left">Раздел</th><th width="250" align="left">Дей<wbr>ствие</th><th width="500" align="left">Адрес</th></tr></thead>
-<tbody>
-<tr><td align="left" valign="top" width="25%">Профиль</td><td align="left" valign="top" width="25%">Учебное имя,<wbr> адрес,<wbr> роль и пока<wbr>затели.</td><td align="left" valign="top" width="50%"><code>/profi<wbr>le.<wbr>php</code></td></tr>
-<tr><td align="left" valign="top" width="25%">История занятий</td><td align="left" valign="top" width="25%">Объя<wbr>снения,<wbr> ответы и обра<wbr>тная связь; по 12 записей.</td><td align="left" valign="top" width="50%"><code>/knowl<wbr>edge_<wbr>base.<wbr>php</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Фильтр статуса</td><td align="left" valign="top" width="25%">Прой<wbr>дено,<wbr> нужна пра<wbr>ктика или в работе.</td><td align="left" valign="top" width="50%"><code>/knowl<wbr>edge_<wbr>base.<wbr>php?<wbr>status=<wbr>failed</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Переход к вопросу</td><td align="left" valign="top" width="25%">Выбра<wbr>нная тема откры<wbr>вает свой тре<wbr>нажёр.</td><td align="left" valign="top" width="50%"><code>/quest<wbr>ion.<wbr>php?<wbr>id=<wbr>…</code></td></tr>
-</tbody>
-</table>
+<table width="100%"><thead><tr><th width="330" align="left">Раздел</th><th width="670" align="left">Дей&shy;ствие и адрес</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Профиль</td><td align="left" valign="top" width="67%">Учебное имя, адрес, роль и пока&shy;затели. · <a href="web/profile.php" title="/profile.php">profile</a></td></tr>
+<tr><td align="left" valign="top" width="33%">История занятий</td><td align="left" valign="top" width="67%">Объя&shy;снения, ответы и обра&shy;тная связь; по 12 записей. · <a href="web/knowledge_base.php" title="/knowledge_base.php">knowl…se</a></td></tr>
+<tr><td align="left" valign="top" width="33%">Фильтр статуса</td><td align="left" valign="top" width="67%">Прой&shy;дено, нужна пра&shy;ктика или в работе. · <a href="https://codetrainer.wdsr.ru/knowledge_base.php?status=failed" title="/knowledge_base.php?status=failed">Открыть</a></td></tr>
+<tr><td align="left" valign="top" width="33%">Переход к вопросу</td><td align="left" valign="top" width="67%">Выбра&shy;нная тема откры&shy;вает свой тре&shy;нажёр. · <a href="web/question.php" title="/question.php?id=…">Открыть</a></td></tr>
+</tbody></table>
 
 </details>
 <details>
 <summary><strong>💻 Личная практика · 6 действий</strong></summary>
 
 <table width="100%">
-<thead><tr><th width="330" align="left">Дей<wbr>ствие</th><th width="670" align="left">Резу<wbr>льтат</th></tr></thead>
+<thead><tr><th width="330" align="left">Дей&shy;ствие</th><th width="670" align="left">Резу&shy;льтат</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top" width="33%">Напра<wbr>вление</td><td align="left" valign="top" width="67%">Выбор своего набора из 25 заданий.</td></tr>
-<tr><td align="left" valign="top" width="33%">Нави<wbr>гация</td><td align="left" valign="top" width="67%">Номер,<wbr> пре<wbr>дыдущий и сле<wbr>дующий вопрос.</td></tr>
-<tr><td align="left" valign="top" width="33%">Выбор ответа</td><td align="left" valign="top" width="67%">Один из пре<wbr>дло<wbr>женных вари<wbr>антов.</td></tr>
-<tr><td align="left" valign="top" width="33%">Про<wbr>верка</td><td align="left" valign="top" width="67%">Резу<wbr>льтат и выде<wbr>ление пра<wbr>виль<wbr>ного ответа.</td></tr>
-<tr><td align="left" valign="top" width="33%">Разбор</td><td align="left" valign="top" width="67%">Объя<wbr>снение и доку<wbr>мента<wbr>ция языка.</td></tr>
-<tr><td align="left" valign="top" width="33%">Про<wbr>долже<wbr>ние</td><td align="left" valign="top" width="67%">Счётчик и сохра<wbr>нение состо<wbr>яния брау<wbr>зера.</td></tr>
+<tr><td align="left" valign="top" width="33%">Напра&shy;вление</td><td align="left" valign="top" width="67%">Выбор своего набора из 25 заданий.</td></tr>
+<tr><td align="left" valign="top" width="33%">Нави&shy;гация</td><td align="left" valign="top" width="67%">Номер, пре&shy;дыдущий и сле&shy;дующий вопрос.</td></tr>
+<tr><td align="left" valign="top" width="33%">Выбор ответа</td><td align="left" valign="top" width="67%">Один из пре&shy;дло&shy;женных вари&shy;антов.</td></tr>
+<tr><td align="left" valign="top" width="33%">Про&shy;верка</td><td align="left" valign="top" width="67%">Резу&shy;льтат и выде&shy;ление пра&shy;виль&shy;ного ответа.</td></tr>
+<tr><td align="left" valign="top" width="33%">Разбор</td><td align="left" valign="top" width="67%">Объя&shy;снение и доку&shy;мента&shy;ция языка.</td></tr>
+<tr><td align="left" valign="top" width="33%">Про&shy;долже&shy;ние</td><td align="left" valign="top" width="67%">Счётчик и сохра&shy;нение состо&shy;яния брау&shy;зера.</td></tr>
 </tbody>
 </table>
 
@@ -454,13 +451,13 @@
 <summary><strong>🔐 Разделы управления · 5 разделов</strong></summary>
 
 <table width="100%">
-<thead><tr><th width="250" align="left">Раздел</th><th width="250" align="left">Назна<wbr>чение</th><th width="500" align="left">Адрес</th></tr></thead>
+<thead><tr><th width="250" align="left">Раздел</th><th width="250" align="left">Назна&shy;чение</th><th width="500" align="left">Адрес</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top" width="25%">Панель адми<wbr>нистра<wbr>тора</td><td align="left" valign="top" width="25%">Обзор кате<wbr>горий,<wbr> вопро<wbr>сов,<wbr> акка<wbr>унтов и учебных резу<wbr>льтатов.</td><td align="left" valign="top" width="50%"><code>/admin/</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Кате<wbr>гории</td><td align="left" valign="top" width="25%">Каталог напра<wbr>влений и уровней учебной про<wbr>граммы.</td><td align="left" valign="top" width="50%"><code>/admin/<wbr>categ<wbr>ories<wbr>.<wbr>php</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Вопросы</td><td align="left" valign="top" width="25%">Поиск и постра<wbr>ничный про<wbr>смотр учебных вопро<wbr>сов.</td><td align="left" valign="top" width="50%"><code>/admin/<wbr>quest<wbr>ions.<wbr>php</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Учебные акка<wbr>унты</td><td align="left" valign="top" width="25%">Профили,<wbr> роли и коли<wbr>чество записей истории без показа паролей.</td><td align="left" valign="top" width="50%"><code>/admin/<wbr>users.<wbr>php</code></td></tr>
-<tr><td align="left" valign="top" width="25%">Наст<wbr>ройки демо<wbr>нстра<wbr>ции</td><td align="left" valign="top" width="25%">Све<wbr>дения о доступе,<wbr> учебных напра<wbr>влениях и хра<wbr>нении личного про<wbr>гресса.</td><td align="left" valign="top" width="50%"><code>/admin/<wbr>setti<wbr>ngs.<wbr>php</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Панель адми&shy;нистра&shy;тора</td><td align="left" valign="top" width="25%">Обзор кате&shy;горий, вопро&shy;сов, акка&shy;унтов и учебных резу&shy;льтатов.</td><td align="left" valign="top" width="50%"><code>/admin/</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Кате&shy;гории</td><td align="left" valign="top" width="25%">Каталог напра&shy;влений и уровней учебной про&shy;граммы.</td><td align="left" valign="top" width="50%"><a href="web/admin/categories.php" title="/admin/categories.php">categ…es</a></td></tr>
+<tr><td align="left" valign="top" width="25%">Вопросы</td><td align="left" valign="top" width="25%">Поиск и постра&shy;ничный про&shy;смотр учебных вопро&shy;сов.</td><td align="left" valign="top" width="50%"><a href="web/admin/questions.php" title="/admin/questions.php">questions</a></td></tr>
+<tr><td align="left" valign="top" width="25%">Учебные акка&shy;унты</td><td align="left" valign="top" width="25%">Профили, роли и коли&shy;чество записей истории без показа паролей.</td><td align="left" valign="top" width="50%"><a href="web/admin/users.php" title="/admin/users.php">users</a></td></tr>
+<tr><td align="left" valign="top" width="25%">Наст&shy;ройки демо&shy;нстра&shy;ции</td><td align="left" valign="top" width="25%">Све&shy;дения о доступе, учебных напра&shy;влениях и хра&shy;нении личного про&shy;гресса.</td><td align="left" valign="top" width="50%"><a href="web/admin/settings.php" title="/admin/settings.php">settings</a></td></tr>
 </tbody>
 </table>
 
@@ -513,18 +510,15 @@
 <details>
 <summary><strong>📝 Формы · 7 действий</strong></summary>
 
-<table width="100%">
-<thead><tr><th width="250" align="left">Форма</th><th width="250" align="left">Дей<wbr>ствие и поля</th><th width="500" align="left">Резу<wbr>льтат</th></tr></thead>
-<tbody>
-<tr><td align="left" valign="top" width="25%">Поиск вопро<wbr>сов</td><td align="left" valign="top" width="25%"><code>GET</code> <code>/quest<wbr>ions.<wbr>php</code><br><code>search,<wbr> type,<wbr> categ<wbr>ory_<wbr>id,<wbr> demo,<wbr> page</code></td><td align="left" valign="top" width="50%">Отфи<wbr>льтро<wbr>ванный каталог с сохра<wbr>нением выбра<wbr>нных пара<wbr>метров.</td></tr>
-<tr><td align="left" valign="top" width="25%">Поиск мате<wbr>риалов</td><td align="left" valign="top" width="25%"><code>GET</code> <code>/mater<wbr>ials.<wbr>php</code><br><code>q,<wbr> langu<wbr>age</code></td><td align="left" valign="top" width="50%">Темы,<wbr> соо<wbr>тве<wbr>тству<wbr>ющие напра<wbr>влению и тексту запроса.</td></tr>
-<tr><td align="left" valign="top" width="25%">Вход ученика</td><td align="left" valign="top" width="25%"><code>POST</code> <code>/login.<wbr>php</code><br><code>role=<wbr>student,<wbr> csrf_<wbr>token</code></td><td align="left" valign="top" width="50%">Сессия уче<wbr>бного акка<wbr>унта ученика.</td></tr>
-<tr><td align="left" valign="top" width="25%">Вход адми<wbr>нистра<wbr>тора</td><td align="left" valign="top" width="25%"><code>POST</code> <code>/login.<wbr>php</code><br><code>role=<wbr>admin,<wbr> csrf_<wbr>token</code></td><td align="left" valign="top" width="50%">Сессия адми<wbr>нистра<wbr>тора демо<wbr>нстра<wbr>ции.</td></tr>
-<tr><td align="left" valign="top" width="25%">Выход</td><td align="left" valign="top" width="25%"><code>POST</code> <code>/logout.<wbr>php</code><br><code>csrf_<wbr>token</code></td><td align="left" valign="top" width="50%">Заве<wbr>ршение сессии,<wbr> переход на главную.</td></tr>
-<tr><td align="left" valign="top" width="25%">Про<wbr>верка ответа</td><td align="left" valign="top" width="25%"><code>Java<wbr>Script</code> <code>/pract<wbr>ice.<wbr>php</code><br><code>answer</code></td><td align="left" valign="top" width="50%">Резу<wbr>льтат и объя<wbr>снение; личный про<wbr>гресс в local<wbr>Stora<wbr>ge.</td></tr>
-<tr><td align="left" valign="top" width="25%">Фильтр истории</td><td align="left" valign="top" width="25%"><code>GET</code> <code>/knowl<wbr>edge_<wbr>base.<wbr>php</code><br><code>status</code></td><td align="left" valign="top" width="50%">Записи теку<wbr>щего уче<wbr>бного акка<wbr>унта с выбра<wbr>нным ста<wbr>тусом.</td></tr>
-</tbody>
-</table>
+<table width="100%"><thead><tr><th width="330" align="left">Дей&shy;ствие</th><th width="670" align="left">Запрос и резу&shy;льтат</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Поиск вопро&shy;сов</td><td align="left" valign="top" width="67%"><code>GET</code> <a href="web/questions.php" title="/questions.php">questions</a><br><code>search, type, category_id, demo, page</code> · Отфи&shy;льтро&shy;ванный каталог с сохра&shy;нением выбра&shy;нных пара&shy;метров.</td></tr>
+<tr><td align="left" valign="top" width="33%">Поиск мате&shy;риалов</td><td align="left" valign="top" width="67%"><code>GET</code> <a href="web/materials.php" title="/materials.php">materials</a><br><code>q, language</code> · Темы, соо&shy;тве&shy;тству&shy;ющие напра&shy;влению и тексту запроса.</td></tr>
+<tr><td align="left" valign="top" width="33%">Вход ученика</td><td align="left" valign="top" width="67%"><code>POST</code> <code>/login.php</code><br>Роль ученика и токен CSRF · Сессия уче&shy;бного акка&shy;унта ученика.</td></tr>
+<tr><td align="left" valign="top" width="33%">Вход адми&shy;нистра&shy;тора</td><td align="left" valign="top" width="67%"><code>POST</code> <code>/login.php</code><br>Роль адми&shy;нистра&shy;тора и токен CSRF · Сессия адми&shy;нистра&shy;тора демо&shy;нстра&shy;ции.</td></tr>
+<tr><td align="left" valign="top" width="33%">Выход</td><td align="left" valign="top" width="67%"><code>POST</code> <code>/logout.php</code><br><code>csrf_token</code> · Заве&shy;ршение сессии, переход на главную.</td></tr>
+<tr><td align="left" valign="top" width="33%">Про&shy;верка ответа</td><td align="left" valign="top" width="67%"><code>JavaScript</code> <a href="web/practice.php" title="/practice.php">practice</a><br><code>answer</code> · Резу&shy;льтат и объя&shy;снение; личный про&shy;гресс в localStorage.</td></tr>
+<tr><td align="left" valign="top" width="33%">Фильтр истории</td><td align="left" valign="top" width="67%"><code>GET</code> <a href="web/knowledge_base.php" title="/knowledge_base.php">knowl…se</a><br><code>status</code> · Записи теку&shy;щего уче&shy;бного акка&shy;унта с выбра&shy;нным ста&shy;тусом.</td></tr>
+</tbody></table>
 
 </details>
 <details>
@@ -535,18 +529,18 @@
 <table width="100%">
 <thead><tr><th width="330" align="left">Путь</th><th width="670" align="left">Назначение</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top" width="33%"><code>inclu<wbr>des/<wbr>secur<wbr>ity.<wbr>php</code></td><td align="left" valign="top" width="67%">HTTP-заго<wbr>ловки,<wbr> сессия,<wbr> роли,<wbr> CSRF,<wbr> Origin и MySQL.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>inclu<wbr>des/<wbr>envir<wbr>onmen<wbr>t.<wbr>php</code></td><td align="left" valign="top" width="67%">Про<wbr>верка конфи<wbr>гурации и адреса уста<wbr>новки.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>inclu<wbr>des/<wbr>app.<wbr>php</code></td><td align="left" valign="top" width="67%">Ката<wbr>логи,<wbr> каби<wbr>неты и адми<wbr>нистра<wbr>тивные обзоры.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>inclu<wbr>des/<wbr>exerc<wbr>ise-<wbr>curri<wbr>culum<wbr>.<wbr>json</code></td><td align="left" valign="top" width="67%">Учебная про<wbr>грамма 300 упра<wbr>жнений.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>inclu<wbr>des/<wbr>mater<wbr>ials.<wbr>php и mater<wbr>ials-<wbr>extra.<wbr>php</code></td><td align="left" valign="top" width="67%">Конспе<wbr>кты,<wbr> код и задачи.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>inclu<wbr>des/<wbr>origi<wbr>nal_<wbr>header.<wbr>php и origi<wbr>nal_<wbr>footer.<wbr>php</code></td><td align="left" valign="top" width="67%">Общие эле<wbr>менты публи<wbr>чного инте<wbr>рфейса.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>inclu<wbr>des/<wbr>public-<wbr>error.<wbr>php</code></td><td align="left" valign="top" width="67%">Ошибки публи<wbr>чных учебных страниц.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>inclu<wbr>des/<wbr>demo_<wbr>access.<wbr>php</code></td><td align="left" valign="top" width="67%">Пере<wbr>ходы к демо<wbr>нстра<wbr>ционным каби<wbr>нетам.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>inclu<wbr>des/<wbr>wdsr-<wbr>attri<wbr>butio<wbr>n.<wbr>php</code></td><td align="left" valign="top" width="67%">Видимые све<wbr>дения разра<wbr>ботчика.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>inclu<wbr>des/<wbr>auth.<wbr>php и quest<wbr>ions.<wbr>php</code></td><td align="left" valign="top" width="67%">Совме<wbr>стимые вну<wbr>тренние функции исхо<wbr>дного при<wbr>ложения.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>inclu<wbr>des/<wbr>openai.<wbr>php</code></td><td align="left" valign="top" width="67%">Совме<wbr>стимый компо<wbr>нент раннего инте<wbr>рфейса; не уча<wbr>ствует в про<wbr>верке ответов.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>templ<wbr>ates/ и common_*.php</code></td><td align="left" valign="top" width="67%">Сохра<wbr>нённые вну<wbr>тренние шаблоны исхо<wbr>дного набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="web/includes/security.php" title="includes/security.php">security</a></td><td align="left" valign="top" width="67%">HTTP-заго&shy;ловки, сессия, роли, CSRF, Origin и MySQL.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="web/includes/environment.php" title="includes/environment.php">envir…nt</a></td><td align="left" valign="top" width="67%">Про&shy;верка конфи&shy;гурации и адреса уста&shy;новки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="web/includes/app.php" title="includes/app.php">app</a></td><td align="left" valign="top" width="67%">Ката&shy;логи, каби&shy;неты и адми&shy;нистра&shy;тивные обзоры.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="web/includes/exercise-curriculum.json" title="includes/exercise-curriculum.json">exerc…um</a></td><td align="left" valign="top" width="67%">Учебная про&shy;грамма 300 упра&shy;жнений.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="web/includes/materials.php">Мате&shy;риалы</a> и <a href="web/includes/materials-extra.php">допо&shy;лнения</a></td><td align="left" valign="top" width="67%">Конспе&shy;кты, код и задачи.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="web/includes/original_header.php">Шапка</a> и <a href="web/includes/original_footer.php">подвал</a></td><td align="left" valign="top" width="67%">Общие эле&shy;менты публи&shy;чного инте&shy;рфейса.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="web/includes/public-error.php" title="includes/public-error.php">publi…or</a></td><td align="left" valign="top" width="67%">Ошибки публи&shy;чных учебных страниц.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="web/includes/demo_access.php" title="includes/demo_access.php">demo_…ss</a></td><td align="left" valign="top" width="67%">Пере&shy;ходы к демо&shy;нстра&shy;ционным каби&shy;нетам.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="web/includes/wdsr-attribution.php" title="includes/wdsr-attribution.php">wdsr-…on</a></td><td align="left" valign="top" width="67%">Видимые све&shy;дения разра&shy;ботчика.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>includes/auth.php и questions.php</code></td><td align="left" valign="top" width="67%">Совме&shy;стимые вну&shy;тренние функции исхо&shy;дного при&shy;ложения.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="web/includes/openai.php" title="includes/openai.php">openai</a></td><td align="left" valign="top" width="67%">Совме&shy;стимый компо&shy;нент раннего инте&shy;рфейса; не уча&shy;ствует в про&shy;верке ответов.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>templates/ и common_*.php</code></td><td align="left" valign="top" width="67%">Сохра&shy;нённые вну&shy;тренние шаблоны исхо&shy;дного набора.</td></tr>
 </tbody>
 </table>
 
@@ -559,12 +553,12 @@
 <table width="100%">
 <thead><tr><th width="330" align="left">Путь</th><th width="670" align="left">Назначение</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top" width="33%"><code>assets/<wbr>js/<wbr>cabin<wbr>et-<wbr>ui.<wbr>js</code></td><td align="left" valign="top" width="67%">Моби<wbr>льное меню.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>assets/<wbr>js/<wbr>demo-<wbr>rail.<wbr>js</code></td><td align="left" valign="top" width="67%">Компа<wbr>ктный выбор каби<wbr>нетов.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>assets/<wbr>js/<wbr>pract<wbr>ice-<wbr>bank.<wbr>js</code></td><td align="left" valign="top" width="67%">Клие<wbr>нтский учебный банк.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>assets/<wbr>js/<wbr>pract<wbr>ice.<wbr>js</code></td><td align="left" valign="top" width="67%">Про<wbr>верка ответа,<wbr> нави<wbr>гация и local<wbr>Stora<wbr>ge.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>assets/<wbr>vendor/<wbr>boots<wbr>trap.<wbr>bundle.<wbr>min.<wbr>js</code></td><td align="left" valign="top" width="67%">Компо<wbr>ненты публи<wbr>чных страниц.</td></tr>
-<tr><td align="left" valign="top" width="33%"><a href="web/assets/js/demo-presentation.js"><code>demo-<wbr>prese<wbr>ntati<wbr>on.<wbr>js</code></a></td><td align="left" valign="top" width="67%">Уве<wbr>домле<wbr>ние о раннем про<wbr>тотипе на главной стра<wbr>нице.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="web/assets/js/cabinet-ui.js" title="assets/js/cabinet-ui.js">cabin…ui</a></td><td align="left" valign="top" width="67%">Моби&shy;льное меню.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="web/assets/js/demo-rail.js" title="assets/js/demo-rail.js">demo-rail</a></td><td align="left" valign="top" width="67%">Компа&shy;ктный выбор каби&shy;нетов.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="web/assets/js/practice-bank.js" title="assets/js/practice-bank.js">pract…nk</a></td><td align="left" valign="top" width="67%">Клие&shy;нтский учебный банк.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="web/assets/js/practice.js" title="assets/js/practice.js">practice</a></td><td align="left" valign="top" width="67%">Про&shy;верка ответа, нави&shy;гация и localStorage.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="web/assets/vendor/bootstrap.bundle.min.js" title="assets/vendor/bootstrap.bundle.min.js">boots…in</a></td><td align="left" valign="top" width="67%">Компо&shy;ненты публи&shy;чных страниц.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="web/assets/js/demo-presentation.js" title="demo-presentation.js">demo-…on</a></td><td align="left" valign="top" width="67%">Уве&shy;домле&shy;ние о раннем про&shy;тотипе на главной стра&shy;нице.</td></tr>
 </tbody>
 </table>
 
@@ -575,12 +569,12 @@
 <details>
 <summary><strong>🛠️ Инструменты сопровождения · 5 файлов</strong></summary>
 
-<table width="100%"><thead><tr><th width="330" align="left">Команда из корня проекта</th><th width="670" align="left">Назна<wbr>чение и резу<wbr>льтат</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="33%"><code>php tools/<wbr>check.<wbr>php</code></td><td align="left" valign="top" width="67%">Читает закры<wbr>тую конфи<wbr>гурацию и восста<wbr>новле<wbr>нную базу; сверяет шесть таблиц,<wbr> типы 48 сто<wbr>лбцов,<wbr> шесть ключей,<wbr> напо<wbr>лнение и роли.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>php tools/<wbr>check-<wbr>confi<wbr>gurat<wbr>ion.<wbr>php</code></td><td align="left" valign="top" width="67%">Про<wbr>веряет допу<wbr>стимые пара<wbr>метры уста<wbr>новки на изо<wbr>лиро<wbr>ванных при<wbr>мерах без подклю<wbr>чения к базе.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>python tools/<wbr>smoke.<wbr>py --base http:<wbr>/<wbr>/<wbr>127.<wbr>0.<wbr>0.<wbr>1:<wbr>8080</code></td><td align="left" valign="top" width="67%">Обра<wbr>щается к запу<wbr>щенной отде<wbr>льной уста<wbr>новке: стра<wbr>ницы,<wbr> роли,<wbr> мате<wbr>риалы,<wbr> CSRF и выход. Данные базы не изме<wbr>няет.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>python tools/<wbr>check-<wbr>docs.<wbr>py</code></td><td align="left" valign="top" width="67%">Сверяет ссылки,<wbr> схемы,<wbr> ката<wbr>логи,<wbr> состав и контро<wbr>льные суммы исхо<wbr>дной поста<wbr>вки.</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>python tools/<wbr>inven<wbr>tory.<wbr>py --write</code></td><td align="left" valign="top" width="67%">После изме<wbr>нения исхо<wbr>дной поста<wbr>вки обно<wbr>вляет полный каталог,<wbr> стру<wbr>ктуру и SHA-<wbr>256; <code>--check</code> сверяет готовые данные без пере<wbr>записи.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Команда из корня проекта</th><th width="670" align="left">Назна&shy;чение и резу&shy;льтат</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>php tools/check.php</code></td><td align="left" valign="top" width="67%">Читает закры&shy;тую конфи&shy;гурацию и восста&shy;новле&shy;нную базу; сверяет шесть таблиц, типы 48 сто&shy;лбцов, шесть ключей, напо&shy;лнение и роли.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>php tools/check-configuration.php</code></td><td align="left" valign="top" width="67%">Про&shy;веряет допу&shy;стимые пара&shy;метры уста&shy;новки на изо&shy;лиро&shy;ванных при&shy;мерах без подклю&shy;чения к базе.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>python tools/smoke.py --base http://127.0.0.1:8080</code></td><td align="left" valign="top" width="67%">Обра&shy;щается к запу&shy;щенной отде&shy;льной уста&shy;новке: стра&shy;ницы, роли, мате&shy;риалы, CSRF и выход. Данные базы не изме&shy;няет.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>python tools/check-docs.py</code></td><td align="left" valign="top" width="67%">Сверяет ссылки, схемы, ката&shy;логи, состав и контро&shy;льные суммы исхо&shy;дной поста&shy;вки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>python tools/inventory.py --write</code></td><td align="left" valign="top" width="67%">После изме&shy;нения исхо&shy;дной поста&shy;вки обно&shy;вляет полный каталог, стру&shy;ктуру и SHA-256; <code>--check</code> сверяет готовые данные без пере&shy;записи.</td></tr>
 </tbody></table>
 
 </details>
@@ -603,27 +597,27 @@ PHP получает учебные материалы из MySQL, а JavaScript
 </picture></p>
 
 <details>
-<summary>Технологии и их применение</summary>
+<summary>Технология / Применение</summary>
 
 <table width="100%">
 <thead><tr><th width="330" align="left">Технология</th><th width="670" align="left">Применение</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top" width="33%">PHP</td><td align="left" valign="top" width="67%">8.3+<wbr>; исхо<wbr>дная уста<wbr>новка 8.3.6. Стра<wbr>ницы,<wbr> сессии,<wbr> роли и формы</td></tr>
-<tr><td align="left" valign="top" width="33%">PDO / pdo_<wbr>mysql</td><td align="left" valign="top" width="67%">Расши<wbr>рение PHP. Пара<wbr>метри<wbr>зова<wbr>нные запросы</td></tr>
-<tr><td align="left" valign="top" width="33%">mbstr<wbr>ing</td><td align="left" valign="top" width="67%">Расши<wbr>рение PHP. Поиск и UTF-8</td></tr>
-<tr><td align="left" valign="top" width="33%">session / JSON / filter / hash</td><td align="left" valign="top" width="67%">Компо<wbr>ненты PHP. Сессии,<wbr> данные и вали<wbr>дация</td></tr>
-<tr><td align="left" valign="top" width="33%">MySQL</td><td align="left" valign="top" width="67%">8.0; исхо<wbr>дная уста<wbr>новка 8.<wbr>0.<wbr>46. Шесть таблиц ката<wbr>лога и истории</td></tr>
-<tr><td align="left" valign="top" width="33%">HTML / CSS / Java<wbr>Script</td><td align="left" valign="top" width="67%">Браузер без сборки. Инте<wbr>рфейс и инте<wbr>ракти<wbr>вная пра<wbr>ктика</td></tr>
-<tr><td align="left" valign="top" width="33%">Boots<wbr>trap</td><td align="left" valign="top" width="67%">5.3.8. Лока<wbr>льные компо<wbr>ненты публи<wbr>чной части</td></tr>
-<tr><td align="left" valign="top" width="33%">Popper</td><td align="left" valign="top" width="67%">2.11.8; встроен в Boots<wbr>trap bundle. Разме<wbr>щение выпа<wbr>дающих меню и подска<wbr>зок</td></tr>
-<tr><td align="left" valign="top" width="33%">Font Awesome Free</td><td align="left" valign="top" width="67%">6.7.2. Лока<wbr>льные иконки и шрифты</td></tr>
-<tr><td align="left" valign="top" width="33%">Monts<wbr>errat</td><td align="left" valign="top" width="67%">9.000. Заго<wbr>ловки и офо<wbr>рмление</td></tr>
-<tr><td align="left" valign="top" width="33%">Roboto</td><td align="left" valign="top" width="67%">3.015; 2026. Осно<wbr>вной текст и упра<wbr>вление</td></tr>
-<tr><td align="left" valign="top" width="33%">Nginx / PHP-<wbr>FPM</td><td align="left" valign="top" width="67%">Nginx 1.30.6 в исхо<wbr>дной уста<wbr>новке. HTTPS,<wbr> огра<wbr>ничения путей и PHP</td></tr>
-<tr><td align="left" valign="top" width="33%">Python</td><td align="left" valign="top" width="67%">3.12 в CI; ста<wbr>нда<wbr>ртная библи<wbr>отека. Ката<wbr>логи и HTTP-про<wbr>верки</td></tr>
-<tr><td align="left" valign="top" width="33%">Node.<wbr>js</td><td align="left" valign="top" width="67%">24 в CI. Синта<wbr>ксис Java<wbr>Script; серверу не тре<wbr>буется</td></tr>
-<tr><td align="left" valign="top" width="33%">Git / GitHub Actions</td><td align="left" valign="top" width="67%">Сопро<wbr>вожде<wbr>ние. Версии и авто<wbr>мати<wbr>ческие про<wbr>верки</td></tr>
-<tr><td align="left" valign="top" width="33%">Devicon</td><td align="left" valign="top" width="67%">Реда<wbr>кция 54cfe13…. Лого<wbr>типы доку<wbr>мента<wbr>ции</td></tr>
+<tr><td align="left" valign="top" width="33%">PHP</td><td align="left" valign="top" width="67%">8.3+; исхо&shy;дная уста&shy;новка 8.3.6. Стра&shy;ницы, сессии, роли и формы</td></tr>
+<tr><td align="left" valign="top" width="33%">PDO / pdo_mysql</td><td align="left" valign="top" width="67%">Расши&shy;рение PHP. Пара&shy;метри&shy;зова&shy;нные запросы</td></tr>
+<tr><td align="left" valign="top" width="33%">mbstring</td><td align="left" valign="top" width="67%">Расши&shy;рение PHP. Поиск и UTF-8</td></tr>
+<tr><td align="left" valign="top" width="33%">session / JSON / filter / hash</td><td align="left" valign="top" width="67%">Компо&shy;ненты PHP. Сессии, данные и вали&shy;дация</td></tr>
+<tr><td align="left" valign="top" width="33%">MySQL</td><td align="left" valign="top" width="67%">8.0; исхо&shy;дная уста&shy;новка 8.0.46. Шесть таблиц ката&shy;лога и истории</td></tr>
+<tr><td align="left" valign="top" width="33%">HTML / CSS / JavaScript</td><td align="left" valign="top" width="67%">Браузер без сборки. Инте&shy;рфейс и инте&shy;ракти&shy;вная пра&shy;ктика</td></tr>
+<tr><td align="left" valign="top" width="33%">Bootstrap</td><td align="left" valign="top" width="67%">5.3.8. Лока&shy;льные компо&shy;ненты публи&shy;чной части</td></tr>
+<tr><td align="left" valign="top" width="33%">Popper</td><td align="left" valign="top" width="67%">2.11.8; встроен в Bootstrap bundle. Разме&shy;щение выпа&shy;дающих меню и подска&shy;зок</td></tr>
+<tr><td align="left" valign="top" width="33%">Font Awesome Free</td><td align="left" valign="top" width="67%">6.7.2. Лока&shy;льные иконки и шрифты</td></tr>
+<tr><td align="left" valign="top" width="33%">Montserrat</td><td align="left" valign="top" width="67%">9.000. Заго&shy;ловки и офо&shy;рмление</td></tr>
+<tr><td align="left" valign="top" width="33%">Roboto</td><td align="left" valign="top" width="67%">3.015; 2026. Осно&shy;вной текст и упра&shy;вление</td></tr>
+<tr><td align="left" valign="top" width="33%">Nginx / PHP-FPM</td><td align="left" valign="top" width="67%">Nginx 1.30.6 в исхо&shy;дной уста&shy;новке. HTTPS, огра&shy;ничения путей и PHP</td></tr>
+<tr><td align="left" valign="top" width="33%">Python</td><td align="left" valign="top" width="67%">3.12 в CI; ста&shy;нда&shy;ртная библи&shy;отека. Ката&shy;логи и HTTP-про&shy;верки</td></tr>
+<tr><td align="left" valign="top" width="33%">Node.js</td><td align="left" valign="top" width="67%">24 в CI. Синта&shy;ксис JavaScript; серверу не тре&shy;буется</td></tr>
+<tr><td align="left" valign="top" width="33%">Git / GitHub Actions</td><td align="left" valign="top" width="67%">Сопро&shy;вожде&shy;ние. Версии и авто&shy;мати&shy;ческие про&shy;верки</td></tr>
+<tr><td align="left" valign="top" width="33%">Devicon</td><td align="left" valign="top" width="67%">Реда&shy;кция 54cfe13…. Лого&shy;типы доку&shy;мента&shy;ции</td></tr>
 </tbody></table>
 
 Стили, скрипты, шрифты и иллюстрации входят в поставку. [Зависимости и версии](docs/TECHNOLOGIES.md) · [Источники и лицензии](THIRD_PARTY_NOTICES.md).

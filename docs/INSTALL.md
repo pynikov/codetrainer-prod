@@ -31,18 +31,17 @@ SOURCE database/demo.sql;
 
 ## Настройки
 
-<table width="100%">
-<thead><tr><th width="250" align="left">Пере<wbr>менная</th><th width="250" align="left">Пример / зна<wbr>чение</th><th width="500" align="left">Назна<wbr>чение</th></tr></thead>
-<tbody>
-<tr><td align="left" valign="top" width="25%">CODET<wbr>RAINE<wbr>R_<wbr>DB_<wbr>HOST</td><td align="right" valign="top" width="25%">127.<wbr>0.<wbr>0.<wbr>1</td><td align="left" valign="top" width="50%">Адрес MySQL.</td></tr>
-<tr><td align="left" valign="top" width="25%">CODET<wbr>RAINE<wbr>R_<wbr>DB_<wbr>PORT</td><td align="right" valign="top" width="25%">3306</td><td align="left" valign="top" width="50%">Порт MySQL.</td></tr>
-<tr><td align="left" valign="top" width="25%">CODET<wbr>RAINE<wbr>R_<wbr>DB_<wbr>NAME</td><td align="left" valign="top" width="25%">codet<wbr>raine<wbr>r_<wbr>demo</td><td align="left" valign="top" width="50%">Имя отде<wbr>льной учебной базы.</td></tr>
-<tr><td align="left" valign="top" width="25%">CODET<wbr>RAINE<wbr>R_<wbr>DB_<wbr>USER</td><td align="left" valign="top" width="25%">codet<wbr>raine<wbr>r_<wbr>viewer</td><td align="left" valign="top" width="50%">Поль<wbr>зова<wbr>тель с правом SELECT.</td></tr>
-<tr><td align="left" valign="top" width="25%">CODET<wbr>RAINE<wbr>R_<wbr>DB_<wbr>PASSW<wbr>ORD</td><td align="left" valign="top" width="25%">Зада<wbr>ётся вла<wbr>дельцем</td><td align="left" valign="top" width="50%">Пароль поль<wbr>зова<wbr>теля базы.</td></tr>
-<tr><td align="left" valign="top" width="25%">CODET<wbr>RAINE<wbr>R_<wbr>BASE_<wbr>URL</td><td align="left" valign="top" width="25%">http:<wbr>/<wbr>/<wbr>127.<wbr>0.<wbr>0.<wbr>1:<wbr>8080</td><td align="left" valign="top" width="50%">Точный адрес без подпа<wbr>пки.</td></tr>
-<tr><td align="left" valign="top" width="25%">CODET<wbr>RAINE<wbr>R_<wbr>PRIVA<wbr>TE_<wbr>CONFIG</td><td align="left" valign="top" width="25%">priva<wbr>te/<wbr>config.<wbr>php</td><td align="left" valign="top" width="50%">Нео<wbr>бяза<wbr>тельный абсо<wbr>лютный путь к наст<wbr>ройкам.</td></tr>
-</tbody>
-</table>
+Имена переменных окружения начинаются с `CODETRAINER_`. Например, `DB_HOST` в таблице означает `CODETRAINER_DB_HOST`. Полный набор настроек приведён в [примере конфигурации](../deploy/private-config.example.php).
+
+<table width="100%"><thead><tr><th width="330" align="left">Пара&shy;метр</th><th width="670" align="left">Пример и назна&shy;чение</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Хост</td><td align="left" valign="top" width="67%"><code>DB_HOST</code> · 127.0.0.1 · Адрес MySQL.</td></tr>
+<tr><td align="left" valign="top" width="33%">Порт</td><td align="left" valign="top" width="67%"><code>DB_PORT</code> · 3306 · Порт MySQL.</td></tr>
+<tr><td align="left" valign="top" width="33%">База</td><td align="left" valign="top" width="67%"><code>DB_NAME</code> · codetrainer_demo · Имя отде&shy;льной учебной базы.</td></tr>
+<tr><td align="left" valign="top" width="33%">Поль&shy;зова&shy;тель</td><td align="left" valign="top" width="67%"><code>DB_USER</code> · codetrainer_viewer · Поль&shy;зова&shy;тель с правом SELECT.</td></tr>
+<tr><td align="left" valign="top" width="33%">Пароль</td><td align="left" valign="top" width="67%"><code>DB_PASSWORD</code> · Зада&shy;ётся вла&shy;дельцем · Пароль поль&shy;зова&shy;теля базы.</td></tr>
+<tr><td align="left" valign="top" width="33%">Адрес сайта</td><td align="left" valign="top" width="67%"><code>BASE_URL</code> · http://127.0.0.1:8080 · Точный адрес без подпа&shy;пки.</td></tr>
+<tr><td align="left" valign="top" width="33%">Файл наст&shy;роек</td><td align="left" valign="top" width="67%"><code>PRIVATE_CONFIG</code> · private/config.php · Нео&shy;бяза&shy;тельный абсо&shy;лютный путь к наст&shy;ройкам.</td></tr>
+</tbody></table>
 
 Параметры и пароль хранятся вне `web/` и не добавляются в Git. `base_url` задаёт допустимые Host и Origin: открывайте именно настроенный адрес. Порт MySQL задаётся отдельным `db_port`.
 

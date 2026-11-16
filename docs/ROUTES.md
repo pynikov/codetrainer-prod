@@ -30,17 +30,14 @@
 
 ## Формы
 
-<table width="100%">
-<thead><tr><th width="250" align="left">Форма</th><th width="250" align="left">Дей<wbr>ствие и поля</th><th width="500" align="left">Резу<wbr>льтат</th></tr></thead>
-<tbody>
-<tr><td align="left" valign="top" width="25%">Поиск вопро<wbr>сов</td><td align="left" valign="top" width="25%"><code>GET</code> <code>/quest<wbr>ions.<wbr>php</code><br><code>search,<wbr> type,<wbr> categ<wbr>ory_<wbr>id,<wbr> demo,<wbr> page</code></td><td align="left" valign="top" width="50%">Отфи<wbr>льтро<wbr>ванный каталог с сохра<wbr>нением выбра<wbr>нных пара<wbr>метров.</td></tr>
-<tr><td align="left" valign="top" width="25%">Поиск мате<wbr>риалов</td><td align="left" valign="top" width="25%"><code>GET</code> <code>/mater<wbr>ials.<wbr>php</code><br><code>q,<wbr> langu<wbr>age</code></td><td align="left" valign="top" width="50%">Темы,<wbr> соо<wbr>тве<wbr>тству<wbr>ющие напра<wbr>влению и тексту запроса.</td></tr>
-<tr><td align="left" valign="top" width="25%">Вход ученика</td><td align="left" valign="top" width="25%"><code>POST</code> <code>/login.<wbr>php</code><br><code>role=<wbr>student,<wbr> csrf_<wbr>token</code></td><td align="left" valign="top" width="50%">Сессия уче<wbr>бного акка<wbr>унта ученика.</td></tr>
-<tr><td align="left" valign="top" width="25%">Вход адми<wbr>нистра<wbr>тора</td><td align="left" valign="top" width="25%"><code>POST</code> <code>/login.<wbr>php</code><br><code>role=<wbr>admin,<wbr> csrf_<wbr>token</code></td><td align="left" valign="top" width="50%">Сессия адми<wbr>нистра<wbr>тора демо<wbr>нстра<wbr>ции.</td></tr>
-<tr><td align="left" valign="top" width="25%">Выход</td><td align="left" valign="top" width="25%"><code>POST</code> <code>/logout.<wbr>php</code><br><code>csrf_<wbr>token</code></td><td align="left" valign="top" width="50%">Заве<wbr>ршение сессии,<wbr> переход на главную.</td></tr>
-<tr><td align="left" valign="top" width="25%">Про<wbr>верка ответа</td><td align="left" valign="top" width="25%"><code>Java<wbr>Script</code> <code>/pract<wbr>ice.<wbr>php</code><br><code>answer</code></td><td align="left" valign="top" width="50%">Резу<wbr>льтат и объя<wbr>снение; личный про<wbr>гресс в local<wbr>Stora<wbr>ge.</td></tr>
-<tr><td align="left" valign="top" width="25%">Фильтр истории</td><td align="left" valign="top" width="25%"><code>GET</code> <code>/knowl<wbr>edge_<wbr>base.<wbr>php</code><br><code>status</code></td><td align="left" valign="top" width="50%">Записи теку<wbr>щего уче<wbr>бного акка<wbr>унта с выбра<wbr>нным ста<wbr>тусом.</td></tr>
-</tbody>
-</table>
+<table width="100%"><thead><tr><th width="330" align="left">Дей&shy;ствие</th><th width="670" align="left">Запрос и резу&shy;льтат</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Поиск вопро&shy;сов</td><td align="left" valign="top" width="67%"><code>GET</code> <a href="../web/questions.php" title="/questions.php">questions</a><br><code>search, type, category_id, demo, page</code> · Отфи&shy;льтро&shy;ванный каталог с сохра&shy;нением выбра&shy;нных пара&shy;метров.</td></tr>
+<tr><td align="left" valign="top" width="33%">Поиск мате&shy;риалов</td><td align="left" valign="top" width="67%"><code>GET</code> <a href="../web/materials.php" title="/materials.php">materials</a><br><code>q, language</code> · Темы, соо&shy;тве&shy;тству&shy;ющие напра&shy;влению и тексту запроса.</td></tr>
+<tr><td align="left" valign="top" width="33%">Вход ученика</td><td align="left" valign="top" width="67%"><code>POST</code> <code>/login.php</code><br><code>role=student, csrf_token</code> · Сессия уче&shy;бного акка&shy;унта ученика.</td></tr>
+<tr><td align="left" valign="top" width="33%">Вход адми&shy;нистра&shy;тора</td><td align="left" valign="top" width="67%"><code>POST</code> <code>/login.php</code><br><code>role=admin, csrf_token</code> · Сессия адми&shy;нистра&shy;тора демо&shy;нстра&shy;ции.</td></tr>
+<tr><td align="left" valign="top" width="33%">Выход</td><td align="left" valign="top" width="67%"><code>POST</code> <code>/logout.php</code><br><code>csrf_token</code> · Заве&shy;ршение сессии, переход на главную.</td></tr>
+<tr><td align="left" valign="top" width="33%">Про&shy;верка ответа</td><td align="left" valign="top" width="67%"><code>JavaScript</code> <a href="../web/practice.php" title="/practice.php">practice</a><br><code>answer</code> · Резу&shy;льтат и объя&shy;снение; личный про&shy;гресс в localStorage.</td></tr>
+<tr><td align="left" valign="top" width="33%">Фильтр истории</td><td align="left" valign="top" width="67%"><code>GET</code> <a href="../web/knowledge_base.php" title="/knowledge_base.php">knowl…se</a><br><code>status</code> · Записи теку&shy;щего уче&shy;бного акка&shy;унта с выбра&shy;нным ста&shy;тусом.</td></tr>
+</tbody></table>
 
 Выход выполняется POST с CSRF; `/logout` совместим с `/logout.php`. Проверка ответа — браузерное действие без внешнего REST API. Изменение общих данных сервером не разрешается.

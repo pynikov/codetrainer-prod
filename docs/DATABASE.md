@@ -34,7 +34,7 @@
 <table width="100%">
 <thead><tr><th width="330" align="left">Ключ</th><th width="670" align="left">Связь</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top" width="33%"><code>categ<wbr>ories<wbr>_<wbr>ibfk_<wbr>1</code></td><td align="left" valign="top" width="67%"><code>categ<wbr>ories<wbr>.<wbr>parent_<wbr>id</code> → <code>categ<wbr>ories<wbr>.<wbr>id</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="categories_ibfk_1">categ…_1</a></td><td align="left" valign="top" width="67%"><a href="../database/schema.sql" title="categories.parent_id">categories · parent id</a> → <a href="../database/schema.sql" title="categories.id">categories · id</a></td></tr>
 </tbody>
 </table>
 
@@ -62,7 +62,7 @@
 <table width="100%">
 <thead><tr><th width="330" align="left">Ключ</th><th width="670" align="left">Связь</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top" width="33%"><code>quest<wbr>ions_<wbr>ibfk_<wbr>1</code></td><td align="left" valign="top" width="67%"><code>quest<wbr>ions.<wbr>categ<wbr>ory_<wbr>id</code> → <code>categ<wbr>ories<wbr>.<wbr>id</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="questions_ibfk_1">quest…_1</a></td><td align="left" valign="top" width="67%"><a href="../database/schema.sql" title="questions.category_id">questions · category id</a> → <a href="../database/schema.sql" title="categories.id">categories · id</a></td></tr>
 </tbody>
 </table>
 
@@ -105,8 +105,8 @@
 <table width="100%">
 <thead><tr><th width="330" align="left">Ключ</th><th width="670" align="left">Связь</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top" width="33%"><code>user_<wbr>knowl<wbr>edge_<wbr>ibfk_<wbr>1</code></td><td align="left" valign="top" width="67%"><code>user_<wbr>knowl<wbr>edge.<wbr>user_<wbr>id</code> → <code>users.<wbr>id</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>user_<wbr>knowl<wbr>edge_<wbr>ibfk_<wbr>2</code></td><td align="left" valign="top" width="67%"><code>user_<wbr>knowl<wbr>edge.<wbr>quest<wbr>ion_<wbr>id</code> → <code>quest<wbr>ions.<wbr>id</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="user_knowledge_ibfk_1">user_…_1</a></td><td align="left" valign="top" width="67%"><a href="../database/schema.sql" title="user_knowledge.user_id">user knowledge · user id</a> → <code>users.id</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="user_knowledge_ibfk_2">user_…_2</a></td><td align="left" valign="top" width="67%"><a href="../database/schema.sql" title="user_knowledge.question_id">user knowledge · question id</a> → <a href="../database/schema.sql" title="questions.id">questions · id</a></td></tr>
 </tbody>
 </table>
 
@@ -129,8 +129,8 @@
 <table width="100%">
 <thead><tr><th width="330" align="left">Ключ</th><th width="670" align="left">Связь</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top" width="33%"><code>user_<wbr>progr<wbr>ess_<wbr>ibfk_<wbr>1</code></td><td align="left" valign="top" width="67%"><code>user_<wbr>progr<wbr>ess.<wbr>user_<wbr>id</code> → <code>users.<wbr>id</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>user_<wbr>progr<wbr>ess_<wbr>ibfk_<wbr>2</code></td><td align="left" valign="top" width="67%"><code>user_<wbr>progr<wbr>ess.<wbr>categ<wbr>ory_<wbr>id</code> → <code>categ<wbr>ories<wbr>.<wbr>id</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="user_progress_ibfk_1">user_…_1</a></td><td align="left" valign="top" width="67%"><a href="../database/schema.sql" title="user_progress.user_id">user progress · user id</a> → <code>users.id</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="user_progress_ibfk_2">user_…_2</a></td><td align="left" valign="top" width="67%"><a href="../database/schema.sql" title="user_progress.category_id">user progress · category id</a> → <a href="../database/schema.sql" title="categories.id">categories · id</a></td></tr>
 </tbody>
 </table>
 
