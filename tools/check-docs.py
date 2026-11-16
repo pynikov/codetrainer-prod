@@ -53,12 +53,12 @@ for p in paths:
         urls=parser.links+re.findall(r'(?<!!)\[[^\]]+\]\(([^\s)]+)(?:\s+"[^"]*")?\)',without)+re.findall(r'!\[[^\]]*\]\(([^\s)]+)\)',without)
         for url in urls:local_link(f,url)
 readme=(R/'README.md').read_text(encoding='utf-8')
-require(len(re.findall(r'^## ',readme,re.M))==11,'README must have 11 H2 sections')
-anchors=['overview','screens','architecture','structure','public','workspaces','administration','backend','technologies','database','history']
+require(len(re.findall(r'^## ',readme,re.M))==14,'README must have 14 H2 sections')
+anchors=['overview', 'demo', 'install', 'screens', 'architecture', 'structure', 'public', 'accounts', 'admin', 'components', 'stack', 'data', 'history', 'docs']
 require(all('id="'+a+'"' in readme for a in anchors),'README anchors incomplete')
 menu=readme.split('<a id="sections"></a>',1)[1].split('</table>',1)[0]
-require(menu.count('<td ')==12,'README menu must have 12 cells')
-require(menu.count('<tr>')==3,'README menu must have 3 rows')
+require(menu.count('<td ')==14,'README menu must have 14 cells')
+require(menu.count('<tr>')==4,'README menu must have 4 rows')
 require('width="112"' in readme and 'width="900"' in readme,'README brand/gallery sizes')
 db=json.loads((R/'database/catalog.json').read_text(encoding='utf-8'))
 require(len(db['tables'])==6,'DB table count')

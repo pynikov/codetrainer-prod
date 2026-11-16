@@ -5,7 +5,7 @@
 <tbody>
 <tr><td>Демонстрация</td><td>Роли и учебный набор</td><td><a href="DEMO.md">DEMO.md</a></td></tr>
 <tr><td>Установка</td><td>Среда, SQL и конфигурация</td><td><a href="INSTALL.md">INSTALL.md</a></td></tr>
-<tr><td>Занятия</td><td>Практика и история</td><td><a href="WORKFLOWS.md">WORKFLOWS.md</a></td></tr>
+<tr><td>Занятия</td><td>Практика и история</td><td><a href="USER_GUIDE.md">USER_GUIDE.md</a></td></tr>
 <tr><td>Карта интерфейса</td><td>Экраны и вложенные действия</td><td><a href="UI_MAP.md">UI_MAP.md</a></td></tr>
 <tr><td>Скриншоты</td><td>Всего 73 изображения</td><td><a href="SCREENSHOTS.md">SCREENSHOTS.md</a></td></tr>
 <tr><td>HTTP и формы</td><td>Все 22 адреса и 7 форм</td><td><a href="ROUTES.md">ROUTES.md</a></td></tr>

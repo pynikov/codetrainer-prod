@@ -186,24 +186,28 @@
       "description": "Карта интерфейса"
     },
     {
+      "path": "docs/USER_GUIDE.md",
+      "description": "Документ USER_GUIDE.md"
+    },
+    {
       "path": "docs/WORKFLOWS.md",
       "description": "Сценарии занятий"
     },
     {
       "path": "docs/assets/menu/01-mobile.svg",
-      "description": "Мобильная графическая кнопка: 📌 Описание приложения"
+      "description": "Мобильная графическая кнопка: 📌 Обзор"
     },
     {
       "path": "docs/assets/menu/01.svg",
-      "description": "Графическая кнопка: 📌 Описание приложения"
+      "description": "Графическая кнопка: 📌 Обзор"
     },
     {
       "path": "docs/assets/menu/02-mobile.svg",
-      "description": "Мобильная графическая кнопка: 💻 Основные экраны"
+      "description": "Мобильная графическая кнопка: 💻 Экраны"
     },
     {
       "path": "docs/assets/menu/02.svg",
-      "description": "Графическая кнопка: 💻 Основные экраны"
+      "description": "Графическая кнопка: 💻 Экраны"
     },
     {
       "path": "docs/assets/menu/03-mobile.svg",
@@ -215,11 +219,11 @@
     },
     {
       "path": "docs/assets/menu/04-mobile.svg",
-      "description": "Мобильная графическая кнопка: 📂 Структура проекта"
+      "description": "Мобильная графическая кнопка: 📂 Структура"
     },
     {
       "path": "docs/assets/menu/04.svg",
-      "description": "Графическая кнопка: 📂 Структура проекта"
+      "description": "Графическая кнопка: 📂 Структура"
     },
     {
       "path": "docs/assets/menu/05-mobile.svg",
@@ -231,27 +235,27 @@
     },
     {
       "path": "docs/assets/menu/06-mobile.svg",
-      "description": "Мобильная графическая кнопка: 👥 Рабочие разделы"
+      "description": "Мобильная графическая кнопка: 👥 Кабинеты"
     },
     {
       "path": "docs/assets/menu/06.svg",
-      "description": "Графическая кнопка: 👥 Рабочие разделы"
+      "description": "Графическая кнопка: 👥 Кабинеты"
     },
     {
       "path": "docs/assets/menu/07-mobile.svg",
-      "description": "Мобильная графическая кнопка: 🔐 Администрирование"
+      "description": "Мобильная графическая кнопка: 🔐 Управление"
     },
     {
       "path": "docs/assets/menu/07.svg",
-      "description": "Графическая кнопка: 🔐 Администрирование"
+      "description": "Графическая кнопка: 🔐 Управление"
     },
     {
       "path": "docs/assets/menu/08-mobile.svg",
-      "description": "Мобильная графическая кнопка: 🔧 Серверная часть"
+      "description": "Мобильная графическая кнопка: 🔧 Компоненты"
     },
     {
       "path": "docs/assets/menu/08.svg",
-      "description": "Графическая кнопка: 🔧 Серверная часть"
+      "description": "Графическая кнопка: 🔧 Компоненты"
     },
     {
       "path": "docs/assets/menu/09-mobile.svg",
@@ -263,19 +267,19 @@
     },
     {
       "path": "docs/assets/menu/10-mobile.svg",
-      "description": "Мобильная графическая кнопка: 💾 Данные и связи"
+      "description": "Мобильная графическая кнопка: 💾 Данные"
     },
     {
       "path": "docs/assets/menu/10.svg",
-      "description": "Графическая кнопка: 💾 Данные и связи"
+      "description": "Графическая кнопка: 💾 Данные"
     },
     {
       "path": "docs/assets/menu/11-mobile.svg",
-      "description": "Мобильная графическая кнопка: 🕘 История изменений"
+      "description": "Мобильная графическая кнопка: 🕘 История"
     },
     {
       "path": "docs/assets/menu/11.svg",
-      "description": "Графическая кнопка: 🕘 История изменений"
+      "description": "Графическая кнопка: 🕘 История"
     },
     {
       "path": "docs/assets/menu/12-mobile.svg",
@@ -284,6 +288,22 @@
     {
       "path": "docs/assets/menu/12.svg",
       "description": "Графическая кнопка: 📚 Документация"
+    },
+    {
+      "path": "docs/assets/menu/demo-mobile.svg",
+      "description": "Мобильная графическая кнопка: 🔑 Демо"
+    },
+    {
+      "path": "docs/assets/menu/demo.svg",
+      "description": "Графическая кнопка: 🔑 Демо"
+    },
+    {
+      "path": "docs/assets/menu/install-mobile.svg",
+      "description": "Мобильная графическая кнопка: 🛠️ Установка"
+    },
+    {
+      "path": "docs/assets/menu/install.svg",
+      "description": "Графическая кнопка: 🛠️ Установка"
     },
     {
       "path": "docs/assets/readme-er.svg",

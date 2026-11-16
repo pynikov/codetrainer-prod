@@ -2,11 +2,11 @@
 
 <h1 align="center">CodeTrainer</h1>
 
-<p align="center"><strong>Практика · Разборы · Материалы · История занятий</strong></p>
+<p align="center">Тренажёр помогает изучающим программирование решать задания и разбирать ответы.</p>
 
-<p align="center"><strong>Версия 1.0.0</strong> · Учебное веб-приложение</p>
+<p align="center">Учебное веб-приложение · Версия 1.0.0</p>
 
-<p align="center"><a href="https://codetrainer.wdsr.ru/"><strong>🚀 Открыть приложение</strong></a> · <a href="docs/DEMO.md"><strong>🔑 Демонстрация и доступ</strong></a> · <a href="docs/INSTALL.md"><strong>🛠️ Установка</strong></a> · <a href="docs/INDEX.md"><strong>📚 Документация</strong></a></p>
+<p align="center"><a href="https://codetrainer.wdsr.ru/"><strong>🚀 Открыть</strong></a> · <a href="docs/DEMO.md"><strong>🔑 Демонстрация</strong></a> · <a href="docs/INSTALL.md"><strong>🛠️ Установка</strong></a> · <a href="docs/INDEX.md"><strong>📚 Документация</strong></a></p>
 
 <a id="sections"></a>
 
@@ -14,30 +14,35 @@
 
 <table align="center" width="100%">
 <tr>
-<td align="center" width="250"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Описание приложения"></picture></a></td>
-<td align="center" width="250"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="💻 Основные экраны"></picture></a></td>
-<td align="center" width="250"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🧭 Архитектура"></picture></a></td>
-<td align="center" width="250"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="📂 Структура проекта"></picture></a></td>
+<td align="center" width="25%"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Обзор"></picture></a></td>
+<td align="center" width="25%"><a href="#demo"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/demo-mobile.svg"><img src="docs/assets/menu/demo.svg" width="160" alt="🔑 Демо"></picture></a></td>
+<td align="center" width="25%"><a href="#install"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/install-mobile.svg"><img src="docs/assets/menu/install.svg" width="160" alt="🛠️ Установка"></picture></a></td>
+<td align="center" width="25%"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="💻 Экраны"></picture></a></td>
 </tr>
 <tr>
-<td align="center" width="250"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🌐 Публичная часть"></picture></a></td>
-<td align="center" width="250"><a href="#workspaces"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="👥 Рабочие разделы"></picture></a></td>
-<td align="center" width="250"><a href="#administration"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🔐 Администрирование"></picture></a></td>
-<td align="center" width="250"><a href="#backend"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="🔧 Серверная часть"></picture></a></td>
+<td align="center" width="25%"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🧭 Архитектура"></picture></a></td>
+<td align="center" width="25%"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="📂 Структура"></picture></a></td>
+<td align="center" width="25%"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🌐 Публичная часть"></picture></a></td>
+<td align="center" width="25%"><a href="#accounts"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="👥 Кабинеты"></picture></a></td>
 </tr>
 <tr>
-<td align="center" width="250"><a href="#technologies"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🧰 Технологии"></picture></a></td>
-<td align="center" width="250"><a href="#database"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="💾 Данные и связи"></picture></a></td>
-<td align="center" width="250"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🕘 История изменений"></picture></a></td>
-<td align="center" width="250"><a href="docs/INDEX.md"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="📚 Документация"></picture></a></td>
+<td align="center" width="25%"><a href="#admin"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🔐 Управление"></picture></a></td>
+<td align="center" width="25%"><a href="#components"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="🔧 Компоненты"></picture></a></td>
+<td align="center" width="25%"><a href="#stack"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🧰 Технологии"></picture></a></td>
+<td align="center" width="25%"><a href="#data"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="💾 Данные"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🕘 История"></picture></a></td>
+<td align="center" width="25%"><a href="#docs"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="📚 Документация"></picture></a></td>
 </tr>
 </table>
 
 ---
 
 <a id="overview"></a>
+<a id="-описание-приложения"></a>
 
-## 📌 Описание приложения
+## 📌 Обзор
 
 **CodeTrainer** помогает изучать программирование на коротких вопросах, примерах кода и понятных разборах. Посетитель выбирает направление, решает упражнения и возвращается к материалам; учебный кабинет показывает историю занятий.
 
@@ -53,6 +58,16 @@
 <tr><td>Управление</td><td>Изучает категории, вопросы, учебные аккаунты и параметры демонстрации.</td></tr>
 </tbody>
 </table>
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="demo"></a>
+<a id="-демонстрация"></a>
+
+## 🔑 Демонстрация
+
 <details>
 <summary><strong>👥 Роли и доступ · 3 роли</strong></summary>
 
@@ -68,11 +83,25 @@
 Для ученика и администратора вход выполняется выбором роли без пароля. [Демонстрация](docs/DEMO.md).
 </details>
 
+[Условия демонстрационного доступа](docs/DEMO.md).
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="install"></a>
+<a id="-установка"></a>
+
+## 🛠️ Установка
+
+[Подготовка базы, настройка приложения и проверка запуска](docs/INSTALL.md).
+
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
 
 <a id="screens"></a>
+<a id="-основные-экраны"></a>
 
 ## 💻 Основные экраны
 
@@ -156,8 +185,9 @@
 ---
 
 <a id="architecture"></a>
+<a id="-архитектура-комплекса"></a>
 
-## 🧭 Архитектура комплекса
+## 🧭 Архитектура
 
 <p align="center"><a href="docs/assets/readme-platform-architecture.svg"><img src="docs/assets/readme-platform-architecture.svg" width="1000" alt="Платформа CodeTrainer: страницы, практика, кабинеты и данные"></a></p>
 <details>
@@ -199,12 +229,13 @@
 ---
 
 <a id="structure"></a>
+<a id="-структура-проекта"></a>
 
 ## 📂 Структура проекта
 
 <!-- repository-inventory:start -->
 
-**287 файлов · 32 каталогов · 106 файла приложения · 73 снимка.**
+**292 файлов · 32 каталогов · 106 файла приложения · 73 снимка.**
 
 Состав исходной поставки 1.0.0, ветка `main`. Корень показан отдельно; локальные настройки и данные выполнения находятся вне Git.
 
@@ -222,9 +253,9 @@
 <tr><td><code>database</code></td><td>3</td><td>0</td></tr>
 <tr><td><code>deploy</code></td><td>4</td><td>1</td></tr>
 <tr><td><code>deploy/errors</code></td><td>8</td><td>0</td></tr>
-<tr><td><code>docs</code></td><td>20</td><td>2</td></tr>
+<tr><td><code>docs</code></td><td>21</td><td>2</td></tr>
 <tr><td><code>docs/assets</code></td><td>5</td><td>3</td></tr>
-<tr><td><code>docs/assets/menu</code></td><td>24</td><td>0</td></tr>
+<tr><td><code>docs/assets/menu</code></td><td>28</td><td>0</td></tr>
 <tr><td><code>docs/assets/technology-logos</code></td><td>12</td><td>0</td></tr>
 <tr><td><code>docs/assets/wdsr</code></td><td>9</td><td>0</td></tr>
 <tr><td><code>docs/licenses</code></td><td>4</td><td>0</td></tr>
@@ -256,11 +287,13 @@
 [Полное дерево](docs/STRUCTURE.md) · [Все файлы и назначение](docs/FILE_CATALOG.md) · [Машиночитаемый состав](docs/REPO_INVENTORY.json) · [SHA-256](docs/SHA256SUMS.txt)
 
 <!-- repository-inventory:end -->
+
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
 
 <a id="public"></a>
+<a id="-публичная-часть"></a>
 
 ## 🌐 Публичная часть
 
@@ -360,7 +393,9 @@
 
 ---
 
+<a id="accounts"></a>
 <a id="workspaces"></a>
+<a id="-кабинеты-пользователей"></a>
 
 ## 👥 Кабинеты пользователей
 
@@ -395,15 +430,17 @@
 
 </details>
 
-[Порядок занятий](docs/WORKFLOWS.md) · [Роли и доступ](docs/DEMO.md).
+[Порядок занятий](docs/USER_GUIDE.md) · [Роли и доступ](docs/DEMO.md).
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
 
+<a id="admin"></a>
 <a id="administration"></a>
+<a id="-административный-раздел"></a>
 
-## 🔐 Административный раздел
+## 🔐 Администрирование
 
 Пять разделов объединены общей навигацией.
 
@@ -427,9 +464,11 @@
 
 ---
 
+<a id="components"></a>
 <a id="backend"></a>
+<a id="-серверная-часть"></a>
 
-## 🔧 Серверная часть
+## 🔧 Компоненты
 
 Сервер формирует страницы, читает учебную базу и управляет сессией; тренажёр проверяет ответы в браузере. Отдельные фоновые задания приложения не требуются.
 
@@ -540,9 +579,11 @@
 
 ---
 
+<a id="stack"></a>
 <a id="technologies"></a>
+<a id="-технологии-разработки"></a>
 
-## 🧰 Технологии разработки
+## 🧰 Технологии
 
 <p align="center"><a href="docs/assets/readme-technologies.svg"><img src="docs/assets/readme-technologies.svg" width="1000" alt="Основные технологии CodeTrainer: 10 локальных оригинальных логотипов"></a></p>
 <details>
@@ -578,9 +619,11 @@
 
 ---
 
+<a id="data"></a>
 <a id="database"></a>
+<a id="-база-данных"></a>
 
-## 💾 База данных
+## 💾 Данные и хранение
 
 <p align="center"><a href="docs/assets/readme-er.svg"><img src="docs/assets/readme-er.svg" width="1000" alt="CodeTrainer: 6 таблиц, 48 столбцов и 6 физических внешних ключей"></a></p>
 <details>
@@ -607,6 +650,7 @@
 ---
 
 <a id="history"></a>
+<a id="-история-изменений"></a>
 
 ## 🕘 История изменений
 
@@ -628,7 +672,7 @@
 
 Приложение поставляется по [WDSR Attribution License](LICENSE) с сохранением видимых сведений разработчика. [NOTICE](NOTICE) · [Атрибуция](docs/ATTRIBUTION.md) · [Сторонние компоненты](THIRD_PARTY_NOTICES.md).
 
-<p align="right"><a href="#sections">↑ К разделам</a></p>
+
 
 ---
 
@@ -660,3 +704,15 @@
 <p align="center"><a href="NOTICE">Сведения о правообладателе</a></p>
 
 <!-- wdsr-attribution:end -->
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="docs"></a>
+
+## 📚 Документация
+
+[Руководство пользователя](docs/USER_GUIDE.md) · [Оглавление руководств](docs/INDEX.md)
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>

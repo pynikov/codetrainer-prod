@@ -1,19 +1,19 @@
 # Полная структура CodeTrainer 1.0.0
 
-**287 файлов · 32 каталогов** (без корня и служебного `.git`).
+**292 файлов · 32 каталогов** (без корня и служебного `.git`).
 
 <table width="100%">
 <thead><tr><th align="left" width="200">Каталог</th><th align="left" width="200">Файлов напрямую</th><th align="left" width="200">Подкаталогов напрямую</th><th align="left" width="200">Файлов рекурсивно</th><th align="left" width="200">Назначение</th></tr></thead>
 <tbody>
-<tr><td><code>.</code></td><td>10</td><td>7</td><td>287</td><td>Корень поставки</td></tr>
+<tr><td><code>.</code></td><td>10</td><td>7</td><td>292</td><td>Корень поставки</td></tr>
 <tr><td><code>.github</code></td><td>0</td><td>1</td><td>2</td><td>Настройки GitHub</td></tr>
 <tr><td><code>.github/workflows</code></td><td>2</td><td>0</td><td>2</td><td>Автоматические проверки</td></tr>
 <tr><td><code>database</code></td><td>3</td><td>0</td><td>3</td><td>Полный учебный дамп, структура и каталог</td></tr>
 <tr><td><code>deploy</code></td><td>4</td><td>1</td><td>12</td><td>Образцы развёртывания</td></tr>
 <tr><td><code>deploy/errors</code></td><td>8</td><td>0</td><td>8</td><td>Оформленные серверные ошибки</td></tr>
-<tr><td><code>docs</code></td><td>20</td><td>2</td><td>74</td><td>Документация и полные каталоги</td></tr>
-<tr><td><code>docs/assets</code></td><td>5</td><td>3</td><td>50</td><td>Пять схем приложения</td></tr>
-<tr><td><code>docs/assets/menu</code></td><td>24</td><td>0</td><td>24</td><td>Локальные кнопки единого меню разделов README.</td></tr>
+<tr><td><code>docs</code></td><td>21</td><td>2</td><td>79</td><td>Документация и полные каталоги</td></tr>
+<tr><td><code>docs/assets</code></td><td>5</td><td>3</td><td>54</td><td>Пять схем приложения</td></tr>
+<tr><td><code>docs/assets/menu</code></td><td>28</td><td>0</td><td>28</td><td>Локальные кнопки единого меню разделов README.</td></tr>
 <tr><td><code>docs/assets/technology-logos</code></td><td>12</td><td>0</td><td>12</td><td>Оригинальные логотипы Devicon</td></tr>
 <tr><td><code>docs/assets/wdsr</code></td><td>9</td><td>0</td><td>9</td><td>Значки социальных ссылок и их лицензия</td></tr>
 <tr><td><code>docs/licenses</code></td><td>4</td><td>0</td><td>4</td><td>Тексты лицензий</td></tr>
@@ -97,6 +97,7 @@ codetrainer-prod/
     TECHNOLOGIES.md
     UI_MAP.json
     UI_MAP.md
+    USER_GUIDE.md
     WORKFLOWS.md
     assets/
       menu/
@@ -124,6 +125,10 @@ codetrainer-prod/
         11.svg
         12-mobile.svg
         12.svg
+        demo-mobile.svg
+        demo.svg
+        install-mobile.svg
+        install.svg
       readme-er.svg
       readme-platform-architecture.svg
       readme-server-architecture.svg

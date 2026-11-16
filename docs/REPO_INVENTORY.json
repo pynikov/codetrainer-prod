@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "date": "2026-11-08",
-  "file_count": 287,
+  "file_count": 292,
   "directory_count": 32,
   "web_files": 106,
   "screenshots": 73,
   "directories": [
     {
       "path": ".",
-      "files": 287,
+      "files": 292,
       "direct_files": 10,
       "direct_directories": 7,
       "description": "Корень поставки"
@@ -50,22 +50,22 @@
     },
     {
       "path": "docs",
-      "files": 74,
-      "direct_files": 20,
+      "files": 79,
+      "direct_files": 21,
       "direct_directories": 2,
       "description": "Документация и полные каталоги"
     },
     {
       "path": "docs/assets",
-      "files": 50,
+      "files": 54,
       "direct_files": 5,
       "direct_directories": 3,
       "description": "Пять схем приложения"
     },
     {
       "path": "docs/assets/menu",
-      "files": 24,
-      "direct_files": 24,
+      "files": 28,
+      "direct_files": 28,
       "direct_directories": 0,
       "description": "Локальные кнопки единого меню разделов README."
     },
