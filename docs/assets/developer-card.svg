@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 216" role="img" aria-labelledby="title">
-  <title id="title">Пыников Дмитрий Дмитриевич — разработчик CodeTrainer. Личный сайт pynikov.ru</title>
+  <title id="title">Пыников Дмитрий Дмитриевич — разработчик проекта. Личный сайт pynikov.ru</title>
   <defs>
     <clipPath id="frame"><rect x="1" y="1" width="798" height="214" rx="18"/></clipPath>
     <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
@@ -26,7 +26,7 @@
   </g>
   <g font-family="Segoe UI, Arial, sans-serif">
     <path d="M34 38h23" stroke="#3155d9" stroke-width="3"/>
-    <text x="69" y="44" font-size="17" fill="#465773">Разработчик CodeTrainer</text>
+    <text x="69" y="44" font-size="17" fill="#465773">Разработчик проекта</text>
     <text x="31" y="102" font-size="52" font-weight="700" fill="#162441">Пыников</text>
     <text x="34" y="139" font-size="29" fill="#263955">Дмитрий Дмитриевич</text>
     <text x="34" y="187" font-size="22" font-weight="600" fill="#284dca">pynikov.ru</text>
