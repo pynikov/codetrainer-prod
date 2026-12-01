@@ -3,12 +3,16 @@
   align-items: baseline;
   flex-wrap: wrap;
   gap: .4rem 1rem;
-  text-align: left;
+  justify-content: center;
+  text-align: center;
   font: inherit;
   font-size: .875rem;
   line-height: 1.5;
 }
-#wdsr-attribution .ct-domains { display: inline-flex; gap: .8rem; }
+@media (max-width: 640px) {
+  #wdsr-attribution { flex-direction: column; align-items: center; }
+  #wdsr-attribution .ct-company small { display: block; }
+}
 #wdsr-attribution a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
 #wdsr-attribution a:hover { text-decoration-thickness: 2px; }
 #wdsr-attribution a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
