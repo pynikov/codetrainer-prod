@@ -41,7 +41,7 @@ $presentationKeywords='CodeTrainer, программирование, трена
 <meta property="og:description" content="<?=e($presentationDescription)?>">
 <meta property="og:url" content="<?=e(APP_URL.'/')?>">
 <link rel="stylesheet" href="/assets/css/demo-presentation.css?v=20261108-1">
-<script src="/assets/js/demo-presentation.js?v=20261108-1" defer></script>
+<script src="/assets/js/demo-presentation.js?v=20261201-notice" defer></script>
 <?php endif; ?>
 </head>
 <body>

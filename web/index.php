@@ -511,4 +511,5 @@ include __DIR__.'/includes/original_header.php';
     </section>
 
     <!-- Подвал -->
-    <?php include __DIR__.'/includes/original_footer.php'; ?>
+    <script src="/assets/project-notice.js" defer></script>
+<?php include __DIR__.'/includes/original_footer.php'; ?>
