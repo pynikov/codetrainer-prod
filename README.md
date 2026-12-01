@@ -704,7 +704,7 @@ PHP получает учебные материалы из MySQL, а JavaScript
 <a href="https://pynikov.ru/"><img src="docs/assets/developer-card.svg" width="100%" alt="Разработчик CodeTrainer — Пыников Дмитрий Дмитриевич. Личный сайт: pynikov.ru"></a>
 
 <p align="center">
-  © 2026 ООО «Веб Девелопмент Систем Рус» · <a href="https://wdsr.ru/">WDSR.RU</a><br>
+  © 2026 ООО «Веб Девелопмент Систем Рус» · <a href="https://wdsr.ru/">wdsr.ru</a><br>
   <sub>ИНН 5043091883 · КПП 504301001 · ОГРН 1255000092995</sub>
 </p>
 
