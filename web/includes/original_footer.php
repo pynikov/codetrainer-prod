@@ -53,8 +53,8 @@
                 </div>
             </div>
             
-            <div class="footer-bottom text-center">
-                <p class="mb-0">© <?=date('Y')?> CodeTrainer. Все права защищены.</p>
+            <div class="footer-bottom">
+                <?php require_once __DIR__.'/wdsr-attribution.php'; echo wdsr_attribution_html(); ?>
             </div>
         </div>
     </footer>
@@ -62,5 +62,5 @@
     <!-- Bootstrap JS -->
 
 <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-<?php require_once __DIR__.'/wdsr-attribution.php'; echo wdsr_attribution_html(); ?>
+
 </body></html>

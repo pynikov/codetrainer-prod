@@ -13,7 +13,7 @@ function ctHeader(string $title,string $description='Учебный протот
  echo '</nav></div></header><main id="main" class="wrap content">';
  if(isAdmin()&&str_starts_with(ctPath(),'/admin/')){echo '<nav class="admin-tabs" aria-label="Разделы управления">';foreach([''=>'Обзор','categories.php'=>'Категории','questions.php'=>'Задания','users.php'=>'Пользователи','settings.php'=>'Настройки'] as $path=>$label){$url='/admin/'.$path;$active=ctPath()===$url||($path===''&&ctPath()==='/admin/index.php');echo '<a'.($active?' class="is-active" aria-current="page"':'').' href="'.e(APP_URL.$url).'">'.e($label).'</a>';}echo '</nav>';}
 }
-function ctFooter():void{echo '</main><footer><div class="wrap footer"><span>CodeTrainer · Учитесь на практике</span><span>Тренажёры, материалы и история занятий</span></div></footer>'.wdsr_attribution_html().'</body></html>';}
+function ctFooter():void{echo '</main><footer><div class="wrap">'.wdsr_attribution_html().'</div></footer></body></html>';}
 function ctError(int $code,string $title,string $text):never{http_response_code($code);ctHeader($title);echo '<section class="panel"><p class="eyebrow">'.e($code).'</p><h1>'.e($title).'</h1><p>'.e($text).'</p><a class="button" href="'.e(APP_URL).'/categories.php">Перейти к каталогу</a></section>';ctFooter();exit;}
 function ctRequireUser():void{if(!isLoggedIn())ctError(401,'Откройте демонстрацию','Выберите учебный кабинет на странице входа.');}
 function ctRequireAdmin():void{ctRequireUser();if(!isAdmin())ctError(403,'Раздел недоступен','Панель управления доступна в демонстрационной роли администратора.');}
