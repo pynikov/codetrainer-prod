@@ -683,7 +683,7 @@ PHP получает учебные материалы из MySQL, а JavaScript
 
 [История изменений](CHANGELOG.md) · [Документация](docs/INDEX.md).
 
-Приложение поставляется по [WDSR Attribution License](LICENSE) с сохранением видимых сведений разработчика. [NOTICE](NOTICE) · [Атрибуция](docs/ATTRIBUTION.md) · [Сторонние компоненты](THIRD_PARTY_NOTICES.md).
+Приложение поставляется по [WDSR Attribution License](LICENSE) с сохранением видимых сведений разработчика. [Атрибуция](docs/ATTRIBUTION.md) · [Сторонние компоненты](THIRD_PARTY_NOTICES.md).
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
@@ -701,13 +701,11 @@ PHP получает учебные материалы из MySQL, а JavaScript
 
 <!-- wdsr-attribution:start -->
 
-## Разработчик и правообладатель
+<a href="https://pynikov.ru/"><img src="docs/assets/developer-card.svg" width="100%" alt="Разработчик CodeTrainer — Пыников Дмитрий Дмитриевич. Личный сайт: pynikov.ru"></a>
 
-| Разработчик | Правообладатель |
-| :--- | :--- |
-| **Пыников Дмитрий Дмитриевич** | **© 2026 ООО «Веб Девелопмент Систем Рус»** |
-| [pynikov.ru](https://pynikov.ru/) | [WDSR.RU](https://wdsr.ru/) · [Сведения о правообладателе](NOTICE) |
-
-ИНН 5043091883 · КПП 504301001 · ОГРН 1255000092995
+<p align="center">
+  © 2026 ООО «Веб Девелопмент Систем Рус» · <a href="https://wdsr.ru/">WDSR.RU</a><br>
+  <sub>ИНН 5043091883 · КПП 504301001 · ОГРН 1255000092995</sub>
+</p>
 
 <!-- wdsr-attribution:end -->
